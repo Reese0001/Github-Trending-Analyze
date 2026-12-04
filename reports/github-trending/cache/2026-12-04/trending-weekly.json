@@ -1,0 +1,500 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "anthropics",
+    "name": "formal-math",
+    "fullName": "anthropics/formal-math",
+    "projectLink": "https://github.com/anthropics/formal-math",
+    "description": "",
+    "language": "Lean",
+    "stars": 1843,
+    "forks": 238,
+    "deltaStars": 757,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "eeeasley",
+        "profile": "https://github.com/eeeasley"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "jleder3",
+        "profile": "https://github.com/jleder3"
+      },
+      {
+        "login": "steinke-ant",
+        "profile": "https://github.com/steinke-ant"
+      },
+      {
+        "login": "rfurman",
+        "profile": "https://github.com/rfurman"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anthropics /\n\n formal-math\n\n Lean\n\n 1,843\n\n 238\n\n Built by\n\n 757 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "p-e-w",
+    "name": "heretic",
+    "fullName": "p-e-w/heretic",
+    "projectLink": "https://github.com/p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "stars": 45382,
+    "forks": 8485,
+    "deltaStars": 2043,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "p-e-w",
+        "profile": "https://github.com/p-e-w"
+      },
+      {
+        "login": "Vinay-Umrethe",
+        "profile": "https://github.com/Vinay-Umrethe"
+      },
+      {
+        "login": "anrp",
+        "profile": "https://github.com/anrp"
+      },
+      {
+        "login": "spikymoth",
+        "profile": "https://github.com/spikymoth"
+      }
+    ],
+    "trendingSnippet": "Star\n\n p-e-w /\n\n heretic\n\n Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\n\n Python\n\n 45,382\n\n 8,485\n\n Built by\n\n 2,043 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "elementalsouls",
+    "name": "Claude-BugHunter",
+    "fullName": "elementalsouls/Claude-BugHunter",
+    "projectLink": "https://github.com/elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructu...",
+    "language": "Python",
+    "stars": 35027,
+    "forks": 3456,
+    "deltaStars": 10237,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "elementalsouls",
+        "profile": "https://github.com/elementalsouls"
+      },
+      {
+        "login": "injectifytest",
+        "profile": "https://github.com/injectifytest"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n elementalsouls /\n\n Claude-BugHunter\n\n A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\n Python\n\n 35,027\n\n 3,456\n\n Built by\n\n 10,237 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "zhouxiaoka",
+    "name": "autoclip",
+    "fullName": "zhouxiaoka/autoclip",
+    "projectLink": "https://github.com/zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "language": "Python",
+    "stars": 21930,
+    "forks": 3055,
+    "deltaStars": 4778,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "zhouxiaoka",
+        "profile": "https://github.com/zhouxiaoka"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "codex",
+        "profile": "https://github.com/codex"
+      },
+      {
+        "login": "HEOJUNFO",
+        "profile": "https://github.com/HEOJUNFO"
+      }
+    ],
+    "trendingSnippet": "Star\n\n zhouxiaoka /\n\n autoclip\n\n AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。\n\n Python\n\n 21,930\n\n 3,055\n\n Built by\n\n 4,778 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "mvanhorn",
+    "name": "last30days-skill",
+    "fullName": "mvanhorn/last30days-skill",
+    "projectLink": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "language": "Python",
+    "stars": 80508,
+    "forks": 7467,
+    "deltaStars": 4623,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "tmchow",
+        "profile": "https://github.com/tmchow"
+      },
+      {
+        "login": "iliaal",
+        "profile": "https://github.com/iliaal"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mvanhorn /\n\n last30days-skill\n\n The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\n Python\n\n 80,508\n\n 7,467\n\n Built by\n\n 4,623 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "VoltAgent",
+    "name": "awesome-design-md",
+    "fullName": "VoltAgent/awesome-design-md",
+    "projectLink": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "stars": 132406,
+    "forks": 14547,
+    "deltaStars": 3096,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "necatiozmen",
+        "profile": "https://github.com/necatiozmen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "omeraplak",
+        "profile": "https://github.com/omeraplak"
+      },
+      {
+        "login": "doanbactam",
+        "profile": "https://github.com/doanbactam"
+      },
+      {
+        "login": "LeeDoYup",
+        "profile": "https://github.com/LeeDoYup"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n VoltAgent /\n\n awesome-design-md\n\n A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n\n 132,406\n\n 14,547\n\n Built by\n\n 3,096 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "cathrynlavery",
+    "name": "diagram-design",
+    "fullName": "cathrynlavery/diagram-design",
+    "projectLink": "https://github.com/cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "language": "HTML",
+    "stars": 78949,
+    "forks": 5529,
+    "deltaStars": 4878,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cathrynlavery",
+        "profile": "https://github.com/cathrynlavery"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n cathrynlavery /\n\n diagram-design\n\n Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n HTML\n\n 78,949\n\n 5,529\n\n Built by\n\n 4,878 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "HKUDS",
+    "name": "CLI-Anything",
+    "fullName": "HKUDS/CLI-Anything",
+    "projectLink": "https://github.com/HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "stars": 70826,
+    "forks": 6669,
+    "deltaStars": 4253,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "yuh-yang",
+        "profile": "https://github.com/yuh-yang"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "AiMiDi",
+        "profile": "https://github.com/AiMiDi"
+      },
+      {
+        "login": "omerarslan0",
+        "profile": "https://github.com/omerarslan0"
+      },
+      {
+        "login": "hito0512",
+        "profile": "https://github.com/hito0512"
+      }
+    ],
+    "trendingSnippet": "Star\n\n HKUDS /\n\n CLI-Anything\n\n \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n Python\n\n 70,826\n\n 6,669\n\n Built by\n\n 4,253 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 332580,
+    "forks": 29805,
+    "deltaStars": 6302,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 332,580\n\n 29,805\n\n Built by\n\n 6,302 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "google-labs-code",
+    "name": "stitch-skills",
+    "fullName": "google-labs-code/stitch-skills",
+    "projectLink": "https://github.com/google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "stars": 16361,
+    "forks": 1892,
+    "deltaStars": 2852,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "JLXIA",
+        "profile": "https://github.com/JLXIA"
+      },
+      {
+        "login": "davideast",
+        "profile": "https://github.com/davideast"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "Emp1500",
+        "profile": "https://github.com/Emp1500"
+      },
+      {
+        "login": "dalmaer",
+        "profile": "https://github.com/dalmaer"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-labs-code /\n\n stitch-skills\n\n A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.\n\n TypeScript\n\n 16,361\n\n 1,892\n\n Built by\n\n 2,852 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 155549,
+    "forks": 9986,
+    "deltaStars": 14192,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 155,549\n\n 9,986\n\n Built by\n\n 14,192 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "toeverything",
+    "name": "AFFiNE",
+    "fullName": "toeverything/AFFiNE",
+    "projectLink": "https://github.com/toeverything/AFFiNE",
+    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+    "language": "TypeScript",
+    "stars": 82321,
+    "forks": 6219,
+    "deltaStars": 3284,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "darkskygit",
+        "profile": "https://github.com/darkskygit"
+      },
+      {
+        "login": "pengx17",
+        "profile": "https://github.com/pengx17"
+      },
+      {
+        "login": "JimmFly",
+        "profile": "https://github.com/JimmFly"
+      },
+      {
+        "login": "EYHN",
+        "profile": "https://github.com/EYHN"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n toeverything /\n\n AFFiNE\n\n There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.\n\n TypeScript\n\n 82,321\n\n 6,219\n\n Built by\n\n 3,284 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "yc-software",
+    "name": "qm",
+    "fullName": "yc-software/qm",
+    "projectLink": "https://github.com/yc-software/qm",
+    "description": "Multiplayer agent harness for teams",
+    "language": "TypeScript",
+    "stars": 16218,
+    "forks": 2017,
+    "deltaStars": 436,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "ReganBell",
+        "profile": "https://github.com/ReganBell"
+      },
+      {
+        "login": "16francej",
+        "profile": "https://github.com/16francej"
+      },
+      {
+        "login": "garrytan",
+        "profile": "https://github.com/garrytan"
+      },
+      {
+        "login": "evebouf",
+        "profile": "https://github.com/evebouf"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n yc-software /\n\n qm\n\n Multiplayer agent harness for teams\n\n TypeScript\n\n 16,218\n\n 2,017\n\n Built by\n\n 436 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "cursor",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "projectLink": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 21515,
+    "forks": 2582,
+    "deltaStars": 1666,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "poteto",
+        "profile": "https://github.com/poteto"
+      },
+      {
+        "login": "djiang-jq",
+        "profile": "https://github.com/djiang-jq"
+      },
+      {
+        "login": "minupalaniappan",
+        "profile": "https://github.com/minupalaniappan"
+      },
+      {
+        "login": "ericzakariasson",
+        "profile": "https://github.com/ericzakariasson"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cursor /\n\n plugins\n\n Cursor plugin specification and official plugins\n\n TypeScript\n\n 21,515\n\n 2,582\n\n Built by\n\n 1,666 stars this week"
+  }
+]
