@@ -1,0 +1,719 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "ChromeDevTools",
+    "name": "chrome-devtools-mcp",
+    "fullName": "ChromeDevTools/chrome-devtools-mcp",
+    "projectLink": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "stars": 62447,
+    "forks": 5269,
+    "deltaStars": 398,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "OrKoN",
+        "profile": "https://github.com/OrKoN"
+      },
+      {
+        "login": "Lightning00Blade",
+        "profile": "https://github.com/Lightning00Blade"
+      },
+      {
+        "login": "yulunz",
+        "profile": "https://github.com/yulunz"
+      },
+      {
+        "login": "browser-automation-bot",
+        "profile": "https://github.com/browser-automation-bot"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ChromeDevTools /\n\n chrome-devtools-mcp\n\n Chrome DevTools for coding agents\n\n TypeScript\n\n 62,447\n\n 5,269\n\n Built by\n\n 398 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "helm",
+    "name": "helm",
+    "fullName": "helm/helm",
+    "projectLink": "https://github.com/helm/helm",
+    "description": "The Kubernetes Package Manager",
+    "language": "Go",
+    "stars": 30795,
+    "forks": 7994,
+    "deltaStars": 23,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "technosophos",
+        "profile": "https://github.com/technosophos"
+      },
+      {
+        "login": "adamreese",
+        "profile": "https://github.com/adamreese"
+      },
+      {
+        "login": "mattfarina",
+        "profile": "https://github.com/mattfarina"
+      },
+      {
+        "login": "gjenkins8",
+        "profile": "https://github.com/gjenkins8"
+      }
+    ],
+    "trendingSnippet": "Star\n\n helm /\n\n helm\n\n The Kubernetes Package Manager\n\n Go\n\n 30,795\n\n 7,994\n\n Built by\n\n 23 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "RinDig",
+    "name": "icm-architect",
+    "fullName": "RinDig/icm-architect",
+    "projectLink": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "stars": 10265,
+    "forks": 983,
+    "deltaStars": 1709,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "RinDig",
+        "profile": "https://github.com/RinDig"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n RinDig /\n\n icm-architect\n\n Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\n\n Python\n\n 10,265\n\n 983\n\n Built by\n\n 1,709 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "ruvnet",
+    "name": "ruflo",
+    "fullName": "ruvnet/ruflo",
+    "projectLink": "https://github.com/ruvnet/ruflo",
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG...",
+    "language": "TypeScript",
+    "stars": 83548,
+    "forks": 9871,
+    "deltaStars": 129,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ruvnet",
+        "profile": "https://github.com/ruvnet"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "proffesor-for-testing",
+        "profile": "https://github.com/proffesor-for-testing"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ruvnet /\n\n ruflo\n\n 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\n\n TypeScript\n\n 83,548\n\n 9,871\n\n Built by\n\n 129 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "prettier",
+    "name": "prettier",
+    "fullName": "prettier/prettier",
+    "projectLink": "https://github.com/prettier/prettier",
+    "description": "Prettier is an opinionated code formatter.",
+    "language": "JavaScript",
+    "stars": 52775,
+    "forks": 5122,
+    "deltaStars": 19,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "fisker",
+        "profile": "https://github.com/fisker"
+      },
+      {
+        "login": "vjeux",
+        "profile": "https://github.com/vjeux"
+      },
+      {
+        "login": "sosukesuzuki",
+        "profile": "https://github.com/sosukesuzuki"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n prettier /\n\n prettier\n\n Prettier is an opinionated code formatter.\n\n JavaScript\n\n 52,775\n\n 5,122\n\n Built by\n\n 19 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "fluxcd",
+    "name": "flux2",
+    "fullName": "fluxcd/flux2",
+    "projectLink": "https://github.com/fluxcd/flux2",
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "language": "Go",
+    "stars": 8766,
+    "forks": 868,
+    "deltaStars": 13,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "stefanprodan",
+        "profile": "https://github.com/stefanprodan"
+      },
+      {
+        "login": "hiddeco",
+        "profile": "https://github.com/hiddeco"
+      },
+      {
+        "login": "matheuscscp",
+        "profile": "https://github.com/matheuscscp"
+      },
+      {
+        "login": "fluxcdbot",
+        "profile": "https://github.com/fluxcdbot"
+      }
+    ],
+    "trendingSnippet": "Star\n\n fluxcd /\n\n flux2\n\n Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.\n\n Go\n\n 8,766\n\n 868\n\n Built by\n\n 13 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "rohitg00",
+    "name": "ai-engineering-from-scratch",
+    "fullName": "rohitg00/ai-engineering-from-scratch",
+    "projectLink": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "language": "Python",
+    "stars": 82621,
+    "forks": 14915,
+    "deltaStars": 219,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rohitg00",
+        "profile": "https://github.com/rohitg00"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "abhinav-m22",
+        "profile": "https://github.com/abhinav-m22"
+      },
+      {
+        "login": "jkhandebharad",
+        "profile": "https://github.com/jkhandebharad"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n rohitg00 /\n\n ai-engineering-from-scratch\n\n Learn AI Engineering! Learn it. Build it. Ship it for others.\n\n Python\n\n 82,621\n\n 14,915\n\n Built by\n\n 219 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "thesysdev",
+    "name": "openui",
+    "fullName": "thesysdev/openui",
+    "projectLink": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 21802,
+    "forks": 1706,
+    "deltaStars": 1187,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "i-subham23",
+        "profile": "https://github.com/i-subham23"
+      },
+      {
+        "login": "AbhinRustagi",
+        "profile": "https://github.com/AbhinRustagi"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ankit-thesys",
+        "profile": "https://github.com/ankit-thesys"
+      },
+      {
+        "login": "zahlekhan",
+        "profile": "https://github.com/zahlekhan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thesysdev /\n\n openui\n\n The Open Standard for Generative UI\n\n TypeScript\n\n 21,802\n\n 1,706\n\n Built by\n\n 1,187 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "elastic",
+    "name": "elasticsearch",
+    "fullName": "elastic/elasticsearch",
+    "projectLink": "https://github.com/elastic/elasticsearch",
+    "description": "Free and Open Source, Distributed, RESTful Search Engine",
+    "language": "Java",
+    "stars": 79165,
+    "forks": 26181,
+    "deltaStars": 18,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "elasticsearchmachine",
+        "profile": "https://github.com/elasticsearchmachine"
+      },
+      {
+        "login": "kimchy",
+        "profile": "https://github.com/kimchy"
+      },
+      {
+        "login": "martijnvg",
+        "profile": "https://github.com/martijnvg"
+      },
+      {
+        "login": "nik9000",
+        "profile": "https://github.com/nik9000"
+      },
+      {
+        "login": "s1monw",
+        "profile": "https://github.com/s1monw"
+      }
+    ],
+    "trendingSnippet": "Star\n\n elastic /\n\n elasticsearch\n\n Free and Open Source, Distributed, RESTful Search Engine\n\n Java\n\n 79,165\n\n 26,181\n\n Built by\n\n 18 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "nodejs",
+    "name": "node",
+    "fullName": "nodejs/node",
+    "projectLink": "https://github.com/nodejs/node",
+    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "language": "JavaScript",
+    "stars": 123788,
+    "forks": 38000,
+    "deltaStars": 45,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Trott",
+        "profile": "https://github.com/Trott"
+      },
+      {
+        "login": "ry",
+        "profile": "https://github.com/ry"
+      },
+      {
+        "login": "bnoordhuis",
+        "profile": "https://github.com/bnoordhuis"
+      },
+      {
+        "login": "addaleax",
+        "profile": "https://github.com/addaleax"
+      },
+      {
+        "login": "isaacs",
+        "profile": "https://github.com/isaacs"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n nodejs /\n\n node\n\n Node.js JavaScript runtime ✨🐢🚀✨\n\n JavaScript\n\n 123,788\n\n 38,000\n\n Built by\n\n 45 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "magnitudedev",
+    "name": "magnitude",
+    "fullName": "magnitudedev/magnitude",
+    "projectLink": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 13730,
+    "forks": 1157,
+    "deltaStars": 1409,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "anerli",
+        "profile": "https://github.com/anerli"
+      },
+      {
+        "login": "thrgreenwald",
+        "profile": "https://github.com/thrgreenwald"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ambikeesshh",
+        "profile": "https://github.com/ambikeesshh"
+      }
+    ],
+    "trendingSnippet": "Star\n\n magnitudedev /\n\n magnitude\n\n Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\n Rust\n\n 13,730\n\n 1,157\n\n Built by\n\n 1,409 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 9389,
+    "forks": 1848,
+    "deltaStars": 714,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 9,389\n\n 1,848\n\n Built by\n\n 714 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "unslothai",
+    "name": "unsloth",
+    "fullName": "unslothai/unsloth",
+    "projectLink": "https://github.com/unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 82638,
+    "forks": 7952,
+    "deltaStars": 465,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "danielhanchen",
+        "profile": "https://github.com/danielhanchen"
+      },
+      {
+        "login": "shimmyshimmer",
+        "profile": "https://github.com/shimmyshimmer"
+      },
+      {
+        "login": "NilayYadav",
+        "profile": "https://github.com/NilayYadav"
+      },
+      {
+        "login": "rolandtannous",
+        "profile": "https://github.com/rolandtannous"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n unslothai /\n\n unsloth\n\n Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\n Python\n\n 82,638\n\n 7,952\n\n Built by\n\n 465 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "rancher",
+    "name": "rancher",
+    "fullName": "rancher/rancher",
+    "projectLink": "https://github.com/rancher/rancher",
+    "description": "Complete container management platform",
+    "language": "Go",
+    "stars": 26272,
+    "forks": 3277,
+    "deltaStars": 14,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ibuildthecloud",
+        "profile": "https://github.com/ibuildthecloud"
+      },
+      {
+        "login": "kinarashah",
+        "profile": "https://github.com/kinarashah"
+      },
+      {
+        "login": "dramich",
+        "profile": "https://github.com/dramich"
+      },
+      {
+        "login": "jakefhyde",
+        "profile": "https://github.com/jakefhyde"
+      },
+      {
+        "login": "jiaqiluo",
+        "profile": "https://github.com/jiaqiluo"
+      }
+    ],
+    "trendingSnippet": "Star\n\n rancher /\n\n rancher\n\n Complete container management platform\n\n Go\n\n 26,272\n\n 3,277\n\n Built by\n\n 14 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "goharbor",
+    "name": "harbor",
+    "fullName": "goharbor/harbor",
+    "projectLink": "https://github.com/goharbor/harbor",
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "language": "Go",
+    "stars": 30123,
+    "forks": 5509,
+    "deltaStars": 24,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ywk253100",
+        "profile": "https://github.com/ywk253100"
+      },
+      {
+        "login": "reasonerjt",
+        "profile": "https://github.com/reasonerjt"
+      },
+      {
+        "login": "wy65701436",
+        "profile": "https://github.com/wy65701436"
+      },
+      {
+        "login": "steven-zou",
+        "profile": "https://github.com/steven-zou"
+      },
+      {
+        "login": "wknet123",
+        "profile": "https://github.com/wknet123"
+      }
+    ],
+    "trendingSnippet": "Star\n\n goharbor /\n\n harbor\n\n Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.\n\n Go\n\n 30,123\n\n 5,509\n\n Built by\n\n 24 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 16,
+    "owner": "zeux",
+    "name": "meshoptimizer",
+    "fullName": "zeux/meshoptimizer",
+    "projectLink": "https://github.com/zeux/meshoptimizer",
+    "description": "Mesh optimization library that makes meshes smaller and faster to render",
+    "language": "C++",
+    "stars": 9378,
+    "forks": 828,
+    "deltaStars": 27,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "zeux",
+        "profile": "https://github.com/zeux"
+      },
+      {
+        "login": "mosra",
+        "profile": "https://github.com/mosra"
+      },
+      {
+        "login": "corporateshark",
+        "profile": "https://github.com/corporateshark"
+      },
+      {
+        "login": "dtrebilco",
+        "profile": "https://github.com/dtrebilco"
+      },
+      {
+        "login": "l0calh05t",
+        "profile": "https://github.com/l0calh05t"
+      }
+    ],
+    "trendingSnippet": "Star\n\n zeux /\n\n meshoptimizer\n\n Mesh optimization library that makes meshes smaller and faster to render\n\n C++\n\n 9,378\n\n 828\n\n Built by\n\n 27 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 17,
+    "owner": "jesdga95",
+    "name": "basalt",
+    "fullName": "jesdga95/basalt",
+    "projectLink": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 4771,
+    "forks": 941,
+    "deltaStars": 618,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "jesdga95",
+        "profile": "https://github.com/jesdga95"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "giveen",
+        "profile": "https://github.com/giveen"
+      },
+      {
+        "login": "xyehya",
+        "profile": "https://github.com/xyehya"
+      },
+      {
+        "login": "florian862-art",
+        "profile": "https://github.com/florian862-art"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jesdga95 /\n\n basalt\n\n Local inference engine optimized for NVIDIA Blackwell\n\n C++\n\n 4,771\n\n 941\n\n Built by\n\n 618 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 18,
+    "owner": "prometheus",
+    "name": "prometheus",
+    "fullName": "prometheus/prometheus",
+    "projectLink": "https://github.com/prometheus/prometheus",
+    "description": "The Prometheus monitoring system and time series database.",
+    "language": "Go",
+    "stars": 68475,
+    "forks": 11158,
+    "deltaStars": 43,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "fabxc",
+        "profile": "https://github.com/fabxc"
+      },
+      {
+        "login": "juliusv",
+        "profile": "https://github.com/juliusv"
+      },
+      {
+        "login": "beorn7",
+        "profile": "https://github.com/beorn7"
+      },
+      {
+        "login": "bboreham",
+        "profile": "https://github.com/bboreham"
+      }
+    ],
+    "trendingSnippet": "Star\n\n prometheus /\n\n prometheus\n\n The Prometheus monitoring system and time series database.\n\n Go\n\n 68,475\n\n 11,158\n\n Built by\n\n 43 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 19,
+    "owner": "grafana",
+    "name": "loki",
+    "fullName": "grafana/loki",
+    "projectLink": "https://github.com/grafana/loki",
+    "description": "Like Prometheus, but for logs.",
+    "language": "Go",
+    "stars": 29592,
+    "forks": 4270,
+    "deltaStars": 29,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "JStickler",
+        "profile": "https://github.com/JStickler"
+      },
+      {
+        "login": "chaudum",
+        "profile": "https://github.com/chaudum"
+      },
+      {
+        "login": "cyriltovena",
+        "profile": "https://github.com/cyriltovena"
+      }
+    ],
+    "trendingSnippet": "Star\n\n grafana /\n\n loki\n\n Like Prometheus, but for logs.\n\n Go\n\n 29,592\n\n 4,270\n\n Built by\n\n 29 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 20,
+    "owner": "jackwener",
+    "name": "OpenCLI",
+    "fullName": "jackwener/OpenCLI",
+    "projectLink": "https://github.com/jackwener/OpenCLI",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "language": "JavaScript",
+    "stars": 32936,
+    "forks": 3305,
+    "deltaStars": 575,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "jackwener",
+        "profile": "https://github.com/jackwener"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Benjamin-eecs",
+        "profile": "https://github.com/Benjamin-eecs"
+      },
+      {
+        "login": "Astro-Han",
+        "profile": "https://github.com/Astro-Han"
+      },
+      {
+        "login": "huanghe",
+        "profile": "https://github.com/huanghe"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jackwener /\n\n OpenCLI\n\n Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.\n\n JavaScript\n\n 32,936\n\n 3,305\n\n Built by\n\n 575 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 21,
+    "owner": "andrewyng",
+    "name": "openworker",
+    "fullName": "andrewyng/openworker",
+    "projectLink": "https://github.com/andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": 22329,
+    "forks": 3299,
+    "deltaStars": 247,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rohitprasad15",
+        "profile": "https://github.com/rohitprasad15"
+      },
+      {
+        "login": "devikaverma",
+        "profile": "https://github.com/devikaverma"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rkfshakti",
+        "profile": "https://github.com/rkfshakti"
+      },
+      {
+        "login": "Ayushdevo",
+        "profile": "https://github.com/Ayushdevo"
+      }
+    ],
+    "trendingSnippet": "Star\n\n andrewyng /\n\n openworker\n\n Python\n\n 22,329\n\n 3,299\n\n Built by\n\n 247 stars today"
+  }
+]

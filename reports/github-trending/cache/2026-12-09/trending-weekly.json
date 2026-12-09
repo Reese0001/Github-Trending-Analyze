@@ -1,0 +1,537 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "VoltAgent",
+    "name": "awesome-design-md",
+    "fullName": "VoltAgent/awesome-design-md",
+    "projectLink": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "stars": 137761,
+    "forks": 15044,
+    "deltaStars": 7273,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "necatiozmen",
+        "profile": "https://github.com/necatiozmen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "omeraplak",
+        "profile": "https://github.com/omeraplak"
+      },
+      {
+        "login": "doanbactam",
+        "profile": "https://github.com/doanbactam"
+      },
+      {
+        "login": "LeeDoYup",
+        "profile": "https://github.com/LeeDoYup"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n VoltAgent /\n\n awesome-design-md\n\n A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n\n 137,761\n\n 15,044\n\n Built by\n\n 7,273 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "anthropics",
+    "name": "formal-math",
+    "fullName": "anthropics/formal-math",
+    "projectLink": "https://github.com/anthropics/formal-math",
+    "description": "",
+    "language": "Lean",
+    "stars": 2339,
+    "forks": 291,
+    "deltaStars": 804,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "eeeasley",
+        "profile": "https://github.com/eeeasley"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "jleder3",
+        "profile": "https://github.com/jleder3"
+      },
+      {
+        "login": "steinke-ant",
+        "profile": "https://github.com/steinke-ant"
+      },
+      {
+        "login": "rfurman",
+        "profile": "https://github.com/rfurman"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anthropics /\n\n formal-math\n\n Lean\n\n 2,339\n\n 291\n\n Built by\n\n 804 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "p-e-w",
+    "name": "heretic",
+    "fullName": "p-e-w/heretic",
+    "projectLink": "https://github.com/p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "stars": 46487,
+    "forks": 9282,
+    "deltaStars": 1942,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "p-e-w",
+        "profile": "https://github.com/p-e-w"
+      },
+      {
+        "login": "Vinay-Umrethe",
+        "profile": "https://github.com/Vinay-Umrethe"
+      },
+      {
+        "login": "anrp",
+        "profile": "https://github.com/anrp"
+      },
+      {
+        "login": "spikymoth",
+        "profile": "https://github.com/spikymoth"
+      }
+    ],
+    "trendingSnippet": "Star\n\n p-e-w /\n\n heretic\n\n Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\n\n Python\n\n 46,487\n\n 9,282\n\n Built by\n\n 1,942 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "jesdga95",
+    "name": "basalt",
+    "fullName": "jesdga95/basalt",
+    "projectLink": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 4771,
+    "forks": 941,
+    "deltaStars": 1879,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "jesdga95",
+        "profile": "https://github.com/jesdga95"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "giveen",
+        "profile": "https://github.com/giveen"
+      },
+      {
+        "login": "xyehya",
+        "profile": "https://github.com/xyehya"
+      },
+      {
+        "login": "florian862-art",
+        "profile": "https://github.com/florian862-art"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jesdga95 /\n\n basalt\n\n Local inference engine optimized for NVIDIA Blackwell\n\n C++\n\n 4,771\n\n 941\n\n Built by\n\n 1,879 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 167704,
+    "forks": 10779,
+    "deltaStars": 17137,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 167,704\n\n 10,779\n\n Built by\n\n 17,137 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "andrewyng",
+    "name": "openworker",
+    "fullName": "andrewyng/openworker",
+    "projectLink": "https://github.com/andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": 22329,
+    "forks": 3299,
+    "deltaStars": 2300,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "rohitprasad15",
+        "profile": "https://github.com/rohitprasad15"
+      },
+      {
+        "login": "devikaverma",
+        "profile": "https://github.com/devikaverma"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rkfshakti",
+        "profile": "https://github.com/rkfshakti"
+      },
+      {
+        "login": "Ayushdevo",
+        "profile": "https://github.com/Ayushdevo"
+      }
+    ],
+    "trendingSnippet": "Star\n\n andrewyng /\n\n openworker\n\n Python\n\n 22,329\n\n 3,299\n\n Built by\n\n 2,300 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "magnitudedev",
+    "name": "magnitude",
+    "fullName": "magnitudedev/magnitude",
+    "projectLink": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 13730,
+    "forks": 1157,
+    "deltaStars": 3172,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "anerli",
+        "profile": "https://github.com/anerli"
+      },
+      {
+        "login": "thrgreenwald",
+        "profile": "https://github.com/thrgreenwald"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ambikeesshh",
+        "profile": "https://github.com/ambikeesshh"
+      }
+    ],
+    "trendingSnippet": "Star\n\n magnitudedev /\n\n magnitude\n\n Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\n Rust\n\n 13,730\n\n 1,157\n\n Built by\n\n 3,172 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "bitcoin",
+    "name": "bitcoin",
+    "fullName": "bitcoin/bitcoin",
+    "projectLink": "https://github.com/bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 92235,
+    "forks": 39857,
+    "deltaStars": 1486,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "laanwj",
+        "profile": "https://github.com/laanwj"
+      },
+      {
+        "login": "fanquake",
+        "profile": "https://github.com/fanquake"
+      },
+      {
+        "login": "achow101",
+        "profile": "https://github.com/achow101"
+      },
+      {
+        "login": "sipa",
+        "profile": "https://github.com/sipa"
+      },
+      {
+        "login": "hebasto",
+        "profile": "https://github.com/hebasto"
+      }
+    ],
+    "trendingSnippet": "Star\n\n bitcoin /\n\n bitcoin\n\n Bitcoin Core integration/staging tree\n\n C++\n\n 92,235\n\n 39,857\n\n Built by\n\n 1,486 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "jundot",
+    "name": "omlx",
+    "fullName": "jundot/omlx",
+    "projectLink": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "stars": 25204,
+    "forks": 2605,
+    "deltaStars": 1007,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "jundot",
+        "profile": "https://github.com/jundot"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cfbraun",
+        "profile": "https://github.com/cfbraun"
+      },
+      {
+        "login": "LXD-8",
+        "profile": "https://github.com/LXD-8"
+      }
+    ],
+    "trendingSnippet": "Star\n\n jundot /\n\n omlx\n\n LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\n Python\n\n 25,204\n\n 2,605\n\n Built by\n\n 1,007 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "mvanhorn",
+    "name": "last30days-skill",
+    "fullName": "mvanhorn/last30days-skill",
+    "projectLink": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "language": "Python",
+    "stars": 82552,
+    "forks": 7504,
+    "deltaStars": 3692,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "tmchow",
+        "profile": "https://github.com/tmchow"
+      },
+      {
+        "login": "iliaal",
+        "profile": "https://github.com/iliaal"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mvanhorn /\n\n last30days-skill\n\n The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\n Python\n\n 82,552\n\n 7,504\n\n Built by\n\n 3,692 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "kunkundi",
+    "name": "crossdesk",
+    "fullName": "kunkundi/crossdesk",
+    "projectLink": "https://github.com/kunkundi/crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "language": "C++",
+    "stars": 12903,
+    "forks": 1415,
+    "deltaStars": 2514,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "kunkundi",
+        "profile": "https://github.com/kunkundi"
+      },
+      {
+        "login": "pzcn",
+        "profile": "https://github.com/pzcn"
+      },
+      {
+        "login": "kaipol",
+        "profile": "https://github.com/kaipol"
+      },
+      {
+        "login": "jihtsan",
+        "profile": "https://github.com/jihtsan"
+      },
+      {
+        "login": "Altairpaca",
+        "profile": "https://github.com/Altairpaca"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n kunkundi /\n\n crossdesk\n\n A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。\n\n C++\n\n 12,903\n\n 1,415\n\n Built by\n\n 2,514 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "zhouxiaoka",
+    "name": "autoclip",
+    "fullName": "zhouxiaoka/autoclip",
+    "projectLink": "https://github.com/zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "language": "Python",
+    "stars": 23484,
+    "forks": 3030,
+    "deltaStars": 3360,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "zhouxiaoka",
+        "profile": "https://github.com/zhouxiaoka"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "codex",
+        "profile": "https://github.com/codex"
+      },
+      {
+        "login": "HEOJUNFO",
+        "profile": "https://github.com/HEOJUNFO"
+      }
+    ],
+    "trendingSnippet": "Star\n\n zhouxiaoka /\n\n autoclip\n\n AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。\n\n Python\n\n 23,484\n\n 3,030\n\n Built by\n\n 3,360 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "cursor",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "projectLink": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 22635,
+    "forks": 2664,
+    "deltaStars": 1782,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "poteto",
+        "profile": "https://github.com/poteto"
+      },
+      {
+        "login": "djiang-jq",
+        "profile": "https://github.com/djiang-jq"
+      },
+      {
+        "login": "minupalaniappan",
+        "profile": "https://github.com/minupalaniappan"
+      },
+      {
+        "login": "ericzakariasson",
+        "profile": "https://github.com/ericzakariasson"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cursor /\n\n plugins\n\n Cursor plugin specification and official plugins\n\n TypeScript\n\n 22,635\n\n 2,664\n\n Built by\n\n 1,782 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "cathrynlavery",
+    "name": "diagram-design",
+    "fullName": "cathrynlavery/diagram-design",
+    "projectLink": "https://github.com/cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "language": "HTML",
+    "stars": 80932,
+    "forks": 5558,
+    "deltaStars": 3943,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cathrynlavery",
+        "profile": "https://github.com/cathrynlavery"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n cathrynlavery /\n\n diagram-design\n\n Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\n HTML\n\n 80,932\n\n 5,558\n\n Built by\n\n 3,943 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 15,
+    "owner": "Infisical",
+    "name": "infisical",
+    "fullName": "Infisical/infisical",
+    "projectLink": "https://github.com/Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "stars": 33432,
+    "forks": 2917,
+    "deltaStars": 2408,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "varonix0",
+        "profile": "https://github.com/varonix0"
+      },
+      {
+        "login": "maidul98",
+        "profile": "https://github.com/maidul98"
+      },
+      {
+        "login": "akhilmhdh",
+        "profile": "https://github.com/akhilmhdh"
+      },
+      {
+        "login": "scott-ray-wilson",
+        "profile": "https://github.com/scott-ray-wilson"
+      },
+      {
+        "login": "sheensantoscapadngan",
+        "profile": "https://github.com/sheensantoscapadngan"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Infisical /\n\n infisical\n\n Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n TypeScript\n\n 33,432\n\n 2,917\n\n Built by\n\n 2,408 stars this week"
+  }
+]

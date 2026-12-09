@@ -1,0 +1,603 @@
+[
+  {
+    "period": "monthly",
+    "rank": 1,
+    "owner": "elementalsouls",
+    "name": "Claude-BugHunter",
+    "fullName": "elementalsouls/Claude-BugHunter",
+    "projectLink": "https://github.com/elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructu...",
+    "language": "Python",
+    "stars": 36840,
+    "forks": 3462,
+    "deltaStars": 31462,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "elementalsouls",
+        "profile": "https://github.com/elementalsouls"
+      },
+      {
+        "login": "injectifytest",
+        "profile": "https://github.com/injectifytest"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n elementalsouls /\n\n Claude-BugHunter\n\n A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\n Python\n\n 36,840\n\n 3,462\n\n Built by\n\n 31,462 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 2,
+    "owner": "google-labs-code",
+    "name": "stitch-skills",
+    "fullName": "google-labs-code/stitch-skills",
+    "projectLink": "https://github.com/google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "stars": 17470,
+    "forks": 1818,
+    "deltaStars": 8707,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "JLXIA",
+        "profile": "https://github.com/JLXIA"
+      },
+      {
+        "login": "davideast",
+        "profile": "https://github.com/davideast"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "Emp1500",
+        "profile": "https://github.com/Emp1500"
+      },
+      {
+        "login": "dalmaer",
+        "profile": "https://github.com/dalmaer"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-labs-code /\n\n stitch-skills\n\n A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.\n\n TypeScript\n\n 17,470\n\n 1,818\n\n Built by\n\n 8,707 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 3,
+    "owner": "backnotprop",
+    "name": "plannotator",
+    "fullName": "backnotprop/plannotator",
+    "projectLink": "https://github.com/backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "stars": 17001,
+    "forks": 1394,
+    "deltaStars": 7132,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "backnotprop",
+        "profile": "https://github.com/backnotprop"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Juupeee",
+        "profile": "https://github.com/Juupeee"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "Raj1v",
+        "profile": "https://github.com/Raj1v"
+      }
+    ],
+    "trendingSnippet": "Star\n\n backnotprop /\n\n plannotator\n\n The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.\n\n TypeScript\n\n 17,001\n\n 1,394\n\n Built by\n\n 7,132 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 4,
+    "owner": "mvanhorn",
+    "name": "last30days-skill",
+    "fullName": "mvanhorn/last30days-skill",
+    "projectLink": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "language": "Python",
+    "stars": 82552,
+    "forks": 7504,
+    "deltaStars": 15596,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "tmchow",
+        "profile": "https://github.com/tmchow"
+      },
+      {
+        "login": "iliaal",
+        "profile": "https://github.com/iliaal"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mvanhorn /\n\n last30days-skill\n\n The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\n Python\n\n 82,552\n\n 7,504\n\n Built by\n\n 15,596 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 5,
+    "owner": "anthropics",
+    "name": "skills",
+    "fullName": "anthropics/skills",
+    "projectLink": "https://github.com/anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "stars": 206085,
+    "forks": 24139,
+    "deltaStars": 17301,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "rlancemartin",
+        "profile": "https://github.com/rlancemartin"
+      },
+      {
+        "login": "klazuka",
+        "profile": "https://github.com/klazuka"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cj-ant",
+        "profile": "https://github.com/cj-ant"
+      },
+      {
+        "login": "ericharmeling",
+        "profile": "https://github.com/ericharmeling"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anthropics /\n\n skills\n\n Public repository for Agent Skills\n\n Python\n\n 206,085\n\n 24,139\n\n Built by\n\n 17,301 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 6,
+    "owner": "HKUDS",
+    "name": "CLI-Anything",
+    "fullName": "HKUDS/CLI-Anything",
+    "projectLink": "https://github.com/HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "stars": 72082,
+    "forks": 6655,
+    "deltaStars": 13760,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "yuh-yang",
+        "profile": "https://github.com/yuh-yang"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "AiMiDi",
+        "profile": "https://github.com/AiMiDi"
+      },
+      {
+        "login": "omerarslan0",
+        "profile": "https://github.com/omerarslan0"
+      },
+      {
+        "login": "hito0512",
+        "profile": "https://github.com/hito0512"
+      }
+    ],
+    "trendingSnippet": "Star\n\n HKUDS /\n\n CLI-Anything\n\n \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n Python\n\n 72,082\n\n 6,655\n\n Built by\n\n 13,760 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 7,
+    "owner": "p-e-w",
+    "name": "heretic",
+    "fullName": "p-e-w/heretic",
+    "projectLink": "https://github.com/p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "stars": 46487,
+    "forks": 9282,
+    "deltaStars": 6583,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "p-e-w",
+        "profile": "https://github.com/p-e-w"
+      },
+      {
+        "login": "Vinay-Umrethe",
+        "profile": "https://github.com/Vinay-Umrethe"
+      },
+      {
+        "login": "anrp",
+        "profile": "https://github.com/anrp"
+      },
+      {
+        "login": "spikymoth",
+        "profile": "https://github.com/spikymoth"
+      }
+    ],
+    "trendingSnippet": "Star\n\n p-e-w /\n\n heretic\n\n Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\n\n Python\n\n 46,487\n\n 9,282\n\n Built by\n\n 6,583 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 8,
+    "owner": "meta",
+    "name": "astryx",
+    "fullName": "meta/astryx",
+    "projectLink": "https://github.com/meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready",
+    "language": "TypeScript",
+    "stars": 35646,
+    "forks": 2785,
+    "deltaStars": 20739,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "cixzhang",
+        "profile": "https://github.com/cixzhang"
+      },
+      {
+        "login": "josephfarina",
+        "profile": "https://github.com/josephfarina"
+      },
+      {
+        "login": "rubyycheung",
+        "profile": "https://github.com/rubyycheung"
+      },
+      {
+        "login": "vjeux",
+        "profile": "https://github.com/vjeux"
+      }
+    ],
+    "trendingSnippet": "Star\n\n meta /\n\n astryx\n\n An open source design system that's fully customizable and agent ready\n\n TypeScript\n\n 35,646\n\n 2,785\n\n Built by\n\n 20,739 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 9,
+    "owner": "kajisho5",
+    "name": "ffmpeg-skill",
+    "fullName": "kajisho5/ffmpeg-skill",
+    "projectLink": "https://github.com/kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "stars": 15315,
+    "forks": 1167,
+    "deltaStars": 10400,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "kajisho5",
+        "profile": "https://github.com/kajisho5"
+      },
+      {
+        "login": "Ethereal49",
+        "profile": "https://github.com/Ethereal49"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n kajisho5 /\n\n ffmpeg-skill\n\n Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.\n\n Python\n\n 15,315\n\n 1,167\n\n Built by\n\n 10,400 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 10,
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "fullName": "pingdotgg/t3code",
+    "projectLink": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 93909,
+    "forks": 16046,
+    "deltaStars": 41921,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "juliusmarminge",
+        "profile": "https://github.com/juliusmarminge"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maria-rcks",
+        "profile": "https://github.com/maria-rcks"
+      },
+      {
+        "login": "t3dotgg",
+        "profile": "https://github.com/t3dotgg"
+      },
+      {
+        "login": "saphid",
+        "profile": "https://github.com/saphid"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pingdotgg /\n\n t3code\n\n The best way to control Claude Code, Codex and more from any computer or phone\n\n TypeScript\n\n 93,909\n\n 16,046\n\n Built by\n\n 41,921 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 11,
+    "owner": "tradermonty",
+    "name": "claude-trading-skills",
+    "fullName": "tradermonty/claude-trading-skills",
+    "projectLink": "https://github.com/tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "stars": 10336,
+    "forks": 1543,
+    "deltaStars": 6588,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "tradermonty",
+        "profile": "https://github.com/tradermonty"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "pinewhite",
+        "profile": "https://github.com/pinewhite"
+      },
+      {
+        "login": "Max-Reisinger",
+        "profile": "https://github.com/Max-Reisinger"
+      }
+    ],
+    "trendingSnippet": "Star\n\n tradermonty /\n\n claude-trading-skills\n\n Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.\n\n Python\n\n 10,336\n\n 1,543\n\n Built by\n\n 6,588 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 12,
+    "owner": "ZhuLinsen",
+    "name": "daily_stock_analysis",
+    "fullName": "ZhuLinsen/daily_stock_analysis",
+    "projectLink": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "language": "Python",
+    "stars": 76976,
+    "forks": 59807,
+    "deltaStars": 9209,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "ZhuLinsen",
+        "profile": "https://github.com/ZhuLinsen"
+      },
+      {
+        "login": "massif-01",
+        "profile": "https://github.com/massif-01"
+      },
+      {
+        "login": "freesme",
+        "profile": "https://github.com/freesme"
+      },
+      {
+        "login": "Activer007",
+        "profile": "https://github.com/Activer007"
+      },
+      {
+        "login": "birdxs",
+        "profile": "https://github.com/birdxs"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n ZhuLinsen /\n\n daily_stock_analysis\n\n LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.\n\n Python\n\n 76,976\n\n 59,807\n\n Built by\n\n 9,209 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 13,
+    "owner": "obsidianmd",
+    "name": "obsidian-skills",
+    "fullName": "obsidianmd/obsidian-skills",
+    "projectLink": "https://github.com/obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "stars": 57488,
+    "forks": 4029,
+    "deltaStars": 6464,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "kepano",
+        "profile": "https://github.com/kepano"
+      },
+      {
+        "login": "kpeez",
+        "profile": "https://github.com/kpeez"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "catlee",
+        "profile": "https://github.com/catlee"
+      },
+      {
+        "login": "bencharoenwong",
+        "profile": "https://github.com/bencharoenwong"
+      }
+    ],
+    "trendingSnippet": "Star\n\n obsidianmd /\n\n obsidian-skills\n\n Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.\n\n Shell\n\n 57,488\n\n 4,029\n\n Built by\n\n 6,464 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 14,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 335170,
+    "forks": 29931,
+    "deltaStars": 24572,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 335,170\n\n 29,931\n\n Built by\n\n 24,572 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 15,
+    "owner": "LadybirdBrowser",
+    "name": "ladybird",
+    "fullName": "LadybirdBrowser/ladybird",
+    "projectLink": "https://github.com/LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "stars": 71125,
+    "forks": 3446,
+    "deltaStars": 4369,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "awesomekling",
+        "profile": "https://github.com/awesomekling"
+      },
+      {
+        "login": "trflynn89",
+        "profile": "https://github.com/trflynn89"
+      },
+      {
+        "login": "kalenikaliaksandr",
+        "profile": "https://github.com/kalenikaliaksandr"
+      },
+      {
+        "login": "AtkinsSJ",
+        "profile": "https://github.com/AtkinsSJ"
+      },
+      {
+        "login": "shannonbooth",
+        "profile": "https://github.com/shannonbooth"
+      }
+    ],
+    "trendingSnippet": "Star\n\n LadybirdBrowser /\n\n ladybird\n\n Truly independent web browser\n\n Rust\n\n 71,125\n\n 3,446\n\n Built by\n\n 4,369 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 16,
+    "owner": "jingyaogong",
+    "name": "minimind",
+    "fullName": "jingyaogong/minimind",
+    "projectLink": "https://github.com/jingyaogong/minimind",
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "language": "Python",
+    "stars": 76179,
+    "forks": 9964,
+    "deltaStars": 11339,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "jingyaogong",
+        "profile": "https://github.com/jingyaogong"
+      },
+      {
+        "login": "iomgaa-ycz",
+        "profile": "https://github.com/iomgaa-ycz"
+      },
+      {
+        "login": "Linxiushen",
+        "profile": "https://github.com/Linxiushen"
+      },
+      {
+        "login": "basil-k-aji-dev",
+        "profile": "https://github.com/basil-k-aji-dev"
+      },
+      {
+        "login": "readlnh",
+        "profile": "https://github.com/readlnh"
+      }
+    ],
+    "trendingSnippet": "Star\n\n jingyaogong /\n\n minimind\n\n 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\n Python\n\n 76,179\n\n 9,964\n\n Built by\n\n 11,339 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 17,
+    "owner": "ggml-org",
+    "name": "llama.cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "projectLink": "https://github.com/ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "language": "C++",
+    "stars": 138379,
+    "forks": 26886,
+    "deltaStars": 5822,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "ggerganov",
+        "profile": "https://github.com/ggerganov"
+      },
+      {
+        "login": "ngxson",
+        "profile": "https://github.com/ngxson"
+      },
+      {
+        "login": "CISC",
+        "profile": "https://github.com/CISC"
+      },
+      {
+        "login": "JohannesGaessler",
+        "profile": "https://github.com/JohannesGaessler"
+      },
+      {
+        "login": "slaren",
+        "profile": "https://github.com/slaren"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ggml-org /\n\n llama.cpp\n\n LLM inference in C/C++\n\n C++\n\n 138,379\n\n 26,886\n\n Built by\n\n 5,822 stars this month"
+  }
+]
