@@ -1,0 +1,681 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "thesysdev",
+    "name": "openui",
+    "fullName": "thesysdev/openui",
+    "projectLink": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 22295,
+    "forks": 1739,
+    "deltaStars": 6157,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "i-subham23",
+        "profile": "https://github.com/i-subham23"
+      },
+      {
+        "login": "AbhinRustagi",
+        "profile": "https://github.com/AbhinRustagi"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ankit-thesys",
+        "profile": "https://github.com/ankit-thesys"
+      },
+      {
+        "login": "zahlekhan",
+        "profile": "https://github.com/zahlekhan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thesysdev /\n\n openui\n\n The Open Standard for Generative UI\n\n TypeScript\n\n 22,295\n\n 1,739\n\n Built by\n\n 6,157 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "magnitudedev",
+    "name": "magnitude",
+    "fullName": "magnitudedev/magnitude",
+    "projectLink": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 15686,
+    "forks": 1297,
+    "deltaStars": 4609,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "anerli",
+        "profile": "https://github.com/anerli"
+      },
+      {
+        "login": "thrgreenwald",
+        "profile": "https://github.com/thrgreenwald"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ambikeesshh",
+        "profile": "https://github.com/ambikeesshh"
+      }
+    ],
+    "trendingSnippet": "Star\n\n magnitudedev /\n\n magnitude\n\n Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\n Rust\n\n 15,686\n\n 1,297\n\n Built by\n\n 4,609 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "jesdga95",
+    "name": "basalt",
+    "fullName": "jesdga95/basalt",
+    "projectLink": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 5409,
+    "forks": 1015,
+    "deltaStars": 2308,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "jesdga95",
+        "profile": "https://github.com/jesdga95"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "giveen",
+        "profile": "https://github.com/giveen"
+      },
+      {
+        "login": "xyehya",
+        "profile": "https://github.com/xyehya"
+      },
+      {
+        "login": "florian862-art",
+        "profile": "https://github.com/florian862-art"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jesdga95 /\n\n basalt\n\n Local inference engine optimized for NVIDIA Blackwell\n\n C++\n\n 5,409\n\n 1,015\n\n Built by\n\n 2,308 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "andrewyng",
+    "name": "openworker",
+    "fullName": "andrewyng/openworker",
+    "projectLink": "https://github.com/andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": 22742,
+    "forks": 3349,
+    "deltaStars": 2660,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "rohitprasad15",
+        "profile": "https://github.com/rohitprasad15"
+      },
+      {
+        "login": "devikaverma",
+        "profile": "https://github.com/devikaverma"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rkfshakti",
+        "profile": "https://github.com/rkfshakti"
+      },
+      {
+        "login": "Ayushdevo",
+        "profile": "https://github.com/Ayushdevo"
+      }
+    ],
+    "trendingSnippet": "Star\n\n andrewyng /\n\n openworker\n\n Python\n\n 22,742\n\n 3,349\n\n Built by\n\n 2,660 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "VoltAgent",
+    "name": "awesome-design-md",
+    "fullName": "VoltAgent/awesome-design-md",
+    "projectLink": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "stars": 138454,
+    "forks": 15101,
+    "deltaStars": 7360,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "necatiozmen",
+        "profile": "https://github.com/necatiozmen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "omeraplak",
+        "profile": "https://github.com/omeraplak"
+      },
+      {
+        "login": "doanbactam",
+        "profile": "https://github.com/doanbactam"
+      },
+      {
+        "login": "LeeDoYup",
+        "profile": "https://github.com/LeeDoYup"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n VoltAgent /\n\n awesome-design-md\n\n A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n\n 138,454\n\n 15,101\n\n Built by\n\n 7,360 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "Niko1221",
+    "name": "Strata",
+    "fullName": "Niko1221/Strata",
+    "projectLink": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 59399,
+    "forks": 6862,
+    "deltaStars": 8593,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Niko1221",
+        "profile": "https://github.com/Niko1221"
+      },
+      {
+        "login": "zacharyblasczyk",
+        "profile": "https://github.com/zacharyblasczyk"
+      },
+      {
+        "login": "LaurentZuijdwijk",
+        "profile": "https://github.com/LaurentZuijdwijk"
+      },
+      {
+        "login": "havok2-htwo",
+        "profile": "https://github.com/havok2-htwo"
+      },
+      {
+        "login": "Vop3p",
+        "profile": "https://github.com/Vop3p"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Niko1221 /\n\n Strata\n\n Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\n\n C++\n\n 59,399\n\n 6,862\n\n Built by\n\n 8,593 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "bitcoin",
+    "name": "bitcoin",
+    "fullName": "bitcoin/bitcoin",
+    "projectLink": "https://github.com/bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 92297,
+    "forks": 39870,
+    "deltaStars": 1541,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "laanwj",
+        "profile": "https://github.com/laanwj"
+      },
+      {
+        "login": "fanquake",
+        "profile": "https://github.com/fanquake"
+      },
+      {
+        "login": "achow101",
+        "profile": "https://github.com/achow101"
+      },
+      {
+        "login": "sipa",
+        "profile": "https://github.com/sipa"
+      },
+      {
+        "login": "hebasto",
+        "profile": "https://github.com/hebasto"
+      }
+    ],
+    "trendingSnippet": "Star\n\n bitcoin /\n\n bitcoin\n\n Bitcoin Core integration/staging tree\n\n C++\n\n 92,297\n\n 39,870\n\n Built by\n\n 1,541 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 171383,
+    "forks": 11003,
+    "deltaStars": 17969,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 171,383\n\n 11,003\n\n Built by\n\n 17,969 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "jundot",
+    "name": "omlx",
+    "fullName": "jundot/omlx",
+    "projectLink": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "stars": 25328,
+    "forks": 2622,
+    "deltaStars": 1097,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "jundot",
+        "profile": "https://github.com/jundot"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cfbraun",
+        "profile": "https://github.com/cfbraun"
+      },
+      {
+        "login": "LXD-8",
+        "profile": "https://github.com/LXD-8"
+      }
+    ],
+    "trendingSnippet": "Star\n\n jundot /\n\n omlx\n\n LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\n Python\n\n 25,328\n\n 2,622\n\n Built by\n\n 1,097 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "Infisical",
+    "name": "infisical",
+    "fullName": "Infisical/infisical",
+    "projectLink": "https://github.com/Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "stars": 33580,
+    "forks": 2927,
+    "deltaStars": 2562,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "varonix0",
+        "profile": "https://github.com/varonix0"
+      },
+      {
+        "login": "maidul98",
+        "profile": "https://github.com/maidul98"
+      },
+      {
+        "login": "akhilmhdh",
+        "profile": "https://github.com/akhilmhdh"
+      },
+      {
+        "login": "scott-ray-wilson",
+        "profile": "https://github.com/scott-ray-wilson"
+      },
+      {
+        "login": "sheensantoscapadngan",
+        "profile": "https://github.com/sheensantoscapadngan"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Infisical /\n\n infisical\n\n Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n TypeScript\n\n 33,580\n\n 2,927\n\n Built by\n\n 2,562 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "laravel",
+    "name": "rust",
+    "fullName": "laravel/rust",
+    "projectLink": "https://github.com/laravel/rust",
+    "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "language": "TypeScript",
+    "stars": 3053,
+    "forks": 162,
+    "deltaStars": 987,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "taylorotwell",
+        "profile": "https://github.com/taylorotwell"
+      },
+      {
+        "login": "ampagent",
+        "profile": "https://github.com/ampagent"
+      },
+      {
+        "login": "joetannenbaum",
+        "profile": "https://github.com/joetannenbaum"
+      },
+      {
+        "login": "Anthony14FR",
+        "profile": "https://github.com/Anthony14FR"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n laravel /\n\n rust\n\n Laravel Rust is a full-stack web framework for ambitious applications.\n\n TypeScript\n\n 3,053\n\n 162\n\n Built by\n\n 987 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "laravel",
+    "name": "rust-framework",
+    "fullName": "laravel/rust-framework",
+    "projectLink": "https://github.com/laravel/rust-framework",
+    "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "language": "Rust",
+    "stars": 1178,
+    "forks": 271,
+    "deltaStars": 366,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "taylorotwell",
+        "profile": "https://github.com/taylorotwell"
+      },
+      {
+        "login": "ampagent",
+        "profile": "https://github.com/ampagent"
+      },
+      {
+        "login": "sulimanbenhalim",
+        "profile": "https://github.com/sulimanbenhalim"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "AlfonsoCampodonico",
+        "profile": "https://github.com/AlfonsoCampodonico"
+      }
+    ],
+    "trendingSnippet": "Star\n\n laravel /\n\n rust-framework\n\n Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.\n\n Rust\n\n 1,178\n\n 271\n\n Built by\n\n 366 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "ArnasDon",
+    "name": "wacrm",
+    "fullName": "ArnasDon/wacrm",
+    "projectLink": "https://github.com/ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "language": "TypeScript",
+    "stars": 4217,
+    "forks": 7807,
+    "deltaStars": 1118,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "ArnasDon",
+        "profile": "https://github.com/ArnasDon"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ivanmercedes",
+        "profile": "https://github.com/ivanmercedes"
+      },
+      {
+        "login": "opastorello",
+        "profile": "https://github.com/opastorello"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ArnasDon /\n\n wacrm\n\n Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.\n\n TypeScript\n\n 4,217\n\n 7,807\n\n Built by\n\n 1,118 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 10384,
+    "forks": 1925,
+    "deltaStars": 2642,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 10,384\n\n 1,925\n\n Built by\n\n 2,642 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 15,
+    "owner": "cursor",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "projectLink": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 22930,
+    "forks": 2704,
+    "deltaStars": 1758,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "poteto",
+        "profile": "https://github.com/poteto"
+      },
+      {
+        "login": "djiang-jq",
+        "profile": "https://github.com/djiang-jq"
+      },
+      {
+        "login": "minupalaniappan",
+        "profile": "https://github.com/minupalaniappan"
+      },
+      {
+        "login": "ericzakariasson",
+        "profile": "https://github.com/ericzakariasson"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cursor /\n\n plugins\n\n Cursor plugin specification and official plugins\n\n TypeScript\n\n 22,930\n\n 2,704\n\n Built by\n\n 1,758 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 16,
+    "owner": "unslothai",
+    "name": "unsloth",
+    "fullName": "unslothai/unsloth",
+    "projectLink": "https://github.com/unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 83092,
+    "forks": 7991,
+    "deltaStars": 2189,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "danielhanchen",
+        "profile": "https://github.com/danielhanchen"
+      },
+      {
+        "login": "shimmyshimmer",
+        "profile": "https://github.com/shimmyshimmer"
+      },
+      {
+        "login": "NilayYadav",
+        "profile": "https://github.com/NilayYadav"
+      },
+      {
+        "login": "rolandtannous",
+        "profile": "https://github.com/rolandtannous"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n unslothai /\n\n unsloth\n\n Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\n Python\n\n 83,092\n\n 7,991\n\n Built by\n\n 2,189 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 17,
+    "owner": "tt-a1i",
+    "name": "archify",
+    "fullName": "tt-a1i/archify",
+    "projectLink": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "language": "JavaScript",
+    "stars": 107205,
+    "forks": 7420,
+    "deltaStars": 4378,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "tt-a1i",
+        "profile": "https://github.com/tt-a1i"
+      },
+      {
+        "login": "outlier27-cell",
+        "profile": "https://github.com/outlier27-cell"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "sunsunsun-java",
+        "profile": "https://github.com/sunsunsun-java"
+      }
+    ],
+    "trendingSnippet": "Star\n\n tt-a1i /\n\n archify\n\n Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.\n\n JavaScript\n\n 107,205\n\n 7,420\n\n Built by\n\n 4,378 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 18,
+    "owner": "figma",
+    "name": "mcp-server-guide",
+    "fullName": "figma/mcp-server-guide",
+    "projectLink": "https://github.com/figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "language": "Python",
+    "stars": 2549,
+    "forks": 299,
+    "deltaStars": 268,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "ebentley-figma",
+        "profile": "https://github.com/ebentley-figma"
+      },
+      {
+        "login": "dwong-figma",
+        "profile": "https://github.com/dwong-figma"
+      },
+      {
+        "login": "amuttur-figma",
+        "profile": "https://github.com/amuttur-figma"
+      },
+      {
+        "login": "mwilliams-figma",
+        "profile": "https://github.com/mwilliams-figma"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n figma /\n\n mcp-server-guide\n\n A guide on how to use the Figma MCP server\n\n Python\n\n 2,549\n\n 299\n\n Built by\n\n 268 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 19,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated wit...",
+    "language": "Python",
+    "stars": 21094,
+    "forks": 1984,
+    "deltaStars": 1119,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Star\n\n langbot-app /\n\n LangBot\n\n Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 21,094\n\n 1,984\n\n Built by\n\n 1,119 stars this week"
+  }
+]
