@@ -1,0 +1,505 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 36150,
+    "forks": 2462,
+    "deltaStars": 469,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 36,150\n\n 2,462\n\n Built by\n\n 469 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "cloudflare",
+    "name": "security-audit-skill",
+    "fullName": "cloudflare/security-audit-skill",
+    "projectLink": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "language": "JavaScript",
+    "stars": 84439,
+    "forks": 5792,
+    "deltaStars": 453,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "literally-dan",
+        "profile": "https://github.com/literally-dan"
+      },
+      {
+        "login": "CooperSheroy",
+        "profile": "https://github.com/CooperSheroy"
+      },
+      {
+        "login": "kennysarnoski-jarvis",
+        "profile": "https://github.com/kennysarnoski-jarvis"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cloudflare /\n\n security-audit-skill\n\n A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n JavaScript\n\n 84,439\n\n 5,792\n\n Built by\n\n 453 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek...",
+    "language": "Python",
+    "stars": 22614,
+    "forks": 2148,
+    "deltaStars": 1555,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Star\n\n langbot-app /\n\n LangBot\n\n AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 22,614\n\n 2,148\n\n Built by\n\n 1,555 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "koala73",
+    "name": "worldmonitor",
+    "fullName": "koala73/worldmonitor",
+    "projectLink": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "language": "TypeScript",
+    "stars": 92642,
+    "forks": 14518,
+    "deltaStars": 673,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "koala73",
+        "profile": "https://github.com/koala73"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "SebastienMelki",
+        "profile": "https://github.com/SebastienMelki"
+      }
+    ],
+    "trendingSnippet": "Star\n\n koala73 /\n\n worldmonitor\n\n Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\n\n TypeScript\n\n 92,642\n\n 14,518\n\n Built by\n\n 673 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "KKKKhazix",
+    "name": "khazix-skills",
+    "fullName": "KKKKhazix/khazix-skills",
+    "projectLink": "https://github.com/KKKKhazix/khazix-skills",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "language": "Python",
+    "stars": 23331,
+    "forks": 2443,
+    "deltaStars": 175,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "KKKKhazix",
+        "profile": "https://github.com/KKKKhazix"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "0xbillw",
+        "profile": "https://github.com/0xbillw"
+      },
+      {
+        "login": "TZPlus",
+        "profile": "https://github.com/TZPlus"
+      },
+      {
+        "login": "GGjobs",
+        "profile": "https://github.com/GGjobs"
+      }
+    ],
+    "trendingSnippet": "Star\n\n KKKKhazix /\n\n khazix-skills\n\n 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents\n\n Python\n\n 23,331\n\n 2,443\n\n Built by\n\n 175 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "hindsightai",
+    "name": "hindsight",
+    "fullName": "hindsightai/hindsight",
+    "projectLink": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "language": "Python",
+    "stars": 70242,
+    "forks": 8562,
+    "deltaStars": 1288,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "nicoloboschi",
+        "profile": "https://github.com/nicoloboschi"
+      },
+      {
+        "login": "benfrank241",
+        "profile": "https://github.com/benfrank241"
+      },
+      {
+        "login": "cdbartholomew",
+        "profile": "https://github.com/cdbartholomew"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "r266-tech",
+        "profile": "https://github.com/r266-tech"
+      }
+    ],
+    "trendingSnippet": "Star\n\n hindsightai /\n\n hindsight\n\n Hindsight: Agent Memory That Learns\n\n Python\n\n 70,242\n\n 8,562\n\n Built by\n\n 1,288 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "forcedotcom",
+    "name": "sf-skills",
+    "fullName": "forcedotcom/sf-skills",
+    "projectLink": "https://github.com/forcedotcom/sf-skills",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "language": "Python",
+    "stars": 1441,
+    "forks": 496,
+    "deltaStars": 213,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "svc-idee-bot",
+        "profile": "https://github.com/svc-idee-bot"
+      },
+      {
+        "login": "actions-user",
+        "profile": "https://github.com/actions-user"
+      },
+      {
+        "login": "hsinghbisht-sfdc",
+        "profile": "https://github.com/hsinghbisht-sfdc"
+      },
+      {
+        "login": "k-j-kim",
+        "profile": "https://github.com/k-j-kim"
+      },
+      {
+        "login": "gbockus-sf",
+        "profile": "https://github.com/gbockus-sf"
+      }
+    ],
+    "trendingSnippet": "Star\n\n forcedotcom /\n\n sf-skills\n\n Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\n\n Python\n\n 1,441\n\n 496\n\n Built by\n\n 213 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "MiniMax-AI",
+    "name": "minimax-code",
+    "fullName": "MiniMax-AI/minimax-code",
+    "projectLink": "https://github.com/MiniMax-AI/minimax-code",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "language": "TypeScript",
+    "stars": 3204,
+    "forks": 440,
+    "deltaStars": 413,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "hetaoBackend",
+        "profile": "https://github.com/hetaoBackend"
+      },
+      {
+        "login": "SaladDay",
+        "profile": "https://github.com/SaladDay"
+      },
+      {
+        "login": "yujiachen-y",
+        "profile": "https://github.com/yujiachen-y"
+      },
+      {
+        "login": "1anZhang",
+        "profile": "https://github.com/1anZhang"
+      },
+      {
+        "login": "zephyr-fallow",
+        "profile": "https://github.com/zephyr-fallow"
+      }
+    ],
+    "trendingSnippet": "Star\n\n MiniMax-AI /\n\n minimax-code\n\n MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints\n\n TypeScript\n\n 3,204\n\n 440\n\n Built by\n\n 413 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "MervinPraison",
+    "name": "PraisonAI",
+    "fullName": "MervinPraison/PraisonAI",
+    "projectLink": "https://github.com/MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "language": "Python",
+    "stars": 9934,
+    "forks": 1693,
+    "deltaStars": 24,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "MervinPraison",
+        "profile": "https://github.com/MervinPraison"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n MervinPraison /\n\n PraisonAI\n\n Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\n\n Python\n\n 9,934\n\n 1,693\n\n Built by\n\n 24 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "DietrichGebert",
+    "name": "ponytail",
+    "fullName": "DietrichGebert/ponytail",
+    "projectLink": "https://github.com/DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "language": "JavaScript",
+    "stars": 208856,
+    "forks": 12137,
+    "deltaStars": 645,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "DietrichGebert",
+        "profile": "https://github.com/DietrichGebert"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      },
+      {
+        "login": "Lakshya77089",
+        "profile": "https://github.com/Lakshya77089"
+      },
+      {
+        "login": "dhedhialy",
+        "profile": "https://github.com/dhedhialy"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n DietrichGebert /\n\n ponytail\n\n Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n JavaScript\n\n 208,856\n\n 12,137\n\n Built by\n\n 645 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "weave-os",
+    "name": "router",
+    "fullName": "weave-os/router",
+    "projectLink": "https://github.com/weave-os/router",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "language": "Go",
+    "stars": 5855,
+    "forks": 298,
+    "deltaStars": 65,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "steventohme",
+        "profile": "https://github.com/steventohme"
+      },
+      {
+        "login": "aminsamir45",
+        "profile": "https://github.com/aminsamir45"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "weave-router",
+        "profile": "https://github.com/weave-router"
+      }
+    ],
+    "trendingSnippet": "Star\n\n weave-os /\n\n router\n\n Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.\n\n Go\n\n 5,855\n\n 298\n\n Built by\n\n 65 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "PathOfBuildingCommunity",
+    "name": "PathOfBuilding-PoE2",
+    "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "projectLink": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "language": "Lua",
+    "stars": 2033,
+    "forks": 566,
+    "deltaStars": 12,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Wires77",
+        "profile": "https://github.com/Wires77"
+      },
+      {
+        "login": "LocalIdentity",
+        "profile": "https://github.com/LocalIdentity"
+      },
+      {
+        "login": "ppoelzl",
+        "profile": "https://github.com/ppoelzl"
+      },
+      {
+        "login": "Blitz54",
+        "profile": "https://github.com/Blitz54"
+      }
+    ],
+    "trendingSnippet": "Star\n\n PathOfBuildingCommunity /\n\n PathOfBuilding-PoE2\n\n Lua\n\n 2,033\n\n 566\n\n Built by\n\n 12 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "XiaomingX",
+    "name": "ai-money-maker-handbook",
+    "fullName": "XiaomingX/ai-money-maker-handbook",
+    "projectLink": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "language": "CSS",
+    "stars": 11804,
+    "forks": 1085,
+    "deltaStars": 1312,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "XiaomingX",
+        "profile": "https://github.com/XiaomingX"
+      }
+    ],
+    "trendingSnippet": "Star\n\n XiaomingX /\n\n ai-money-maker-handbook\n\n ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.\n\n CSS\n\n 11,804\n\n 1,085\n\n Built by\n\n 1,312 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "zed-industries",
+    "name": "gpui",
+    "fullName": "zed-industries/gpui",
+    "projectLink": "https://github.com/zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "language": "Rust",
+    "stars": 5072,
+    "forks": 196,
+    "deltaStars": 1078,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Veykril",
+        "profile": "https://github.com/Veykril"
+      },
+      {
+        "login": "Anthony-Eid",
+        "profile": "https://github.com/Anthony-Eid"
+      },
+      {
+        "login": "reflectronic",
+        "profile": "https://github.com/reflectronic"
+      },
+      {
+        "login": "SomeoneToIgnore",
+        "profile": "https://github.com/SomeoneToIgnore"
+      },
+      {
+        "login": "ConradIrwin",
+        "profile": "https://github.com/ConradIrwin"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n zed-industries /\n\n gpui\n\n A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\n\n Rust\n\n 5,072\n\n 196\n\n Built by\n\n 1,078 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "xtool-org",
+    "name": "xtool",
+    "fullName": "xtool-org/xtool",
+    "projectLink": "https://github.com/xtool-org/xtool",
+    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "language": "Swift",
+    "stars": 17192,
+    "forks": 1127,
+    "deltaStars": 531,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "kabiroberai",
+        "profile": "https://github.com/kabiroberai"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ap-1",
+        "profile": "https://github.com/ap-1"
+      },
+      {
+        "login": "reklis",
+        "profile": "https://github.com/reklis"
+      },
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      }
+    ],
+    "trendingSnippet": "Star\n\n xtool-org /\n\n xtool\n\n Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.\n\n Swift\n\n 17,192\n\n 1,127\n\n Built by\n\n 531 stars today"
+  }
+]
