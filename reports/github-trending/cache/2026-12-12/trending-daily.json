@@ -1,0 +1,414 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 37399,
+    "forks": 2515,
+    "deltaStars": 1273,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 37,399\n\n 2,515\n\n Built by\n\n 1,273 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "zed-industries",
+    "name": "gpui",
+    "fullName": "zed-industries/gpui",
+    "projectLink": "https://github.com/zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "language": "Rust",
+    "stars": 5694,
+    "forks": 334,
+    "deltaStars": 648,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Veykril",
+        "profile": "https://github.com/Veykril"
+      },
+      {
+        "login": "Anthony-Eid",
+        "profile": "https://github.com/Anthony-Eid"
+      },
+      {
+        "login": "reflectronic",
+        "profile": "https://github.com/reflectronic"
+      },
+      {
+        "login": "SomeoneToIgnore",
+        "profile": "https://github.com/SomeoneToIgnore"
+      },
+      {
+        "login": "ConradIrwin",
+        "profile": "https://github.com/ConradIrwin"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n zed-industries /\n\n gpui\n\n A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\n\n Rust\n\n 5,694\n\n 334\n\n Built by\n\n 648 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT...",
+    "language": "Python",
+    "stars": 23527,
+    "forks": 2299,
+    "deltaStars": 926,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Star\n\n langbot-app /\n\n LangBot\n\n AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 23,527\n\n 2,299\n\n Built by\n\n 926 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "BaaRai",
+    "name": "ARTEX",
+    "fullName": "BaaRai/ARTEX",
+    "projectLink": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 38541,
+    "forks": 13939,
+    "deltaStars": 1501,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "BaaRai",
+        "profile": "https://github.com/BaaRai"
+      },
+      {
+        "login": "Autumn-27",
+        "profile": "https://github.com/Autumn-27"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Coff0xc",
+        "profile": "https://github.com/Coff0xc"
+      },
+      {
+        "login": "neouks",
+        "profile": "https://github.com/neouks"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BaaRai /\n\n ARTEX\n\n ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.\n\n Go\n\n 38,541\n\n 13,939\n\n Built by\n\n 1,501 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "PathOfBuildingCommunity",
+    "name": "PathOfBuilding-PoE2",
+    "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "projectLink": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "language": "Lua",
+    "stars": 2141,
+    "forks": 668,
+    "deltaStars": 108,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Wires77",
+        "profile": "https://github.com/Wires77"
+      },
+      {
+        "login": "LocalIdentity",
+        "profile": "https://github.com/LocalIdentity"
+      },
+      {
+        "login": "ppoelzl",
+        "profile": "https://github.com/ppoelzl"
+      },
+      {
+        "login": "Blitz54",
+        "profile": "https://github.com/Blitz54"
+      }
+    ],
+    "trendingSnippet": "Star\n\n PathOfBuildingCommunity /\n\n PathOfBuilding-PoE2\n\n Lua\n\n 2,141\n\n 668\n\n Built by\n\n 108 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "cloudflare",
+    "name": "security-audit-skill",
+    "fullName": "cloudflare/security-audit-skill",
+    "projectLink": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "language": "JavaScript",
+    "stars": 85840,
+    "forks": 5969,
+    "deltaStars": 1418,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "literally-dan",
+        "profile": "https://github.com/literally-dan"
+      },
+      {
+        "login": "CooperSheroy",
+        "profile": "https://github.com/CooperSheroy"
+      },
+      {
+        "login": "kennysarnoski-jarvis",
+        "profile": "https://github.com/kennysarnoski-jarvis"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cloudflare /\n\n security-audit-skill\n\n A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n JavaScript\n\n 85,840\n\n 5,969\n\n Built by\n\n 1,418 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "koala73",
+    "name": "worldmonitor",
+    "fullName": "koala73/worldmonitor",
+    "projectLink": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "language": "TypeScript",
+    "stars": 93217,
+    "forks": 14668,
+    "deltaStars": 608,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "koala73",
+        "profile": "https://github.com/koala73"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "SebastienMelki",
+        "profile": "https://github.com/SebastienMelki"
+      }
+    ],
+    "trendingSnippet": "Star\n\n koala73 /\n\n worldmonitor\n\n Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\n\n TypeScript\n\n 93,217\n\n 14,668\n\n Built by\n\n 608 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "CopilotKit",
+    "name": "OpenBot",
+    "fullName": "CopilotKit/OpenBot",
+    "projectLink": "https://github.com/CopilotKit/OpenBot",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "language": "TypeScript",
+    "stars": 15324,
+    "forks": 1974,
+    "deltaStars": 223,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "davidmckayv",
+        "profile": "https://github.com/davidmckayv"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "guidovizoso",
+        "profile": "https://github.com/guidovizoso"
+      },
+      {
+        "login": "kevin9327",
+        "profile": "https://github.com/kevin9327"
+      }
+    ],
+    "trendingSnippet": "Star\n\n CopilotKit /\n\n OpenBot\n\n The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.\n\n TypeScript\n\n 15,324\n\n 1,974\n\n Built by\n\n 223 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 270842,
+    "forks": 61912,
+    "deltaStars": 336,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 270,842\n\n 61,912\n\n Built by\n\n 336 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "DietrichGebert",
+    "name": "ponytail",
+    "fullName": "DietrichGebert/ponytail",
+    "projectLink": "https://github.com/DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "language": "JavaScript",
+    "stars": 209959,
+    "forks": 12320,
+    "deltaStars": 1110,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "DietrichGebert",
+        "profile": "https://github.com/DietrichGebert"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      },
+      {
+        "login": "Lakshya77089",
+        "profile": "https://github.com/Lakshya77089"
+      },
+      {
+        "login": "dhedhialy",
+        "profile": "https://github.com/dhedhialy"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n DietrichGebert /\n\n ponytail\n\n Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n JavaScript\n\n 209,959\n\n 12,320\n\n Built by\n\n 1,110 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "weave-os",
+    "name": "router",
+    "fullName": "weave-os/router",
+    "projectLink": "https://github.com/weave-os/router",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "language": "Go",
+    "stars": 6145,
+    "forks": 314,
+    "deltaStars": 293,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "steventohme",
+        "profile": "https://github.com/steventohme"
+      },
+      {
+        "login": "aminsamir45",
+        "profile": "https://github.com/aminsamir45"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "weave-router",
+        "profile": "https://github.com/weave-router"
+      }
+    ],
+    "trendingSnippet": "Star\n\n weave-os /\n\n router\n\n Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.\n\n Go\n\n 6,145\n\n 314\n\n Built by\n\n 293 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "twobirdsfly",
+    "name": "Hentai-Park",
+    "fullName": "twobirdsfly/Hentai-Park",
+    "projectLink": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offli...",
+    "language": "TypeScript",
+    "stars": 9060,
+    "forks": 947,
+    "deltaStars": 1638,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "twobirdsfly",
+        "profile": "https://github.com/twobirdsfly"
+      },
+      {
+        "login": "wym572",
+        "profile": "https://github.com/wym572"
+      },
+      {
+        "login": "rangerTao",
+        "profile": "https://github.com/rangerTao"
+      },
+      {
+        "login": "dclindev",
+        "profile": "https://github.com/dclindev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n twobirdsfly /\n\n Hentai-Park\n\n 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\n TypeScript\n\n 9,060\n\n 947\n\n Built by\n\n 1,638 stars today"
+  }
+]
