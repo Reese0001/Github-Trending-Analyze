@@ -1,0 +1,463 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "heygen-com",
+    "name": "hyperframes",
+    "fullName": "heygen-com/hyperframes",
+    "projectLink": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "language": "TypeScript",
+    "stars": 102508,
+    "forks": 9721,
+    "deltaStars": 2731,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "miguel-heygen",
+        "profile": "https://github.com/miguel-heygen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "vanceingalls",
+        "profile": "https://github.com/vanceingalls"
+      },
+      {
+        "login": "jrusso1020",
+        "profile": "https://github.com/jrusso1020"
+      },
+      {
+        "login": "ukimsanov",
+        "profile": "https://github.com/ukimsanov"
+      }
+    ],
+    "trendingSnippet": "Star\n\n heygen-com /\n\n hyperframes\n\n Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\n TypeScript\n\n 102,508\n\n 9,721\n\n Built by\n\n 2,731 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 39835,
+    "forks": 2825,
+    "deltaStars": 1059,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 39,835\n\n 2,825\n\n Built by\n\n 1,059 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "abhinavxd",
+    "name": "libredesk",
+    "fullName": "abhinavxd/libredesk",
+    "projectLink": "https://github.com/abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "language": "Go",
+    "stars": 4560,
+    "forks": 598,
+    "deltaStars": 134,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "abhinavxd",
+        "profile": "https://github.com/abhinavxd"
+      },
+      {
+        "login": "csr4422",
+        "profile": "https://github.com/csr4422"
+      },
+      {
+        "login": "jleroy",
+        "profile": "https://github.com/jleroy"
+      },
+      {
+        "login": "Gumbraise",
+        "profile": "https://github.com/Gumbraise"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n abhinavxd /\n\n libredesk\n\n Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.\n\n Go\n\n 4,560\n\n 598\n\n Built by\n\n 134 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "horizon-rust",
+    "name": "horizon",
+    "fullName": "horizon-rust/horizon",
+    "projectLink": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "stars": 12229,
+    "forks": 2412,
+    "deltaStars": 87,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ludovic111",
+        "profile": "https://github.com/ludovic111"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rdbtCVS",
+        "profile": "https://github.com/rdbtCVS"
+      },
+      {
+        "login": "kacpherek",
+        "profile": "https://github.com/kacpherek"
+      },
+      {
+        "login": "codex",
+        "profile": "https://github.com/codex"
+      }
+    ],
+    "trendingSnippet": "Star\n\n horizon-rust /\n\n horizon\n\n Minecraft 26.3 rewritten in Rust.\n\n Rust\n\n 12,229\n\n 2,412\n\n Built by\n\n 87 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "openai",
+    "name": "skills",
+    "fullName": "openai/skills",
+    "projectLink": "https://github.com/openai/skills",
+    "description": "Skills Catalog for Codex",
+    "language": "Python",
+    "stars": 29623,
+    "forks": 2118,
+    "deltaStars": 99,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "dkundel-openai",
+        "profile": "https://github.com/dkundel-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "ae-openai",
+        "profile": "https://github.com/ae-openai"
+      },
+      {
+        "login": "quuu",
+        "profile": "https://github.com/quuu"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n skills\n\n Skills Catalog for Codex\n\n Python\n\n 29,623\n\n 2,118\n\n Built by\n\n 99 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "Alishahryar1",
+    "name": "free-claude-code",
+    "fullName": "Alishahryar1/free-claude-code",
+    "projectLink": "https://github.com/Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-h...",
+    "language": "Python",
+    "stars": 79596,
+    "forks": 12347,
+    "deltaStars": 500,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Alishahryar1",
+        "profile": "https://github.com/Alishahryar1"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "Tanishq-1",
+        "profile": "https://github.com/Tanishq-1"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Alishahryar1 /\n\n free-claude-code\n\n Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\n Python\n\n 79,596\n\n 12,347\n\n Built by\n\n 500 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "twobirdsfly",
+    "name": "Hentai-Park",
+    "fullName": "twobirdsfly/Hentai-Park",
+    "projectLink": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offli...",
+    "language": "TypeScript",
+    "stars": 13839,
+    "forks": 1774,
+    "deltaStars": 1646,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "twobirdsfly",
+        "profile": "https://github.com/twobirdsfly"
+      },
+      {
+        "login": "1395490241lhj-code",
+        "profile": "https://github.com/1395490241lhj-code"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "wym572",
+        "profile": "https://github.com/wym572"
+      },
+      {
+        "login": "rangerTao",
+        "profile": "https://github.com/rangerTao"
+      }
+    ],
+    "trendingSnippet": "Star\n\n twobirdsfly /\n\n Hentai-Park\n\n 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\n TypeScript\n\n 13,839\n\n 1,774\n\n Built by\n\n 1,646 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "AlexsJones",
+    "name": "llmfit",
+    "fullName": "AlexsJones/llmfit",
+    "projectLink": "https://github.com/AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "language": "Rust",
+    "stars": 40506,
+    "forks": 2827,
+    "deltaStars": 202,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "AlexsJones",
+        "profile": "https://github.com/AlexsJones"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "three-foxes-in-a-trenchcoat",
+        "profile": "https://github.com/three-foxes-in-a-trenchcoat"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n AlexsJones /\n\n llmfit\n\n Hundreds of models & providers. One command to find what runs on your hardware.\n\n Rust\n\n 40,506\n\n 2,827\n\n Built by\n\n 202 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "KeygraphHQ",
+    "name": "shannon",
+    "fullName": "KeygraphHQ/shannon",
+    "projectLink": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 53752,
+    "forks": 6519,
+    "deltaStars": 83,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ajmallesh",
+        "profile": "https://github.com/ajmallesh"
+      },
+      {
+        "login": "ezl-keygraph",
+        "profile": "https://github.com/ezl-keygraph"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "keygraphVarun",
+        "profile": "https://github.com/keygraphVarun"
+      },
+      {
+        "login": "george-keygraph",
+        "profile": "https://github.com/george-keygraph"
+      }
+    ],
+    "trendingSnippet": "Star\n\n KeygraphHQ /\n\n shannon\n\n Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\n TypeScript\n\n 53,752\n\n 6,519\n\n Built by\n\n 83 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 271963,
+    "forks": 62516,
+    "deltaStars": 576,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 271,963\n\n 62,516\n\n Built by\n\n 576 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "qbittorrent",
+    "name": "qBittorrent",
+    "fullName": "qbittorrent/qBittorrent",
+    "projectLink": "https://github.com/qbittorrent/qBittorrent",
+    "description": "qBittorrent BitTorrent client",
+    "language": "C++",
+    "stars": 42465,
+    "forks": 5080,
+    "deltaStars": 40,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Chocobo1",
+        "profile": "https://github.com/Chocobo1"
+      },
+      {
+        "login": "sledgehammer999",
+        "profile": "https://github.com/sledgehammer999"
+      },
+      {
+        "login": "glassez",
+        "profile": "https://github.com/glassez"
+      },
+      {
+        "login": "Piccirello",
+        "profile": "https://github.com/Piccirello"
+      },
+      {
+        "login": "zeule",
+        "profile": "https://github.com/zeule"
+      }
+    ],
+    "trendingSnippet": "Star\n\n qbittorrent /\n\n qBittorrent\n\n qBittorrent BitTorrent client\n\n C++\n\n 42,465\n\n 5,080\n\n Built by\n\n 40 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "openai",
+    "name": "openai-cookbook",
+    "fullName": "openai/openai-cookbook",
+    "projectLink": "https://github.com/openai/openai-cookbook",
+    "description": "Examples and guides for using the OpenAI API",
+    "language": "Jupyter Notebook",
+    "stars": 77917,
+    "forks": 13143,
+    "deltaStars": 70,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ted-at-openai",
+        "profile": "https://github.com/ted-at-openai"
+      },
+      {
+        "login": "simonpfish",
+        "profile": "https://github.com/simonpfish"
+      },
+      {
+        "login": "colin-openai",
+        "profile": "https://github.com/colin-openai"
+      },
+      {
+        "login": "logankilpatrick",
+        "profile": "https://github.com/logankilpatrick"
+      },
+      {
+        "login": "kkahadze-oai",
+        "profile": "https://github.com/kkahadze-oai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n openai-cookbook\n\n Examples and guides for using the OpenAI API\n\n Jupyter Notebook\n\n 77,917\n\n 13,143\n\n Built by\n\n 70 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "Genymobile",
+    "name": "scrcpy",
+    "fullName": "Genymobile/scrcpy",
+    "projectLink": "https://github.com/Genymobile/scrcpy",
+    "description": "Display and control your Android device",
+    "language": "C",
+    "stars": 157434,
+    "forks": 14418,
+    "deltaStars": 165,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rom1v",
+        "profile": "https://github.com/rom1v"
+      },
+      {
+        "login": "yume-chan",
+        "profile": "https://github.com/yume-chan"
+      },
+      {
+        "login": "npes87184",
+        "profile": "https://github.com/npes87184"
+      },
+      {
+        "login": "brunoais",
+        "profile": "https://github.com/brunoais"
+      },
+      {
+        "login": "DavidEide",
+        "profile": "https://github.com/DavidEide"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Genymobile /\n\n scrcpy\n\n Display and control your Android device\n\n C\n\n 157,434\n\n 14,418\n\n Built by\n\n 165 stars today"
+  }
+]
