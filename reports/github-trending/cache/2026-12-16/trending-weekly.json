@@ -1,0 +1,595 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 41525,
+    "forks": 2762,
+    "deltaStars": 5826,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 41,525\n\n 2,762\n\n Built by\n\n 5,826 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 17049,
+    "forks": 3018,
+    "deltaStars": 5745,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 17,049\n\n 3,018\n\n Built by\n\n 5,745 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "magnitudedev",
+    "name": "magnitude",
+    "fullName": "magnitudedev/magnitude",
+    "projectLink": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 20831,
+    "forks": 1723,
+    "deltaStars": 7804,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "anerli",
+        "profile": "https://github.com/anerli"
+      },
+      {
+        "login": "thrgreenwald",
+        "profile": "https://github.com/thrgreenwald"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "RafaelK-F",
+        "profile": "https://github.com/RafaelK-F"
+      }
+    ],
+    "trendingSnippet": "Star\n\n magnitudedev /\n\n magnitude\n\n Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\n Rust\n\n 20,831\n\n 1,723\n\n Built by\n\n 7,804 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with Chat...",
+    "language": "Python",
+    "stars": 25191,
+    "forks": 2363,
+    "deltaStars": 5036,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Star\n\n langbot-app /\n\n LangBot\n\n AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 25,191\n\n 2,363\n\n Built by\n\n 5,036 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "koala73",
+    "name": "worldmonitor",
+    "fullName": "koala73/worldmonitor",
+    "projectLink": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "language": "TypeScript",
+    "stars": 95114,
+    "forks": 14784,
+    "deltaStars": 3337,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "koala73",
+        "profile": "https://github.com/koala73"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "SebastienMelki",
+        "profile": "https://github.com/SebastienMelki"
+      }
+    ],
+    "trendingSnippet": "Star\n\n koala73 /\n\n worldmonitor\n\n Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\n\n TypeScript\n\n 95,114\n\n 14,784\n\n Built by\n\n 3,337 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "PurpleDoubleD",
+    "name": "locally-uncensored",
+    "fullName": "PurpleDoubleD/locally-uncensored",
+    "projectLink": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "language": "TypeScript",
+    "stars": 9493,
+    "forks": 1216,
+    "deltaStars": 3996,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "PurpleDoubleD",
+        "profile": "https://github.com/PurpleDoubleD"
+      },
+      {
+        "login": "Kizerfluid",
+        "profile": "https://github.com/Kizerfluid"
+      },
+      {
+        "login": "dorengstearns",
+        "profile": "https://github.com/dorengstearns"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n PurpleDoubleD /\n\n locally-uncensored\n\n The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.\n\n TypeScript\n\n 9,493\n\n 1,216\n\n Built by\n\n 3,996 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "RinDig",
+    "name": "icm-architect",
+    "fullName": "RinDig/icm-architect",
+    "projectLink": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "stars": 12867,
+    "forks": 1084,
+    "deltaStars": 3050,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "RinDig",
+        "profile": "https://github.com/RinDig"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n RinDig /\n\n icm-architect\n\n Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\n\n Python\n\n 12,867\n\n 1,084\n\n Built by\n\n 3,050 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 187592,
+    "forks": 12085,
+    "deltaStars": 19879,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 187,592\n\n 12,085\n\n Built by\n\n 19,879 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "jesdga95",
+    "name": "basalt",
+    "fullName": "jesdga95/basalt",
+    "projectLink": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 7536,
+    "forks": 1241,
+    "deltaStars": 2937,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "jesdga95",
+        "profile": "https://github.com/jesdga95"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "giveen",
+        "profile": "https://github.com/giveen"
+      },
+      {
+        "login": "xyehya",
+        "profile": "https://github.com/xyehya"
+      },
+      {
+        "login": "florian862-art",
+        "profile": "https://github.com/florian862-art"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jesdga95 /\n\n basalt\n\n Local inference engine optimized for NVIDIA Blackwell\n\n C++\n\n 7,536\n\n 1,241\n\n Built by\n\n 2,937 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "hindsightai",
+    "name": "hindsight",
+    "fullName": "hindsightai/hindsight",
+    "projectLink": "https://github.com/hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "language": "Python",
+    "stars": 73865,
+    "forks": 9152,
+    "deltaStars": 8856,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nicoloboschi",
+        "profile": "https://github.com/nicoloboschi"
+      },
+      {
+        "login": "benfrank241",
+        "profile": "https://github.com/benfrank241"
+      },
+      {
+        "login": "cdbartholomew",
+        "profile": "https://github.com/cdbartholomew"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "r266-tech",
+        "profile": "https://github.com/r266-tech"
+      }
+    ],
+    "trendingSnippet": "Star\n\n hindsightai /\n\n hindsight\n\n Hindsight: Agent Memory That Learns\n\n Python\n\n 73,865\n\n 9,152\n\n Built by\n\n 8,856 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "unslothai",
+    "name": "unsloth",
+    "fullName": "unslothai/unsloth",
+    "projectLink": "https://github.com/unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 84301,
+    "forks": 7952,
+    "deltaStars": 1846,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "danielhanchen",
+        "profile": "https://github.com/danielhanchen"
+      },
+      {
+        "login": "shimmyshimmer",
+        "profile": "https://github.com/shimmyshimmer"
+      },
+      {
+        "login": "NilayYadav",
+        "profile": "https://github.com/NilayYadav"
+      },
+      {
+        "login": "oobabooga",
+        "profile": "https://github.com/oobabooga"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n unslothai /\n\n unsloth\n\n Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\n Python\n\n 84,301\n\n 7,952\n\n Built by\n\n 1,846 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "forcedotcom",
+    "name": "sf-skills",
+    "fullName": "forcedotcom/sf-skills",
+    "projectLink": "https://github.com/forcedotcom/sf-skills",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "language": "Python",
+    "stars": 1691,
+    "forks": 474,
+    "deltaStars": 446,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "svc-idee-bot",
+        "profile": "https://github.com/svc-idee-bot"
+      },
+      {
+        "login": "actions-user",
+        "profile": "https://github.com/actions-user"
+      },
+      {
+        "login": "hsinghbisht-sfdc",
+        "profile": "https://github.com/hsinghbisht-sfdc"
+      },
+      {
+        "login": "k-j-kim",
+        "profile": "https://github.com/k-j-kim"
+      },
+      {
+        "login": "gbockus-sf",
+        "profile": "https://github.com/gbockus-sf"
+      }
+    ],
+    "trendingSnippet": "Star\n\n forcedotcom /\n\n sf-skills\n\n Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\n\n Python\n\n 1,691\n\n 474\n\n Built by\n\n 446 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 273326,
+    "forks": 62639,
+    "deltaStars": 3788,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 273,326\n\n 62,639\n\n Built by\n\n 3,788 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "flectar",
+    "name": "mail",
+    "fullName": "flectar/mail",
+    "projectLink": "https://github.com/flectar/mail",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "language": "Rust",
+    "stars": 4915,
+    "forks": 335,
+    "deltaStars": 1251,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "iamdarkle",
+        "profile": "https://github.com/iamdarkle"
+      },
+      {
+        "login": "springmin",
+        "profile": "https://github.com/springmin"
+      },
+      {
+        "login": "MoeShinX",
+        "profile": "https://github.com/MoeShinX"
+      },
+      {
+        "login": "weblate",
+        "profile": "https://github.com/weblate"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n flectar /\n\n mail\n\n Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.\n\n Rust\n\n 4,915\n\n 335\n\n Built by\n\n 1,251 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 15,
+    "owner": "DietrichGebert",
+    "name": "ponytail",
+    "fullName": "DietrichGebert/ponytail",
+    "projectLink": "https://github.com/DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "language": "JavaScript",
+    "stars": 214290,
+    "forks": 12726,
+    "deltaStars": 6805,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "DietrichGebert",
+        "profile": "https://github.com/DietrichGebert"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      },
+      {
+        "login": "Lakshya77089",
+        "profile": "https://github.com/Lakshya77089"
+      },
+      {
+        "login": "dhedhialy",
+        "profile": "https://github.com/dhedhialy"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n DietrichGebert /\n\n ponytail\n\n Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\n JavaScript\n\n 214,290\n\n 12,726\n\n Built by\n\n 6,805 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 16,
+    "owner": "Niko1221",
+    "name": "Strata",
+    "fullName": "Niko1221/Strata",
+    "projectLink": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 64562,
+    "forks": 7206,
+    "deltaStars": 6857,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Niko1221",
+        "profile": "https://github.com/Niko1221"
+      },
+      {
+        "login": "zacharyblasczyk",
+        "profile": "https://github.com/zacharyblasczyk"
+      },
+      {
+        "login": "LaurentZuijdwijk",
+        "profile": "https://github.com/LaurentZuijdwijk"
+      },
+      {
+        "login": "havok2-htwo",
+        "profile": "https://github.com/havok2-htwo"
+      },
+      {
+        "login": "Vop3p",
+        "profile": "https://github.com/Vop3p"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Niko1221 /\n\n Strata\n\n Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\n\n C++\n\n 64,562\n\n 7,206\n\n Built by\n\n 6,857 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 17,
+    "owner": "tt-a1i",
+    "name": "archify",
+    "fullName": "tt-a1i/archify",
+    "projectLink": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "language": "JavaScript",
+    "stars": 111227,
+    "forks": 7636,
+    "deltaStars": 4680,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "tt-a1i",
+        "profile": "https://github.com/tt-a1i"
+      },
+      {
+        "login": "outlier27-cell",
+        "profile": "https://github.com/outlier27-cell"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "sunsunsun-java",
+        "profile": "https://github.com/sunsunsun-java"
+      }
+    ],
+    "trendingSnippet": "Star\n\n tt-a1i /\n\n archify\n\n Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.\n\n JavaScript\n\n 111,227\n\n 7,636\n\n Built by\n\n 4,680 stars this week"
+  }
+]

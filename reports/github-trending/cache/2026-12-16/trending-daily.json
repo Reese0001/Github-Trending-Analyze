@@ -1,0 +1,393 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 17049,
+    "forks": 3018,
+    "deltaStars": 1685,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 17,049\n\n 3,018\n\n Built by\n\n 1,685 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "heygen-com",
+    "name": "hyperframes",
+    "fullName": "heygen-com/hyperframes",
+    "projectLink": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "language": "TypeScript",
+    "stars": 107685,
+    "forks": 10150,
+    "deltaStars": 3193,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "miguel-heygen",
+        "profile": "https://github.com/miguel-heygen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "jrusso1020",
+        "profile": "https://github.com/jrusso1020"
+      },
+      {
+        "login": "vanceingalls",
+        "profile": "https://github.com/vanceingalls"
+      },
+      {
+        "login": "ukimsanov",
+        "profile": "https://github.com/ukimsanov"
+      }
+    ],
+    "trendingSnippet": "Star\n\n heygen-com /\n\n hyperframes\n\n Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\n TypeScript\n\n 107,685\n\n 10,150\n\n Built by\n\n 3,193 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 273325,
+    "forks": 62639,
+    "deltaStars": 672,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 273,325\n\n 62,639\n\n Built by\n\n 672 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "horizon-rust",
+    "name": "horizon",
+    "fullName": "horizon-rust/horizon",
+    "projectLink": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "stars": 14406,
+    "forks": 2580,
+    "deltaStars": 1216,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ludovic111",
+        "profile": "https://github.com/ludovic111"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rdbtCVS",
+        "profile": "https://github.com/rdbtCVS"
+      },
+      {
+        "login": "kacpherek",
+        "profile": "https://github.com/kacpherek"
+      },
+      {
+        "login": "levzzz5154",
+        "profile": "https://github.com/levzzz5154"
+      }
+    ],
+    "trendingSnippet": "Star\n\n horizon-rust /\n\n horizon\n\n Minecraft 26.3 rewritten in Rust.\n\n Rust\n\n 14,406\n\n 2,580\n\n Built by\n\n 1,216 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "twobirdsfly",
+    "name": "Hentai-Park",
+    "fullName": "twobirdsfly/Hentai-Park",
+    "projectLink": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offli...",
+    "language": "TypeScript",
+    "stars": 18167,
+    "forks": 2138,
+    "deltaStars": 2654,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "twobirdsfly",
+        "profile": "https://github.com/twobirdsfly"
+      },
+      {
+        "login": "GdUniverse",
+        "profile": "https://github.com/GdUniverse"
+      },
+      {
+        "login": "1395490241lhj-code",
+        "profile": "https://github.com/1395490241lhj-code"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "wym572",
+        "profile": "https://github.com/wym572"
+      }
+    ],
+    "trendingSnippet": "Star\n\n twobirdsfly /\n\n Hentai-Park\n\n 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\n TypeScript\n\n 18,167\n\n 2,138\n\n Built by\n\n 2,654 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 338873,
+    "forks": 30235,
+    "deltaStars": 588,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 338,873\n\n 30,235\n\n Built by\n\n 588 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 41525,
+    "forks": 2762,
+    "deltaStars": 968,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 41,525\n\n 2,762\n\n Built by\n\n 968 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "shiyu-coder",
+    "name": "Kronos",
+    "fullName": "shiyu-coder/Kronos",
+    "projectLink": "https://github.com/shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "language": "Python",
+    "stars": 49617,
+    "forks": 8303,
+    "deltaStars": 76,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "shiyu-coder",
+        "profile": "https://github.com/shiyu-coder"
+      },
+      {
+        "login": "Luciferbobo",
+        "profile": "https://github.com/Luciferbobo"
+      },
+      {
+        "login": "CharlesJ-ABu",
+        "profile": "https://github.com/CharlesJ-ABu"
+      },
+      {
+        "login": "AnMakc",
+        "profile": "https://github.com/AnMakc"
+      },
+      {
+        "login": "randyy179",
+        "profile": "https://github.com/randyy179"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shiyu-coder /\n\n Kronos\n\n Kronos: A Foundation Model for the Language of Financial Markets\n\n Python\n\n 49,617\n\n 8,303\n\n Built by\n\n 76 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 348879,
+    "forks": 29637,
+    "deltaStars": 953,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 348,879\n\n 29,637\n\n Built by\n\n 953 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "danieldaeschle",
+    "name": "rusty-teams",
+    "fullName": "danieldaeschle/rusty-teams",
+    "projectLink": "https://github.com/danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars": 2182,
+    "forks": 253,
+    "deltaStars": 621,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "danieldaeschle",
+        "profile": "https://github.com/danieldaeschle"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "d0dg3r",
+        "profile": "https://github.com/d0dg3r"
+      },
+      {
+        "login": "cseda-gullivernet",
+        "profile": "https://github.com/cseda-gullivernet"
+      },
+      {
+        "login": "sedax90",
+        "profile": "https://github.com/sedax90"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n danieldaeschle /\n\n rusty-teams\n\n A fast, native Microsoft Teams chat client.\n\n Rust\n\n 2,182\n\n 253\n\n Built by\n\n 621 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 9441,
+    "forks": 1218,
+    "deltaStars": 106,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 9,441\n\n 1,218\n\n Built by\n\n 106 stars today"
+  }
+]
