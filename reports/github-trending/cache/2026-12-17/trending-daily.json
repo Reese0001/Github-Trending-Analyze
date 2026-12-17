@@ -1,0 +1,410 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 10266,
+    "forks": 1263,
+    "deltaStars": 620,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 10,266\n\n 1,263\n\n Built by\n\n 620 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "danieldaeschle",
+    "name": "rusty-teams",
+    "fullName": "danieldaeschle/rusty-teams",
+    "projectLink": "https://github.com/danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars": 2673,
+    "forks": 286,
+    "deltaStars": 825,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "danieldaeschle",
+        "profile": "https://github.com/danieldaeschle"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "d0dg3r",
+        "profile": "https://github.com/d0dg3r"
+      },
+      {
+        "login": "cseda-gullivernet",
+        "profile": "https://github.com/cseda-gullivernet"
+      },
+      {
+        "login": "sedax90",
+        "profile": "https://github.com/sedax90"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n danieldaeschle /\n\n rusty-teams\n\n A fast, native Microsoft Teams chat client.\n\n Rust\n\n 2,673\n\n 286\n\n Built by\n\n 825 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "heygen-com",
+    "name": "hyperframes",
+    "fullName": "heygen-com/hyperframes",
+    "projectLink": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "language": "TypeScript",
+    "stars": 108791,
+    "forks": 10144,
+    "deltaStars": 2118,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "miguel-heygen",
+        "profile": "https://github.com/miguel-heygen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "jrusso1020",
+        "profile": "https://github.com/jrusso1020"
+      },
+      {
+        "login": "vanceingalls",
+        "profile": "https://github.com/vanceingalls"
+      },
+      {
+        "login": "ukimsanov",
+        "profile": "https://github.com/ukimsanov"
+      }
+    ],
+    "trendingSnippet": "Star\n\n heygen-com /\n\n hyperframes\n\n Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\n TypeScript\n\n 108,791\n\n 10,144\n\n Built by\n\n 2,118 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "shanraisshan",
+    "name": "claude-code-best-practice",
+    "fullName": "shanraisshan/claude-code-best-practice",
+    "projectLink": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 71487,
+    "forks": 7032,
+    "deltaStars": 753,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "shanraisshan",
+        "profile": "https://github.com/shanraisshan"
+      },
+      {
+        "login": "neutmute",
+        "profile": "https://github.com/neutmute"
+      },
+      {
+        "login": "shayangd",
+        "profile": "https://github.com/shayangd"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shanraisshan /\n\n claude-code-best-practice\n\n from vibe coding to agentic engineering - practice makes claude perfect\n\n HTML\n\n 71,487\n\n 7,032\n\n Built by\n\n 753 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 349791,
+    "forks": 29665,
+    "deltaStars": 1313,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 349,791\n\n 29,665\n\n Built by\n\n 1,313 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 18123,
+    "forks": 3109,
+    "deltaStars": 2614,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 18,123\n\n 3,109\n\n Built by\n\n 2,614 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "Zaneris",
+    "name": "passenger",
+    "fullName": "Zaneris/passenger",
+    "projectLink": "https://github.com/Zaneris/passenger",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MC...",
+    "language": "C#",
+    "stars": 1933,
+    "forks": 141,
+    "deltaStars": 523,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Zaneris",
+        "profile": "https://github.com/Zaneris"
+      },
+      {
+        "login": "snow-jallen",
+        "profile": "https://github.com/snow-jallen"
+      },
+      {
+        "login": "CXRommel",
+        "profile": "https://github.com/CXRommel"
+      },
+      {
+        "login": "MangoDevx",
+        "profile": "https://github.com/MangoDevx"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Zaneris /\n\n passenger\n\n An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.\n\n C#\n\n 1,933\n\n 141\n\n Built by\n\n 523 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "horizon-rust",
+    "name": "horizon",
+    "fullName": "horizon-rust/horizon",
+    "projectLink": "https://github.com/horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "stars": 14892,
+    "forks": 2516,
+    "deltaStars": 1040,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ludovic111",
+        "profile": "https://github.com/ludovic111"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rdbtCVS",
+        "profile": "https://github.com/rdbtCVS"
+      },
+      {
+        "login": "kacpherek",
+        "profile": "https://github.com/kacpherek"
+      },
+      {
+        "login": "levzzz5154",
+        "profile": "https://github.com/levzzz5154"
+      }
+    ],
+    "trendingSnippet": "Star\n\n horizon-rust /\n\n horizon\n\n Minecraft 26.3 rewritten in Rust.\n\n Rust\n\n 14,892\n\n 2,516\n\n Built by\n\n 1,040 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "jamwithai",
+    "name": "production-agentic-rag-course",
+    "fullName": "jamwithai/production-agentic-rag-course",
+    "projectLink": "https://github.com/jamwithai/production-agentic-rag-course",
+    "description": "",
+    "language": "Python",
+    "stars": 10972,
+    "forks": 2357,
+    "deltaStars": 173,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "shantanu156",
+        "profile": "https://github.com/shantanu156"
+      },
+      {
+        "login": "MubashirAziz1",
+        "profile": "https://github.com/MubashirAziz1"
+      }
+    ],
+    "trendingSnippet": "Star\n\n jamwithai /\n\n production-agentic-rag-course\n\n Python\n\n 10,972\n\n 2,357\n\n Built by\n\n 173 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "vllm-project",
+    "name": "vllm-ascend",
+    "fullName": "vllm-project/vllm-ascend",
+    "projectLink": "https://github.com/vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars": 3392,
+    "forks": 3053,
+    "deltaStars": 6,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "wangxiyuan",
+        "profile": "https://github.com/wangxiyuan"
+      },
+      {
+        "login": "zhangxinyuehfad",
+        "profile": "https://github.com/zhangxinyuehfad"
+      },
+      {
+        "login": "Potabk",
+        "profile": "https://github.com/Potabk"
+      },
+      {
+        "login": "MengqingCao",
+        "profile": "https://github.com/MengqingCao"
+      },
+      {
+        "login": "MrZ20",
+        "profile": "https://github.com/MrZ20"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n vllm-project /\n\n vllm-ascend\n\n Community maintained hardware plugin for vLLM on Huawei Ascend\n\n Python\n\n 3,392\n\n 3,053\n\n Built by\n\n 6 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "aquasecurity",
+    "name": "trivy",
+    "fullName": "aquasecurity/trivy",
+    "projectLink": "https://github.com/aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 40543,
+    "forks": 1068,
+    "deltaStars": 48,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "knqyf263",
+        "profile": "https://github.com/knqyf263"
+      },
+      {
+        "login": "DmitriyLewen",
+        "profile": "https://github.com/DmitriyLewen"
+      },
+      {
+        "login": "nikpivkin",
+        "profile": "https://github.com/nikpivkin"
+      },
+      {
+        "login": "simar7",
+        "profile": "https://github.com/simar7"
+      }
+    ],
+    "trendingSnippet": "Star\n\n aquasecurity /\n\n trivy\n\n Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\n\n Go\n\n 40,543\n\n 1,068\n\n Built by\n\n 48 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "gofiber",
+    "name": "fiber",
+    "fullName": "gofiber/fiber",
+    "projectLink": "https://github.com/gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "language": "Go",
+    "stars": 40737,
+    "forks": 2237,
+    "deltaStars": 33,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ReneWerner87",
+        "profile": "https://github.com/ReneWerner87"
+      },
+      {
+        "login": "Fenny",
+        "profile": "https://github.com/Fenny"
+      },
+      {
+        "login": "gaby",
+        "profile": "https://github.com/gaby"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n gofiber /\n\n fiber\n\n ⚡️ Express inspired web framework written in Go\n\n Go\n\n 40,737\n\n 2,237\n\n Built by\n\n 33 stars today"
+  }
+]
