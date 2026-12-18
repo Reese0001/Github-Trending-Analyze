@@ -1,0 +1,381 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 11343,
+    "forks": 1343,
+    "deltaStars": 1248,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 11,343\n\n 1,343\n\n Built by\n\n 1,248 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 350972,
+    "forks": 29754,
+    "deltaStars": 1347,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 350,972\n\n 29,754\n\n Built by\n\n 1,347 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "shanraisshan",
+    "name": "claude-code-best-practice",
+    "fullName": "shanraisshan/claude-code-best-practice",
+    "projectLink": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 72619,
+    "forks": 7106,
+    "deltaStars": 1265,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "shanraisshan",
+        "profile": "https://github.com/shanraisshan"
+      },
+      {
+        "login": "neutmute",
+        "profile": "https://github.com/neutmute"
+      },
+      {
+        "login": "shayangd",
+        "profile": "https://github.com/shayangd"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shanraisshan /\n\n claude-code-best-practice\n\n from vibe coding to agentic engineering - practice makes claude perfect\n\n HTML\n\n 72,619\n\n 7,106\n\n Built by\n\n 1,265 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "google-gemini",
+    "name": "gemini-skills",
+    "fullName": "google-gemini/gemini-skills",
+    "projectLink": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 6037,
+    "forks": 645,
+    "deltaStars": 265,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "markmcd",
+        "profile": "https://github.com/markmcd"
+      },
+      {
+        "login": "Giom-V",
+        "profile": "https://github.com/Giom-V"
+      },
+      {
+        "login": "thorwebdev",
+        "profile": "https://github.com/thorwebdev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n gemini-skills\n\n Skills for the Gemini API, SDK and model/agent interactions\n\n Python\n\n 6,037\n\n 645\n\n Built by\n\n 265 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "danieldaeschle",
+    "name": "rusty-teams",
+    "fullName": "danieldaeschle/rusty-teams",
+    "projectLink": "https://github.com/danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars": 3084,
+    "forks": 328,
+    "deltaStars": 670,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "danieldaeschle",
+        "profile": "https://github.com/danieldaeschle"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "d0dg3r",
+        "profile": "https://github.com/d0dg3r"
+      },
+      {
+        "login": "cseda-gullivernet",
+        "profile": "https://github.com/cseda-gullivernet"
+      },
+      {
+        "login": "sedax90",
+        "profile": "https://github.com/sedax90"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n danieldaeschle /\n\n rusty-teams\n\n A fast, native Microsoft Teams chat client.\n\n Rust\n\n 3,084\n\n 328\n\n Built by\n\n 670 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "gofiber",
+    "name": "fiber",
+    "fullName": "gofiber/fiber",
+    "projectLink": "https://github.com/gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "language": "Go",
+    "stars": 40995,
+    "forks": 2251,
+    "deltaStars": 385,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ReneWerner87",
+        "profile": "https://github.com/ReneWerner87"
+      },
+      {
+        "login": "Fenny",
+        "profile": "https://github.com/Fenny"
+      },
+      {
+        "login": "gaby",
+        "profile": "https://github.com/gaby"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n gofiber /\n\n fiber\n\n ⚡️ Express inspired web framework written in Go\n\n Go\n\n 40,995\n\n 2,251\n\n Built by\n\n 385 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "commaai",
+    "name": "openpilot",
+    "fullName": "commaai/openpilot",
+    "projectLink": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 65389,
+    "forks": 11585,
+    "deltaStars": 218,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "adeebshihadeh",
+        "profile": "https://github.com/adeebshihadeh"
+      },
+      {
+        "login": "sshane",
+        "profile": "https://github.com/sshane"
+      },
+      {
+        "login": "deanlee",
+        "profile": "https://github.com/deanlee"
+      },
+      {
+        "login": "pd0wm",
+        "profile": "https://github.com/pd0wm"
+      },
+      {
+        "login": "haraschax",
+        "profile": "https://github.com/haraschax"
+      }
+    ],
+    "trendingSnippet": "Star\n\n commaai /\n\n openpilot\n\n openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.\n\n Python\n\n 65,389\n\n 11,585\n\n Built by\n\n 218 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "aquasecurity",
+    "name": "trivy",
+    "fullName": "aquasecurity/trivy",
+    "projectLink": "https://github.com/aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 40837,
+    "forks": 1082,
+    "deltaStars": 369,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "knqyf263",
+        "profile": "https://github.com/knqyf263"
+      },
+      {
+        "login": "DmitriyLewen",
+        "profile": "https://github.com/DmitriyLewen"
+      },
+      {
+        "login": "nikpivkin",
+        "profile": "https://github.com/nikpivkin"
+      },
+      {
+        "login": "simar7",
+        "profile": "https://github.com/simar7"
+      }
+    ],
+    "trendingSnippet": "Star\n\n aquasecurity /\n\n trivy\n\n Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\n\n Go\n\n 40,837\n\n 1,082\n\n Built by\n\n 369 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "Zaneris",
+    "name": "passenger",
+    "fullName": "Zaneris/passenger",
+    "projectLink": "https://github.com/Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your A...",
+    "language": "C#",
+    "stars": 2174,
+    "forks": 152,
+    "deltaStars": 386,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Zaneris",
+        "profile": "https://github.com/Zaneris"
+      },
+      {
+        "login": "snow-jallen",
+        "profile": "https://github.com/snow-jallen"
+      },
+      {
+        "login": "CXRommel",
+        "profile": "https://github.com/CXRommel"
+      },
+      {
+        "login": "MangoDevx",
+        "profile": "https://github.com/MangoDevx"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Zaneris /\n\n passenger\n\n A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.\n\n C#\n\n 2,174\n\n 152\n\n Built by\n\n 386 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 19266,
+    "forks": 3258,
+    "deltaStars": 1419,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 19,266\n\n 3,258\n\n Built by\n\n 1,419 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 339851,
+    "forks": 30260,
+    "deltaStars": 571,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 339,851\n\n 30,260\n\n Built by\n\n 571 stars today"
+  }
+]
