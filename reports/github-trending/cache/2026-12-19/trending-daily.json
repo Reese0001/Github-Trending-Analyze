@@ -1,0 +1,455 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 352116,
+    "forks": 29851,
+    "deltaStars": 1243,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 352,116\n\n 29,851\n\n Built by\n\n 1,243 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "Leonxlnx",
+    "name": "cinetic",
+    "fullName": "Leonxlnx/cinetic",
+    "projectLink": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 4120,
+    "forks": 283,
+    "deltaStars": 677,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Leonxlnx",
+        "profile": "https://github.com/Leonxlnx"
+      },
+      {
+        "login": "ThomasKirst",
+        "profile": "https://github.com/ThomasKirst"
+      },
+      {
+        "login": "mogheess",
+        "profile": "https://github.com/mogheess"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Leonxlnx /\n\n cinetic\n\n Cinematic launch films and motion design from code, directed by your coding agent.\n\n TypeScript\n\n 4,120\n\n 283\n\n Built by\n\n 677 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 12030,
+    "forks": 1407,
+    "deltaStars": 1136,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 12,030\n\n 1,407\n\n Built by\n\n 1,136 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "php",
+    "name": "php-src",
+    "fullName": "php/php-src",
+    "projectLink": "https://github.com/php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "stars": 41994,
+    "forks": 8564,
+    "deltaStars": 24,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "dstogov",
+        "profile": "https://github.com/dstogov"
+      },
+      {
+        "login": "nikic",
+        "profile": "https://github.com/nikic"
+      },
+      {
+        "login": "weltling",
+        "profile": "https://github.com/weltling"
+      },
+      {
+        "login": "cmb69",
+        "profile": "https://github.com/cmb69"
+      },
+      {
+        "login": "iliaal",
+        "profile": "https://github.com/iliaal"
+      }
+    ],
+    "trendingSnippet": "Star\n\n php /\n\n php-src\n\n The PHP Interpreter\n\n C\n\n 41,994\n\n 8,564\n\n Built by\n\n 24 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "google-gemini",
+    "name": "gemini-skills",
+    "fullName": "google-gemini/gemini-skills",
+    "projectLink": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 6610,
+    "forks": 679,
+    "deltaStars": 718,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "markmcd",
+        "profile": "https://github.com/markmcd"
+      },
+      {
+        "login": "Giom-V",
+        "profile": "https://github.com/Giom-V"
+      },
+      {
+        "login": "thorwebdev",
+        "profile": "https://github.com/thorwebdev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n gemini-skills\n\n Skills for the Gemini API, SDK and model/agent interactions\n\n Python\n\n 6,610\n\n 679\n\n Built by\n\n 718 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "commaai",
+    "name": "openpilot",
+    "fullName": "commaai/openpilot",
+    "projectLink": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 65861,
+    "forks": 11619,
+    "deltaStars": 719,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "adeebshihadeh",
+        "profile": "https://github.com/adeebshihadeh"
+      },
+      {
+        "login": "sshane",
+        "profile": "https://github.com/sshane"
+      },
+      {
+        "login": "deanlee",
+        "profile": "https://github.com/deanlee"
+      },
+      {
+        "login": "pd0wm",
+        "profile": "https://github.com/pd0wm"
+      },
+      {
+        "login": "haraschax",
+        "profile": "https://github.com/haraschax"
+      }
+    ],
+    "trendingSnippet": "Star\n\n commaai /\n\n openpilot\n\n openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.\n\n Python\n\n 65,861\n\n 11,619\n\n Built by\n\n 719 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "shanraisshan",
+    "name": "claude-code-best-practice",
+    "fullName": "shanraisshan/claude-code-best-practice",
+    "projectLink": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 73645,
+    "forks": 7147,
+    "deltaStars": 1184,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "shanraisshan",
+        "profile": "https://github.com/shanraisshan"
+      },
+      {
+        "login": "neutmute",
+        "profile": "https://github.com/neutmute"
+      },
+      {
+        "login": "shayangd",
+        "profile": "https://github.com/shayangd"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shanraisshan /\n\n claude-code-best-practice\n\n from vibe coding to agentic engineering - practice makes claude perfect\n\n HTML\n\n 73,645\n\n 7,147\n\n Built by\n\n 1,184 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 340482,
+    "forks": 30301,
+    "deltaStars": 712,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 340,482\n\n 30,301\n\n Built by\n\n 712 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "unitycatalog",
+    "name": "unitycatalog",
+    "fullName": "unitycatalog/unitycatalog",
+    "projectLink": "https://github.com/unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "language": "Java",
+    "stars": 4057,
+    "forks": 759,
+    "deltaStars": 68,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yili-db",
+        "profile": "https://github.com/yili-db"
+      },
+      {
+        "login": "maharanay22",
+        "profile": "https://github.com/maharanay22"
+      },
+      {
+        "login": "BenWilson2",
+        "profile": "https://github.com/BenWilson2"
+      },
+      {
+        "login": "timothyw553",
+        "profile": "https://github.com/timothyw553"
+      },
+      {
+        "login": "tdas",
+        "profile": "https://github.com/tdas"
+      }
+    ],
+    "trendingSnippet": "Star\n\n unitycatalog /\n\n unitycatalog\n\n Open, Multi-modal Catalog for Data & AI\n\n Java\n\n 4,057\n\n 759\n\n Built by\n\n 68 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "fastrepl",
+    "name": "anarlog",
+    "fullName": "fastrepl/anarlog",
+    "projectLink": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 10605,
+    "forks": 888,
+    "deltaStars": 24,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yujonglee",
+        "profile": "https://github.com/yujonglee"
+      },
+      {
+        "login": "ComputelessComputer",
+        "profile": "https://github.com/ComputelessComputer"
+      },
+      {
+        "login": "duckduckhero",
+        "profile": "https://github.com/duckduckhero"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n fastrepl /\n\n anarlog\n\n Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n Rust\n\n 10,605\n\n 888\n\n Built by\n\n 24 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "aquasecurity",
+    "name": "trivy",
+    "fullName": "aquasecurity/trivy",
+    "projectLink": "https://github.com/aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 41121,
+    "forks": 1092,
+    "deltaStars": 323,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "knqyf263",
+        "profile": "https://github.com/knqyf263"
+      },
+      {
+        "login": "DmitriyLewen",
+        "profile": "https://github.com/DmitriyLewen"
+      },
+      {
+        "login": "nikpivkin",
+        "profile": "https://github.com/nikpivkin"
+      },
+      {
+        "login": "simar7",
+        "profile": "https://github.com/simar7"
+      }
+    ],
+    "trendingSnippet": "Star\n\n aquasecurity /\n\n trivy\n\n Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\n\n Go\n\n 41,121\n\n 1,092\n\n Built by\n\n 323 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "vllm-project",
+    "name": "vllm-ascend",
+    "fullName": "vllm-project/vllm-ascend",
+    "projectLink": "https://github.com/vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars": 3519,
+    "forks": 3080,
+    "deltaStars": 22,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "wangxiyuan",
+        "profile": "https://github.com/wangxiyuan"
+      },
+      {
+        "login": "zhangxinyuehfad",
+        "profile": "https://github.com/zhangxinyuehfad"
+      },
+      {
+        "login": "Potabk",
+        "profile": "https://github.com/Potabk"
+      },
+      {
+        "login": "MengqingCao",
+        "profile": "https://github.com/MengqingCao"
+      },
+      {
+        "login": "MrZ20",
+        "profile": "https://github.com/MrZ20"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n vllm-project /\n\n vllm-ascend\n\n Community maintained hardware plugin for vLLM on Huawei Ascend\n\n Python\n\n 3,519\n\n 3,080\n\n Built by\n\n 22 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "NVIDIA",
+    "name": "physicsnemo",
+    "fullName": "NVIDIA/physicsnemo",
+    "projectLink": "https://github.com/NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "stars": 3845,
+    "forks": 894,
+    "deltaStars": 38,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "peterdsharpe",
+        "profile": "https://github.com/peterdsharpe"
+      },
+      {
+        "login": "ktangsali",
+        "profile": "https://github.com/ktangsali"
+      },
+      {
+        "login": "coreyjadams",
+        "profile": "https://github.com/coreyjadams"
+      },
+      {
+        "login": "mnabian",
+        "profile": "https://github.com/mnabian"
+      },
+      {
+        "login": "CharlelieLrt",
+        "profile": "https://github.com/CharlelieLrt"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n physicsnemo\n\n PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\n\n Python\n\n 3,845\n\n 894\n\n Built by\n\n 38 stars today"
+  }
+]
