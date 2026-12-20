@@ -1,0 +1,480 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "google",
+    "name": "GNM",
+    "fullName": "google/GNM",
+    "projectLink": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "stars": 3018,
+    "forks": 289,
+    "deltaStars": 351,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "gaspardzoss",
+        "profile": "https://github.com/gaspardzoss"
+      },
+      {
+        "login": "bednarikjan",
+        "profile": "https://github.com/bednarikjan"
+      },
+      {
+        "login": "mircom-g",
+        "profile": "https://github.com/mircom-g"
+      },
+      {
+        "login": "alexanderwaldin",
+        "profile": "https://github.com/alexanderwaldin"
+      },
+      {
+        "login": "winbergs",
+        "profile": "https://github.com/winbergs"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google /\n\n GNM\n\n An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n Python\n\n 3,018\n\n 289\n\n Built by\n\n 351 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "Leonxlnx",
+    "name": "cinetic",
+    "fullName": "Leonxlnx/cinetic",
+    "projectLink": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 5389,
+    "forks": 344,
+    "deltaStars": 1319,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Leonxlnx",
+        "profile": "https://github.com/Leonxlnx"
+      },
+      {
+        "login": "ThomasKirst",
+        "profile": "https://github.com/ThomasKirst"
+      },
+      {
+        "login": "mogheess",
+        "profile": "https://github.com/mogheess"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Leonxlnx /\n\n cinetic\n\n Cinematic launch films and motion design from code, directed by your coding agent.\n\n TypeScript\n\n 5,389\n\n 344\n\n Built by\n\n 1,319 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "sickn33",
+    "name": "agentic-awesome-skills",
+    "fullName": "sickn33/agentic-awesome-skills",
+    "projectLink": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 52195,
+    "forks": 7598,
+    "deltaStars": 91,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "sickn33",
+        "profile": "https://github.com/sickn33"
+      },
+      {
+        "login": "sck000",
+        "profile": "https://github.com/sck000"
+      },
+      {
+        "login": "WHOISABHISHEKADHIKARI",
+        "profile": "https://github.com/WHOISABHISHEKADHIKARI"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n sickn33 /\n\n agentic-awesome-skills\n\n 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\n\n Python\n\n 52,195\n\n 7,598\n\n Built by\n\n 91 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "HiveForensics-AI",
+    "name": "knolo-core",
+    "fullName": "HiveForensics-AI/knolo-core",
+    "projectLink": "https://github.com/HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, dete...",
+    "language": "JavaScript",
+    "stars": 480,
+    "forks": 275,
+    "deltaStars": 21,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "The3seus",
+        "profile": "https://github.com/The3seus"
+      },
+      {
+        "login": "HiveForensicsAI",
+        "profile": "https://github.com/HiveForensicsAI"
+      },
+      {
+        "login": "newgodev",
+        "profile": "https://github.com/newgodev"
+      },
+      {
+        "login": "mahdikarray",
+        "profile": "https://github.com/mahdikarray"
+      },
+      {
+        "login": "Bxsi-ai",
+        "profile": "https://github.com/Bxsi-ai"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n HiveForensics-AI /\n\n knolo-core\n\n The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\n\n JavaScript\n\n 480\n\n 275\n\n Built by\n\n 21 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 353108,
+    "forks": 29931,
+    "deltaStars": 1170,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      },
+      {
+        "login": "shuhuNB515",
+        "profile": "https://github.com/shuhuNB515"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 353,108\n\n 29,931\n\n Built by\n\n 1,170 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "commaai",
+    "name": "openpilot",
+    "fullName": "commaai/openpilot",
+    "projectLink": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 66219,
+    "forks": 11641,
+    "deltaStars": 382,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "adeebshihadeh",
+        "profile": "https://github.com/adeebshihadeh"
+      },
+      {
+        "login": "sshane",
+        "profile": "https://github.com/sshane"
+      },
+      {
+        "login": "deanlee",
+        "profile": "https://github.com/deanlee"
+      },
+      {
+        "login": "pd0wm",
+        "profile": "https://github.com/pd0wm"
+      },
+      {
+        "login": "haraschax",
+        "profile": "https://github.com/haraschax"
+      }
+    ],
+    "trendingSnippet": "Star\n\n commaai /\n\n openpilot\n\n openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.\n\n Python\n\n 66,219\n\n 11,641\n\n Built by\n\n 382 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "fastrepl",
+    "name": "anarlog",
+    "fullName": "fastrepl/anarlog",
+    "projectLink": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 11127,
+    "forks": 907,
+    "deltaStars": 595,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yujonglee",
+        "profile": "https://github.com/yujonglee"
+      },
+      {
+        "login": "ComputelessComputer",
+        "profile": "https://github.com/ComputelessComputer"
+      },
+      {
+        "login": "duckduckhero",
+        "profile": "https://github.com/duckduckhero"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n fastrepl /\n\n anarlog\n\n Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n Rust\n\n 11,127\n\n 907\n\n Built by\n\n 595 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "NVIDIA",
+    "name": "physicsnemo",
+    "fullName": "NVIDIA/physicsnemo",
+    "projectLink": "https://github.com/NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "stars": 4145,
+    "forks": 908,
+    "deltaStars": 304,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "peterdsharpe",
+        "profile": "https://github.com/peterdsharpe"
+      },
+      {
+        "login": "ktangsali",
+        "profile": "https://github.com/ktangsali"
+      },
+      {
+        "login": "coreyjadams",
+        "profile": "https://github.com/coreyjadams"
+      },
+      {
+        "login": "mnabian",
+        "profile": "https://github.com/mnabian"
+      },
+      {
+        "login": "CharlelieLrt",
+        "profile": "https://github.com/CharlelieLrt"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n physicsnemo\n\n PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\n\n Python\n\n 4,145\n\n 908\n\n Built by\n\n 304 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "antirez",
+    "name": "ds4",
+    "fullName": "antirez/ds4",
+    "projectLink": "https://github.com/antirez/ds4",
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "language": "C",
+    "stars": 24878,
+    "forks": 2447,
+    "deltaStars": 77,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "antirez",
+        "profile": "https://github.com/antirez"
+      },
+      {
+        "login": "kernelpool",
+        "profile": "https://github.com/kernelpool"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "kyuz0",
+        "profile": "https://github.com/kyuz0"
+      },
+      {
+        "login": "ivanfioravanti",
+        "profile": "https://github.com/ivanfioravanti"
+      }
+    ],
+    "trendingSnippet": "Star\n\n antirez /\n\n ds4\n\n DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm\n\n C\n\n 24,878\n\n 2,447\n\n Built by\n\n 77 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "0x4m4",
+    "name": "hexstrike-ai",
+    "fullName": "0x4m4/hexstrike-ai",
+    "projectLink": "https://github.com/0x4m4/hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, an...",
+    "language": "Python",
+    "stars": 15788,
+    "forks": 3274,
+    "deltaStars": 299,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x4m4",
+        "profile": "https://github.com/0x4m4"
+      },
+      {
+        "login": "aoxley",
+        "profile": "https://github.com/aoxley"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x4m4 /\n\n hexstrike-ai\n\n HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\n\n Python\n\n 15,788\n\n 3,274\n\n Built by\n\n 299 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "seemoo-lab",
+    "name": "openhaystack",
+    "fullName": "seemoo-lab/openhaystack",
+    "projectLink": "https://github.com/seemoo-lab/openhaystack",
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "language": "Swift",
+    "stars": 14984,
+    "forks": 753,
+    "deltaStars": 128,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "schmittner",
+        "profile": "https://github.com/schmittner"
+      },
+      {
+        "login": "Sn0wfreezeDev",
+        "profile": "https://github.com/Sn0wfreezeDev"
+      },
+      {
+        "login": "sebinbash",
+        "profile": "https://github.com/sebinbash"
+      },
+      {
+        "login": "MaxGranzow",
+        "profile": "https://github.com/MaxGranzow"
+      },
+      {
+        "login": "tomasharkema",
+        "profile": "https://github.com/tomasharkema"
+      }
+    ],
+    "trendingSnippet": "Star\n\n seemoo-lab /\n\n openhaystack\n\n Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.\n\n Swift\n\n 14,984\n\n 753\n\n Built by\n\n 128 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "immich-app",
+    "name": "immich",
+    "fullName": "immich-app/immich",
+    "projectLink": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "language": "TypeScript",
+    "stars": 122357,
+    "forks": 7959,
+    "deltaStars": 165,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "alextran1502",
+        "profile": "https://github.com/alextran1502"
+      },
+      {
+        "login": "jrasm91",
+        "profile": "https://github.com/jrasm91"
+      },
+      {
+        "login": "danieldietzler",
+        "profile": "https://github.com/danieldietzler"
+      },
+      {
+        "login": "mertalev",
+        "profile": "https://github.com/mertalev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n immich-app /\n\n immich\n\n High performance self-hosted photo and video management solution.\n\n TypeScript\n\n 122,357\n\n 7,959\n\n Built by\n\n 165 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "google-gemini",
+    "name": "gemini-skills",
+    "fullName": "google-gemini/gemini-skills",
+    "projectLink": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 7134,
+    "forks": 719,
+    "deltaStars": 464,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "markmcd",
+        "profile": "https://github.com/markmcd"
+      },
+      {
+        "login": "Giom-V",
+        "profile": "https://github.com/Giom-V"
+      },
+      {
+        "login": "thorwebdev",
+        "profile": "https://github.com/thorwebdev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n gemini-skills\n\n Skills for the Gemini API, SDK and model/agent interactions\n\n Python\n\n 7,134\n\n 719\n\n Built by\n\n 464 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "HKUDS",
+    "name": "Vibe-Trading",
+    "fullName": "HKUDS/Vibe-Trading",
+    "projectLink": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "stars": 40747,
+    "forks": 6574,
+    "deltaStars": 78,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "warren618",
+        "profile": "https://github.com/warren618"
+      },
+      {
+        "login": "shadowinlife",
+        "profile": "https://github.com/shadowinlife"
+      },
+      {
+        "login": "he-yufeng",
+        "profile": "https://github.com/he-yufeng"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n HKUDS /\n\n Vibe-Trading\n\n \"Vibe-Trading: Your Personal Trading Agent\"\n\n Python\n\n 40,747\n\n 6,574\n\n Built by\n\n 78 stars today"
+  }
+]
