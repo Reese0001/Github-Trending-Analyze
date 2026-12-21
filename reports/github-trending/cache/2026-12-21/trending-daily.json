@@ -1,0 +1,455 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "google",
+    "name": "GNM",
+    "fullName": "google/GNM",
+    "projectLink": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "stars": 4435,
+    "forks": 396,
+    "deltaStars": 1240,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "gaspardzoss",
+        "profile": "https://github.com/gaspardzoss"
+      },
+      {
+        "login": "bednarikjan",
+        "profile": "https://github.com/bednarikjan"
+      },
+      {
+        "login": "mircom-g",
+        "profile": "https://github.com/mircom-g"
+      },
+      {
+        "login": "alexanderwaldin",
+        "profile": "https://github.com/alexanderwaldin"
+      },
+      {
+        "login": "winbergs",
+        "profile": "https://github.com/winbergs"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google /\n\n GNM\n\n An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n Python\n\n 4,435\n\n 396\n\n Built by\n\n 1,240 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "HiveForensics-AI",
+    "name": "knolo-core",
+    "fullName": "HiveForensics-AI/knolo-core",
+    "projectLink": "https://github.com/HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, dete...",
+    "language": "JavaScript",
+    "stars": 873,
+    "forks": 331,
+    "deltaStars": 327,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "The3seus",
+        "profile": "https://github.com/The3seus"
+      },
+      {
+        "login": "HiveForensicsAI",
+        "profile": "https://github.com/HiveForensicsAI"
+      },
+      {
+        "login": "newgodev",
+        "profile": "https://github.com/newgodev"
+      },
+      {
+        "login": "mahdikarray",
+        "profile": "https://github.com/mahdikarray"
+      },
+      {
+        "login": "Bxsi-ai",
+        "profile": "https://github.com/Bxsi-ai"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n HiveForensics-AI /\n\n knolo-core\n\n The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\n\n JavaScript\n\n 873\n\n 331\n\n Built by\n\n 327 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "Leonxlnx",
+    "name": "cinetic",
+    "fullName": "Leonxlnx/cinetic",
+    "projectLink": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 7075,
+    "forks": 463,
+    "deltaStars": 1369,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Leonxlnx",
+        "profile": "https://github.com/Leonxlnx"
+      },
+      {
+        "login": "ThomasKirst",
+        "profile": "https://github.com/ThomasKirst"
+      },
+      {
+        "login": "mogheess",
+        "profile": "https://github.com/mogheess"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Leonxlnx /\n\n cinetic\n\n Cinematic launch films and motion design from code, directed by your coding agent.\n\n TypeScript\n\n 7,075\n\n 463\n\n Built by\n\n 1,369 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "ag-ui-protocol",
+    "name": "ag-ui",
+    "fullName": "ag-ui-protocol/ag-ui",
+    "projectLink": "https://github.com/ag-ui-protocol/ag-ui",
+    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "language": "TypeScript",
+    "stars": 23408,
+    "forks": 2068,
+    "deltaStars": 57,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ranst91",
+        "profile": "https://github.com/ranst91"
+      },
+      {
+        "login": "contextablemark",
+        "profile": "https://github.com/contextablemark"
+      },
+      {
+        "login": "mme",
+        "profile": "https://github.com/mme"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "jpr5",
+        "profile": "https://github.com/jpr5"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ag-ui-protocol /\n\n ag-ui\n\n AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.\n\n TypeScript\n\n 23,408\n\n 2,068\n\n Built by\n\n 57 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "1jehuang",
+    "name": "jcode",
+    "fullName": "1jehuang/jcode",
+    "projectLink": "https://github.com/1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "language": "Rust",
+    "stars": 23114,
+    "forks": 2731,
+    "deltaStars": 180,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "1jehuang",
+        "profile": "https://github.com/1jehuang"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "SiavZ",
+        "profile": "https://github.com/SiavZ"
+      },
+      {
+        "login": "gdamprint-cmyk",
+        "profile": "https://github.com/gdamprint-cmyk"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n 1jehuang /\n\n jcode\n\n High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows\n\n Rust\n\n 23,114\n\n 2,731\n\n Built by\n\n 180 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "antirez",
+    "name": "ds4",
+    "fullName": "antirez/ds4",
+    "projectLink": "https://github.com/antirez/ds4",
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "language": "C",
+    "stars": 25081,
+    "forks": 2460,
+    "deltaStars": 202,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "antirez",
+        "profile": "https://github.com/antirez"
+      },
+      {
+        "login": "kernelpool",
+        "profile": "https://github.com/kernelpool"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "kyuz0",
+        "profile": "https://github.com/kyuz0"
+      },
+      {
+        "login": "ivanfioravanti",
+        "profile": "https://github.com/ivanfioravanti"
+      }
+    ],
+    "trendingSnippet": "Star\n\n antirez /\n\n ds4\n\n DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm\n\n C\n\n 25,081\n\n 2,460\n\n Built by\n\n 202 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "sickn33",
+    "name": "agentic-awesome-skills",
+    "fullName": "sickn33/agentic-awesome-skills",
+    "projectLink": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 52866,
+    "forks": 7650,
+    "deltaStars": 613,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "sickn33",
+        "profile": "https://github.com/sickn33"
+      },
+      {
+        "login": "sck000",
+        "profile": "https://github.com/sck000"
+      },
+      {
+        "login": "WHOISABHISHEKADHIKARI",
+        "profile": "https://github.com/WHOISABHISHEKADHIKARI"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n sickn33 /\n\n agentic-awesome-skills\n\n 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\n\n Python\n\n 52,866\n\n 7,650\n\n Built by\n\n 613 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "google-research",
+    "name": "harness2",
+    "fullName": "google-research/harness2",
+    "projectLink": "https://github.com/google-research/harness2",
+    "description": "",
+    "language": "Python",
+    "stars": 31023,
+    "forks": 3082,
+    "deltaStars": 352,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rux001",
+        "profile": "https://github.com/rux001"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "cuizy3",
+        "profile": "https://github.com/cuizy3"
+      },
+      {
+        "login": "leo922oel",
+        "profile": "https://github.com/leo922oel"
+      },
+      {
+        "login": "anmolg1997",
+        "profile": "https://github.com/anmolg1997"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-research /\n\n harness2\n\n Python\n\n 31,023\n\n 3,082\n\n Built by\n\n 352 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "SnailSploit",
+    "name": "Claude-Red",
+    "fullName": "SnailSploit/Claude-Red",
+    "projectLink": "https://github.com/SnailSploit/Claude-Red",
+    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surfa...",
+    "language": "Python",
+    "stars": 13027,
+    "forks": 1845,
+    "deltaStars": 188,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "SnailSploit",
+        "profile": "https://github.com/SnailSploit"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "halilkirazkaya",
+        "profile": "https://github.com/halilkirazkaya"
+      },
+      {
+        "login": "LvL23HT",
+        "profile": "https://github.com/LvL23HT"
+      },
+      {
+        "login": "yogesh-tessl",
+        "profile": "https://github.com/yogesh-tessl"
+      }
+    ],
+    "trendingSnippet": "Star\n\n SnailSploit /\n\n Claude-Red\n\n claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.\n\n Python\n\n 13,027\n\n 1,845\n\n Built by\n\n 188 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "fastrepl",
+    "name": "anarlog",
+    "fullName": "fastrepl/anarlog",
+    "projectLink": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 11861,
+    "forks": 942,
+    "deltaStars": 533,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yujonglee",
+        "profile": "https://github.com/yujonglee"
+      },
+      {
+        "login": "ComputelessComputer",
+        "profile": "https://github.com/ComputelessComputer"
+      },
+      {
+        "login": "duckduckhero",
+        "profile": "https://github.com/duckduckhero"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n fastrepl /\n\n anarlog\n\n Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n Rust\n\n 11,861\n\n 942\n\n Built by\n\n 533 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "immich-app",
+    "name": "immich",
+    "fullName": "immich-app/immich",
+    "projectLink": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "language": "TypeScript",
+    "stars": 123040,
+    "forks": 7983,
+    "deltaStars": 682,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "alextran1502",
+        "profile": "https://github.com/alextran1502"
+      },
+      {
+        "login": "jrasm91",
+        "profile": "https://github.com/jrasm91"
+      },
+      {
+        "login": "danieldietzler",
+        "profile": "https://github.com/danieldietzler"
+      },
+      {
+        "login": "mertalev",
+        "profile": "https://github.com/mertalev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n immich-app /\n\n immich\n\n High performance self-hosted photo and video management solution.\n\n TypeScript\n\n 123,040\n\n 7,983\n\n Built by\n\n 682 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "openhackai",
+    "name": "OpenHack",
+    "fullName": "openhackai/OpenHack",
+    "projectLink": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "stars": 3057,
+    "forks": 551,
+    "deltaStars": 511,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ananay",
+        "profile": "https://github.com/ananay"
+      },
+      {
+        "login": "kartikk-k",
+        "profile": "https://github.com/kartikk-k"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openhackai /\n\n OpenHack\n\n The #1 Open Source Pentest Harness\n\n TypeScript\n\n 3,057\n\n 551\n\n Built by\n\n 511 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "debpalash",
+    "name": "VoiceStudio",
+    "fullName": "debpalash/VoiceStudio",
+    "projectLink": "https://github.com/debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "language": "Python",
+    "stars": 131643,
+    "forks": 14821,
+    "deltaStars": 659,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "debpalash",
+        "profile": "https://github.com/debpalash"
+      },
+      {
+        "login": "velixio",
+        "profile": "https://github.com/velixio"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "DeryFerd",
+        "profile": "https://github.com/DeryFerd"
+      },
+      {
+        "login": "kevin9327",
+        "profile": "https://github.com/kevin9327"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n debpalash /\n\n VoiceStudio\n\n VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\n\n Python\n\n 131,643\n\n 14,821\n\n Built by\n\n 659 stars today"
+  }
+]

@@ -1,0 +1,525 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 21175,
+    "forks": 3561,
+    "deltaStars": 9491,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ChazyTheBest",
+        "profile": "https://github.com/ChazyTheBest"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 21,175\n\n 3,561\n\n Built by\n\n 9,491 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 12461,
+    "forks": 1461,
+    "deltaStars": 3746,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 12,461\n\n 1,461\n\n Built by\n\n 3,746 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "shanraisshan",
+    "name": "claude-code-best-practice",
+    "fullName": "shanraisshan/claude-code-best-practice",
+    "projectLink": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 74487,
+    "forks": 7214,
+    "deltaStars": 4495,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "shanraisshan",
+        "profile": "https://github.com/shanraisshan"
+      },
+      {
+        "login": "neutmute",
+        "profile": "https://github.com/neutmute"
+      },
+      {
+        "login": "shayangd",
+        "profile": "https://github.com/shayangd"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shanraisshan /\n\n claude-code-best-practice\n\n from vibe coding to agentic engineering - practice makes claude perfect\n\n HTML\n\n 74,487\n\n 7,214\n\n Built by\n\n 4,495 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "twobirdsfly",
+    "name": "Hentai-Park",
+    "fullName": "twobirdsfly/Hentai-Park",
+    "projectLink": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offli...",
+    "language": "TypeScript",
+    "stars": 21462,
+    "forks": 2150,
+    "deltaStars": 10070,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "twobirdsfly",
+        "profile": "https://github.com/twobirdsfly"
+      },
+      {
+        "login": "GdUniverse",
+        "profile": "https://github.com/GdUniverse"
+      },
+      {
+        "login": "remmylove",
+        "profile": "https://github.com/remmylove"
+      },
+      {
+        "login": "sucipnoto5-bit",
+        "profile": "https://github.com/sucipnoto5-bit"
+      },
+      {
+        "login": "wym572",
+        "profile": "https://github.com/wym572"
+      }
+    ],
+    "trendingSnippet": "Star\n\n twobirdsfly /\n\n Hentai-Park\n\n 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\n TypeScript\n\n 21,462\n\n 2,150\n\n Built by\n\n 10,070 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "Ray-lea",
+    "name": "Argus",
+    "fullName": "Ray-lea/Argus",
+    "projectLink": "https://github.com/Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "stars": 29409,
+    "forks": 976,
+    "deltaStars": 11319,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Ray-lea",
+        "profile": "https://github.com/Ray-lea"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "bronyaicu",
+        "profile": "https://github.com/bronyaicu"
+      },
+      {
+        "login": "hayxe1",
+        "profile": "https://github.com/hayxe1"
+      },
+      {
+        "login": "digital-bombyx",
+        "profile": "https://github.com/digital-bombyx"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Ray-lea /\n\n Argus\n\n 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\n\n Rust\n\n 29,409\n\n 976\n\n Built by\n\n 11,319 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "Leonxlnx",
+    "name": "cinetic",
+    "fullName": "Leonxlnx/cinetic",
+    "projectLink": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 7076,
+    "forks": 463,
+    "deltaStars": 4287,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Leonxlnx",
+        "profile": "https://github.com/Leonxlnx"
+      },
+      {
+        "login": "ThomasKirst",
+        "profile": "https://github.com/ThomasKirst"
+      },
+      {
+        "login": "mogheess",
+        "profile": "https://github.com/mogheess"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Leonxlnx /\n\n cinetic\n\n Cinematic launch films and motion design from code, directed by your coding agent.\n\n TypeScript\n\n 7,076\n\n 463\n\n Built by\n\n 4,287 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 43293,
+    "forks": 2853,
+    "deltaStars": 4725,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 43,293\n\n 2,853\n\n Built by\n\n 4,725 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "abhinavxd",
+    "name": "libredesk",
+    "fullName": "abhinavxd/libredesk",
+    "projectLink": "https://github.com/abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "language": "Go",
+    "stars": 5616,
+    "forks": 518,
+    "deltaStars": 1662,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "abhinavxd",
+        "profile": "https://github.com/abhinavxd"
+      },
+      {
+        "login": "csr4422",
+        "profile": "https://github.com/csr4422"
+      },
+      {
+        "login": "jleroy",
+        "profile": "https://github.com/jleroy"
+      },
+      {
+        "login": "Gumbraise",
+        "profile": "https://github.com/Gumbraise"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n abhinavxd /\n\n libredesk\n\n Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.\n\n Go\n\n 5,616\n\n 518\n\n Built by\n\n 1,662 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "google-gemini",
+    "name": "gemini-skills",
+    "fullName": "google-gemini/gemini-skills",
+    "projectLink": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 7463,
+    "forks": 739,
+    "deltaStars": 2090,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "markmcd",
+        "profile": "https://github.com/markmcd"
+      },
+      {
+        "login": "Giom-V",
+        "profile": "https://github.com/Giom-V"
+      },
+      {
+        "login": "thorwebdev",
+        "profile": "https://github.com/thorwebdev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n gemini-skills\n\n Skills for the Gemini API, SDK and model/agent interactions\n\n Python\n\n 7,463\n\n 739\n\n Built by\n\n 2,090 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "magnitudedev",
+    "name": "magnitude",
+    "fullName": "magnitudedev/magnitude",
+    "projectLink": "https://github.com/magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 23441,
+    "forks": 1974,
+    "deltaStars": 4510,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "anerli",
+        "profile": "https://github.com/anerli"
+      },
+      {
+        "login": "thrgreenwald",
+        "profile": "https://github.com/thrgreenwald"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "RafaelK-F",
+        "profile": "https://github.com/RafaelK-F"
+      }
+    ],
+    "trendingSnippet": "Star\n\n magnitudedev /\n\n magnitude\n\n Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\n Rust\n\n 23,441\n\n 1,974\n\n Built by\n\n 4,510 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 274911,
+    "forks": 62846,
+    "deltaStars": 3706,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 274,911\n\n 62,846\n\n Built by\n\n 3,706 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with Chat...",
+    "language": "Python",
+    "stars": 26360,
+    "forks": 2464,
+    "deltaStars": 1952,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Star\n\n langbot-app /\n\n LangBot\n\n AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 26,360\n\n 2,464\n\n Built by\n\n 1,952 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "shiyu-coder",
+    "name": "Kronos",
+    "fullName": "shiyu-coder/Kronos",
+    "projectLink": "https://github.com/shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "language": "Python",
+    "stars": 50403,
+    "forks": 8271,
+    "deltaStars": 1507,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "shiyu-coder",
+        "profile": "https://github.com/shiyu-coder"
+      },
+      {
+        "login": "Luciferbobo",
+        "profile": "https://github.com/Luciferbobo"
+      },
+      {
+        "login": "CharlesJ-ABu",
+        "profile": "https://github.com/CharlesJ-ABu"
+      },
+      {
+        "login": "AnMakc",
+        "profile": "https://github.com/AnMakc"
+      },
+      {
+        "login": "randyy179",
+        "profile": "https://github.com/randyy179"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shiyu-coder /\n\n Kronos\n\n Kronos: A Foundation Model for the Language of Financial Markets\n\n Python\n\n 50,403\n\n 8,271\n\n Built by\n\n 1,507 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 353917,
+    "forks": 29995,
+    "deltaStars": 7773,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "gabimoncha",
+        "profile": "https://github.com/gabimoncha"
+      },
+      {
+        "login": "shuhuNB515",
+        "profile": "https://github.com/shuhuNB515"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 353,917\n\n 29,995\n\n Built by\n\n 7,773 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 15,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 199351,
+    "forks": 12904,
+    "deltaStars": 19558,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 199,351\n\n 12,904\n\n Built by\n\n 19,558 stars this week"
+  }
+]
