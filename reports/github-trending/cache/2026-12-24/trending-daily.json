@@ -1,0 +1,821 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "mlflow",
+    "name": "mlflow",
+    "fullName": "mlflow/mlflow",
+    "projectLink": "https://github.com/mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and manag...",
+    "language": "Python",
+    "stars": 29606,
+    "forks": 6805,
+    "deltaStars": 14,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "harupy",
+        "profile": "https://github.com/harupy"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "B-Step62",
+        "profile": "https://github.com/B-Step62"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mlflow /\n\n mlflow\n\n The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\n\n Python\n\n 29,606\n\n 6,805\n\n Built by\n\n 14 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "pydantic",
+    "name": "pydantic",
+    "fullName": "pydantic/pydantic",
+    "projectLink": "https://github.com/pydantic/pydantic",
+    "description": "Data validation using Python type hints",
+    "language": "Python",
+    "stars": 30223,
+    "forks": 3408,
+    "deltaStars": 34,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "samuelcolvin",
+        "profile": "https://github.com/samuelcolvin"
+      },
+      {
+        "login": "Viicos",
+        "profile": "https://github.com/Viicos"
+      },
+      {
+        "login": "sydney-runkle",
+        "profile": "https://github.com/sydney-runkle"
+      },
+      {
+        "login": "dmontagu",
+        "profile": "https://github.com/dmontagu"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n pydantic /\n\n pydantic\n\n Data validation using Python type hints\n\n Python\n\n 30,223\n\n 3,408\n\n Built by\n\n 34 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "apache",
+    "name": "kafka",
+    "fullName": "apache/kafka",
+    "projectLink": "https://github.com/apache/kafka",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "language": "Java",
+    "stars": 34470,
+    "forks": 15793,
+    "deltaStars": 17,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mjsax",
+        "profile": "https://github.com/mjsax"
+      },
+      {
+        "login": "ijuma",
+        "profile": "https://github.com/ijuma"
+      },
+      {
+        "login": "hachikuji",
+        "profile": "https://github.com/hachikuji"
+      },
+      {
+        "login": "dajac",
+        "profile": "https://github.com/dajac"
+      },
+      {
+        "login": "guozhangwang",
+        "profile": "https://github.com/guozhangwang"
+      }
+    ],
+    "trendingSnippet": "Star\n\n apache /\n\n kafka\n\n Apache Kafka - A distributed event streaming platform\n\n Java\n\n 34,470\n\n 15,793\n\n Built by\n\n 17 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "solidjs",
+    "name": "solid",
+    "fullName": "solidjs/solid",
+    "projectLink": "https://github.com/solidjs/solid",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "language": "TypeScript",
+    "stars": 37216,
+    "forks": 1264,
+    "deltaStars": 0,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ryansolid",
+        "profile": "https://github.com/ryansolid"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "brenelz",
+        "profile": "https://github.com/brenelz"
+      }
+    ],
+    "trendingSnippet": "Star\n\n solidjs /\n\n solid\n\n A declarative, efficient, and flexible JavaScript library for building user interfaces.\n\n TypeScript\n\n 37,216\n\n 1,264\n\n Built by\n\n 1 star today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "sveltejs",
+    "name": "svelte",
+    "fullName": "sveltejs/svelte",
+    "projectLink": "https://github.com/sveltejs/svelte",
+    "description": "web development for the rest of us",
+    "language": "JavaScript",
+    "stars": 90252,
+    "forks": 5461,
+    "deltaStars": 24,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Rich-Harris",
+        "profile": "https://github.com/Rich-Harris"
+      },
+      {
+        "login": "dummdidumm",
+        "profile": "https://github.com/dummdidumm"
+      },
+      {
+        "login": "Conduitry",
+        "profile": "https://github.com/Conduitry"
+      },
+      {
+        "login": "trueadm",
+        "profile": "https://github.com/trueadm"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n sveltejs /\n\n svelte\n\n web development for the rest of us\n\n JavaScript\n\n 90,252\n\n 5,461\n\n Built by\n\n 24 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "golang",
+    "name": "go",
+    "fullName": "golang/go",
+    "projectLink": "https://github.com/golang/go",
+    "description": "The Go programming language",
+    "language": "Go",
+    "stars": 138424,
+    "forks": 19612,
+    "deltaStars": 45,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rsc",
+        "profile": "https://github.com/rsc"
+      },
+      {
+        "login": "griesemer",
+        "profile": "https://github.com/griesemer"
+      },
+      {
+        "login": "robpike",
+        "profile": "https://github.com/robpike"
+      },
+      {
+        "login": "ianlancetaylor",
+        "profile": "https://github.com/ianlancetaylor"
+      },
+      {
+        "login": "bradfitz",
+        "profile": "https://github.com/bradfitz"
+      }
+    ],
+    "trendingSnippet": "Star\n\n golang /\n\n go\n\n The Go programming language\n\n Go\n\n 138,424\n\n 19,612\n\n Built by\n\n 45 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "dmlc",
+    "name": "xgboost",
+    "fullName": "dmlc/xgboost",
+    "projectLink": "https://github.com/dmlc/xgboost",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "language": "C++",
+    "stars": 29186,
+    "forks": 9049,
+    "deltaStars": 5,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "trivialfis",
+        "profile": "https://github.com/trivialfis"
+      },
+      {
+        "login": "tqchen",
+        "profile": "https://github.com/tqchen"
+      },
+      {
+        "login": "chyunsu3",
+        "profile": "https://github.com/chyunsu3"
+      },
+      {
+        "login": "RAMitchell",
+        "profile": "https://github.com/RAMitchell"
+      },
+      {
+        "login": "pommedeterresautee",
+        "profile": "https://github.com/pommedeterresautee"
+      }
+    ],
+    "trendingSnippet": "Star\n\n dmlc /\n\n xgboost\n\n Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow\n\n C++\n\n 29,186\n\n 9,049\n\n Built by\n\n 5 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "vllm-project",
+    "name": "vllm",
+    "fullName": "vllm-project/vllm",
+    "projectLink": "https://github.com/vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "language": "Python",
+    "stars": 99448,
+    "forks": 26729,
+    "deltaStars": 55,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "vllm-agent",
+        "profile": "https://github.com/vllm-agent"
+      },
+      {
+        "login": "DarkLight1337",
+        "profile": "https://github.com/DarkLight1337"
+      },
+      {
+        "login": "codex",
+        "profile": "https://github.com/codex"
+      },
+      {
+        "login": "mgoin",
+        "profile": "https://github.com/mgoin"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n vllm-project /\n\n vllm\n\n A high-throughput and memory-efficient inference and serving engine for LLMs\n\n Python\n\n 99,448\n\n 26,729\n\n Built by\n\n 55 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "n8n-io",
+    "name": "n8n",
+    "fullName": "n8n-io/n8n",
+    "projectLink": "https://github.com/n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "language": "TypeScript",
+    "stars": 215191,
+    "forks": 61971,
+    "deltaStars": 139,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "janober",
+        "profile": "https://github.com/janober"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ivov",
+        "profile": "https://github.com/ivov"
+      },
+      {
+        "login": "netroy",
+        "profile": "https://github.com/netroy"
+      },
+      {
+        "login": "RicardoE105",
+        "profile": "https://github.com/RicardoE105"
+      }
+    ],
+    "trendingSnippet": "Star\n\n n8n-io /\n\n n8n\n\n Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.\n\n TypeScript\n\n 215,191\n\n 61,971\n\n Built by\n\n 139 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "electron",
+    "name": "electron",
+    "fullName": "electron/electron",
+    "projectLink": "https://github.com/electron/electron",
+    "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "language": "C++",
+    "stars": 124545,
+    "forks": 18021,
+    "deltaStars": 17,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "zcbenz",
+        "profile": "https://github.com/zcbenz"
+      },
+      {
+        "login": "kevinsawicki",
+        "profile": "https://github.com/kevinsawicki"
+      },
+      {
+        "login": "codebytere",
+        "profile": "https://github.com/codebytere"
+      },
+      {
+        "login": "MarshallOfSound",
+        "profile": "https://github.com/MarshallOfSound"
+      },
+      {
+        "login": "nornagon",
+        "profile": "https://github.com/nornagon"
+      }
+    ],
+    "trendingSnippet": "Star\n\n electron /\n\n electron\n\n Build cross-platform desktop apps with JavaScript, HTML, and CSS\n\n C++\n\n 124,545\n\n 18,021\n\n Built by\n\n 17 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "eslint",
+    "name": "eslint",
+    "fullName": "eslint/eslint",
+    "projectLink": "https://github.com/eslint/eslint",
+    "description": "Find and fix problems in your JavaScript code.",
+    "language": "JavaScript",
+    "stars": 27786,
+    "forks": 5241,
+    "deltaStars": 4,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "nzakas",
+        "profile": "https://github.com/nzakas"
+      },
+      {
+        "login": "mdjermanovic",
+        "profile": "https://github.com/mdjermanovic"
+      },
+      {
+        "login": "ilyavolodin",
+        "profile": "https://github.com/ilyavolodin"
+      },
+      {
+        "login": "not-an-aardvark",
+        "profile": "https://github.com/not-an-aardvark"
+      },
+      {
+        "login": "mysticatea",
+        "profile": "https://github.com/mysticatea"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n eslint /\n\n eslint\n\n Find and fix problems in your JavaScript code.\n\n JavaScript\n\n 27,786\n\n 5,241\n\n Built by\n\n 4 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "ruvnet",
+    "name": "RuView",
+    "fullName": "ruvnet/RuView",
+    "projectLink": "https://github.com/ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "language": "Rust",
+    "stars": 110129,
+    "forks": 14186,
+    "deltaStars": 649,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ruvnet",
+        "profile": "https://github.com/ruvnet"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "proffesor-for-testing",
+        "profile": "https://github.com/proffesor-for-testing"
+      },
+      {
+        "login": "aepod",
+        "profile": "https://github.com/aepod"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ruvnet /\n\n RuView\n\n π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.\n\n Rust\n\n 110,129\n\n 14,186\n\n Built by\n\n 649 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "gohugoio",
+    "name": "hugo",
+    "fullName": "gohugoio/hugo",
+    "projectLink": "https://github.com/gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites.",
+    "language": "Go",
+    "stars": 90921,
+    "forks": 8494,
+    "deltaStars": 14,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "bep",
+        "profile": "https://github.com/bep"
+      },
+      {
+        "login": "jmooring",
+        "profile": "https://github.com/jmooring"
+      },
+      {
+        "login": "spf13",
+        "profile": "https://github.com/spf13"
+      },
+      {
+        "login": "anthonyfok",
+        "profile": "https://github.com/anthonyfok"
+      }
+    ],
+    "trendingSnippet": "Star\n\n gohugoio /\n\n hugo\n\n The world’s fastest framework for building websites.\n\n Go\n\n 90,921\n\n 8,494\n\n Built by\n\n 14 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "projectLink": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 168713,
+    "forks": 17618,
+    "deltaStars": 1249,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "viettranx",
+        "profile": "https://github.com/viettranx"
+      },
+      {
+        "login": "mrgoonie",
+        "profile": "https://github.com/mrgoonie"
+      },
+      {
+        "login": "clark-cant",
+        "profile": "https://github.com/clark-cant"
+      },
+      {
+        "login": "fivvvvvv",
+        "profile": "https://github.com/fivvvvvv"
+      }
+    ],
+    "trendingSnippet": "Star\n\n nextlevelbuilder /\n\n ui-ux-pro-max-skill\n\n An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n Python\n\n 168,713\n\n 17,618\n\n Built by\n\n 1,249 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "mongodb",
+    "name": "mongo",
+    "fullName": "mongodb/mongo",
+    "projectLink": "https://github.com/mongodb/mongo",
+    "description": "The MongoDB Database",
+    "language": "C++",
+    "stars": 28799,
+    "forks": 5881,
+    "deltaStars": 7,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "erh",
+        "profile": "https://github.com/erh"
+      },
+      {
+        "login": "dwight",
+        "profile": "https://github.com/dwight"
+      },
+      {
+        "login": "benety",
+        "profile": "https://github.com/benety"
+      },
+      {
+        "login": "astaple",
+        "profile": "https://github.com/astaple"
+      },
+      {
+        "login": "RedBeard0531",
+        "profile": "https://github.com/RedBeard0531"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mongodb /\n\n mongo\n\n The MongoDB Database\n\n C++\n\n 28,799\n\n 5,881\n\n Built by\n\n 7 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 16,
+    "owner": "keycloak",
+    "name": "keycloak",
+    "fullName": "keycloak/keycloak",
+    "projectLink": "https://github.com/keycloak/keycloak",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "language": "Java",
+    "stars": 38627,
+    "forks": 9420,
+    "deltaStars": 23,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "stianst",
+        "profile": "https://github.com/stianst"
+      },
+      {
+        "login": "patriot1burke",
+        "profile": "https://github.com/patriot1burke"
+      },
+      {
+        "login": "mposolda",
+        "profile": "https://github.com/mposolda"
+      },
+      {
+        "login": "edewit",
+        "profile": "https://github.com/edewit"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n keycloak /\n\n keycloak\n\n Open Source Identity and Access Management For Modern Applications and Services\n\n Java\n\n 38,627\n\n 9,420\n\n Built by\n\n 23 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 17,
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "projectLink": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 8789,
+    "forks": 870,
+    "deltaStars": 851,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "kalil0321",
+        "profile": "https://github.com/kalil0321"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "johnson020202",
+        "profile": "https://github.com/johnson020202"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "itzzdev09",
+        "profile": "https://github.com/itzzdev09"
+      }
+    ],
+    "trendingSnippet": "Star\n\n kalil0321 /\n\n reverse-api-engineer\n\n Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n Python\n\n 8,789\n\n 870\n\n Built by\n\n 851 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 18,
+    "owner": "NVIDIA",
+    "name": "NOCA",
+    "fullName": "NVIDIA/NOCA",
+    "projectLink": "https://github.com/NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars": 11311,
+    "forks": 935,
+    "deltaStars": 2957,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "samsat701",
+        "profile": "https://github.com/samsat701"
+      },
+      {
+        "login": "abhipi",
+        "profile": "https://github.com/abhipi"
+      },
+      {
+        "login": "ljoenvidia",
+        "profile": "https://github.com/ljoenvidia"
+      },
+      {
+        "login": "samirn-dev",
+        "profile": "https://github.com/samirn-dev"
+      },
+      {
+        "login": "sanjsomayajula",
+        "profile": "https://github.com/sanjsomayajula"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n NOCA\n\n NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n Python\n\n 11,311\n\n 935\n\n Built by\n\n 2,957 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 19,
+    "owner": "earendil-works",
+    "name": "pi",
+    "fullName": "earendil-works/pi",
+    "projectLink": "https://github.com/earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "language": "TypeScript",
+    "stars": 129041,
+    "forks": 16771,
+    "deltaStars": 526,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "badlogic",
+        "profile": "https://github.com/badlogic"
+      },
+      {
+        "login": "mitsuhiko",
+        "profile": "https://github.com/mitsuhiko"
+      },
+      {
+        "login": "christianklotz",
+        "profile": "https://github.com/christianklotz"
+      },
+      {
+        "login": "davidbrai",
+        "profile": "https://github.com/davidbrai"
+      },
+      {
+        "login": "cristinaponcela",
+        "profile": "https://github.com/cristinaponcela"
+      }
+    ],
+    "trendingSnippet": "Star\n\n earendil-works /\n\n pi\n\n AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI\n\n TypeScript\n\n 129,041\n\n 16,771\n\n Built by\n\n 526 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 20,
+    "owner": "appwrite",
+    "name": "appwrite",
+    "fullName": "appwrite/appwrite",
+    "projectLink": "https://github.com/appwrite/appwrite",
+    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "language": "TypeScript",
+    "stars": 59256,
+    "forks": 5941,
+    "deltaStars": 34,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ChiragAgg5k",
+        "profile": "https://github.com/ChiragAgg5k"
+      },
+      {
+        "login": "eldadfux",
+        "profile": "https://github.com/eldadfux"
+      },
+      {
+        "login": "abnegate",
+        "profile": "https://github.com/abnegate"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "HarshMN2345",
+        "profile": "https://github.com/HarshMN2345"
+      }
+    ],
+    "trendingSnippet": "Star\n\n appwrite /\n\n appwrite\n\n The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more\n\n TypeScript\n\n 59,256\n\n 5,941\n\n Built by\n\n 34 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 21,
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "fullName": "alibaba/open-code-review",
+    "projectLink": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, X...",
+    "language": "Go",
+    "stars": 60454,
+    "forks": 4682,
+    "deltaStars": 414,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "lizhengfeng101",
+        "profile": "https://github.com/lizhengfeng101"
+      },
+      {
+        "login": "wu21-web",
+        "profile": "https://github.com/wu21-web"
+      },
+      {
+        "login": "chethanuk",
+        "profile": "https://github.com/chethanuk"
+      },
+      {
+        "login": "Qiyuanqiii",
+        "profile": "https://github.com/Qiyuanqiii"
+      },
+      {
+        "login": "stay-foolish-forever",
+        "profile": "https://github.com/stay-foolish-forever"
+      }
+    ],
+    "trendingSnippet": "Star\n\n alibaba /\n\n open-code-review\n\n Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\n Go\n\n 60,454\n\n 4,682\n\n Built by\n\n 414 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 22,
+    "owner": "mrdoob",
+    "name": "three.js",
+    "fullName": "mrdoob/three.js",
+    "projectLink": "https://github.com/mrdoob/three.js",
+    "description": "JavaScript 3D Library.",
+    "language": "JavaScript",
+    "stars": 122354,
+    "forks": 37474,
+    "deltaStars": 150,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mrdoob",
+        "profile": "https://github.com/mrdoob"
+      },
+      {
+        "login": "Mugen87",
+        "profile": "https://github.com/Mugen87"
+      },
+      {
+        "login": "sunag",
+        "profile": "https://github.com/sunag"
+      },
+      {
+        "login": "alteredq",
+        "profile": "https://github.com/alteredq"
+      },
+      {
+        "login": "WestLangley",
+        "profile": "https://github.com/WestLangley"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mrdoob /\n\n three.js\n\n JavaScript 3D Library.\n\n JavaScript\n\n 122,354\n\n 37,474\n\n Built by\n\n 150 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 23,
+    "owner": "evanw",
+    "name": "esbuild",
+    "fullName": "evanw/esbuild",
+    "projectLink": "https://github.com/evanw/esbuild",
+    "description": "An extremely fast bundler for the web",
+    "language": "Go",
+    "stars": 40338,
+    "forks": 1448,
+    "deltaStars": 4,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "evanw",
+        "profile": "https://github.com/evanw"
+      },
+      {
+        "login": "rtsao",
+        "profile": "https://github.com/rtsao"
+      },
+      {
+        "login": "magic-akari",
+        "profile": "https://github.com/magic-akari"
+      },
+      {
+        "login": "jridgewell",
+        "profile": "https://github.com/jridgewell"
+      },
+      {
+        "login": "viankakrisna",
+        "profile": "https://github.com/viankakrisna"
+      }
+    ],
+    "trendingSnippet": "Star\n\n evanw /\n\n esbuild\n\n An extremely fast bundler for the web\n\n Go\n\n 40,338\n\n 1,448\n\n Built by\n\n 4 stars today"
+  }
+]
