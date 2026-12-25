@@ -1,0 +1,636 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "projectLink": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 170297,
+    "forks": 17744,
+    "deltaStars": 1251,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "viettranx",
+        "profile": "https://github.com/viettranx"
+      },
+      {
+        "login": "mrgoonie",
+        "profile": "https://github.com/mrgoonie"
+      },
+      {
+        "login": "clark-cant",
+        "profile": "https://github.com/clark-cant"
+      },
+      {
+        "login": "fivvvvvv",
+        "profile": "https://github.com/fivvvvvv"
+      }
+    ],
+    "trendingSnippet": "Star\n\n nextlevelbuilder /\n\n ui-ux-pro-max-skill\n\n An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n Python\n\n 170,297\n\n 17,744\n\n Built by\n\n 1,251 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "google-gemini",
+    "name": "demolab",
+    "fullName": "google-gemini/demolab",
+    "projectLink": "https://github.com/google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars": 9512,
+    "forks": 597,
+    "deltaStars": 560,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "genevieve-h",
+        "profile": "https://github.com/genevieve-h"
+      },
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "bebechien",
+        "profile": "https://github.com/bebechien"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n demolab\n\n Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\n JavaScript\n\n 9,512\n\n 597\n\n Built by\n\n 560 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "google",
+    "name": "skills",
+    "fullName": "google/skills",
+    "projectLink": "https://github.com/google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "language": "Python",
+    "stars": 27500,
+    "forks": 2275,
+    "deltaStars": 267,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cloud-ix-copybara",
+        "profile": "https://github.com/cloud-ix-copybara"
+      },
+      {
+        "login": "holtskinner",
+        "profile": "https://github.com/holtskinner"
+      },
+      {
+        "login": "rsamborski",
+        "profile": "https://github.com/rsamborski"
+      },
+      {
+        "login": "martinvarelaj",
+        "profile": "https://github.com/martinvarelaj"
+      },
+      {
+        "login": "helloeve",
+        "profile": "https://github.com/helloeve"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google /\n\n skills\n\n Agent Skills for Google products and technologies\n\n Python\n\n 27,500\n\n 2,275\n\n Built by\n\n 267 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "NVIDIA",
+    "name": "NOCA",
+    "fullName": "NVIDIA/NOCA",
+    "projectLink": "https://github.com/NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars": 12415,
+    "forks": 1055,
+    "deltaStars": 1669,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "samsat701",
+        "profile": "https://github.com/samsat701"
+      },
+      {
+        "login": "abhipi",
+        "profile": "https://github.com/abhipi"
+      },
+      {
+        "login": "ljoenvidia",
+        "profile": "https://github.com/ljoenvidia"
+      },
+      {
+        "login": "samirn-dev",
+        "profile": "https://github.com/samirn-dev"
+      },
+      {
+        "login": "sanjsomayajula",
+        "profile": "https://github.com/sanjsomayajula"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n NOCA\n\n NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n Python\n\n 12,415\n\n 1,055\n\n Built by\n\n 1,669 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "earendil-works",
+    "name": "pi",
+    "fullName": "earendil-works/pi",
+    "projectLink": "https://github.com/earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "language": "TypeScript",
+    "stars": 129463,
+    "forks": 16819,
+    "deltaStars": 422,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "badlogic",
+        "profile": "https://github.com/badlogic"
+      },
+      {
+        "login": "mitsuhiko",
+        "profile": "https://github.com/mitsuhiko"
+      },
+      {
+        "login": "christianklotz",
+        "profile": "https://github.com/christianklotz"
+      },
+      {
+        "login": "davidbrai",
+        "profile": "https://github.com/davidbrai"
+      },
+      {
+        "login": "cristinaponcela",
+        "profile": "https://github.com/cristinaponcela"
+      }
+    ],
+    "trendingSnippet": "Star\n\n earendil-works /\n\n pi\n\n AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI\n\n TypeScript\n\n 129,463\n\n 16,819\n\n Built by\n\n 422 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 211282,
+    "forks": 13712,
+    "deltaStars": 3035,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 211,282\n\n 13,712\n\n Built by\n\n 3,035 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "projectLink": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 10227,
+    "forks": 955,
+    "deltaStars": 986,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "kalil0321",
+        "profile": "https://github.com/kalil0321"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "johnson020202",
+        "profile": "https://github.com/johnson020202"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "itzzdev09",
+        "profile": "https://github.com/itzzdev09"
+      }
+    ],
+    "trendingSnippet": "Star\n\n kalil0321 /\n\n reverse-api-engineer\n\n Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n Python\n\n 10,227\n\n 955\n\n Built by\n\n 986 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "f",
+    "name": "prompts.chat",
+    "fullName": "f/prompts.chat",
+    "projectLink": "https://github.com/f/prompts.chat",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "language": "MDX",
+    "stars": 181224,
+    "forks": 22934,
+    "deltaStars": 127,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "f",
+        "profile": "https://github.com/f"
+      },
+      {
+        "login": "devisasari",
+        "profile": "https://github.com/devisasari"
+      },
+      {
+        "login": "giorgiop",
+        "profile": "https://github.com/giorgiop"
+      },
+      {
+        "login": "sinansonmez",
+        "profile": "https://github.com/sinansonmez"
+      },
+      {
+        "login": "ersinkoc",
+        "profile": "https://github.com/ersinkoc"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n f /\n\n prompts.chat\n\n f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.\n\n MDX\n\n 181,224\n\n 22,934\n\n Built by\n\n 127 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "hacksider",
+    "name": "Deep-Live-Cam",
+    "fullName": "hacksider/Deep-Live-Cam",
+    "projectLink": "https://github.com/hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "stars": 102020,
+    "forks": 14852,
+    "deltaStars": 450,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "hacksider",
+        "profile": "https://github.com/hacksider"
+      },
+      {
+        "login": "KRSHH",
+        "profile": "https://github.com/KRSHH"
+      },
+      {
+        "login": "kier007",
+        "profile": "https://github.com/kier007"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maxwbuckley",
+        "profile": "https://github.com/maxwbuckley"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n hacksider /\n\n Deep-Live-Cam\n\n real time face swap and one-click video deepfake with only a single image\n\n Python\n\n 102,020\n\n 14,852\n\n Built by\n\n 450 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "fullName": "alibaba/open-code-review",
+    "projectLink": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, X...",
+    "language": "Go",
+    "stars": 60905,
+    "forks": 4708,
+    "deltaStars": 444,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "lizhengfeng101",
+        "profile": "https://github.com/lizhengfeng101"
+      },
+      {
+        "login": "wu21-web",
+        "profile": "https://github.com/wu21-web"
+      },
+      {
+        "login": "chethanuk",
+        "profile": "https://github.com/chethanuk"
+      },
+      {
+        "login": "Qiyuanqiii",
+        "profile": "https://github.com/Qiyuanqiii"
+      },
+      {
+        "login": "stay-foolish-forever",
+        "profile": "https://github.com/stay-foolish-forever"
+      }
+    ],
+    "trendingSnippet": "Star\n\n alibaba /\n\n open-code-review\n\n Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\n Go\n\n 60,905\n\n 4,708\n\n Built by\n\n 444 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "BerriAI",
+    "name": "litellm",
+    "fullName": "BerriAI/litellm",
+    "projectLink": "https://github.com/BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, Vertex...",
+    "language": "Python",
+    "stars": 65811,
+    "forks": 14385,
+    "deltaStars": 75,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ishaan-jaff",
+        "profile": "https://github.com/ishaan-jaff"
+      },
+      {
+        "login": "mateo-berri",
+        "profile": "https://github.com/mateo-berri"
+      },
+      {
+        "login": "yuneng-berri",
+        "profile": "https://github.com/yuneng-berri"
+      },
+      {
+        "login": "Sameerlite",
+        "profile": "https://github.com/Sameerlite"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n BerriAI /\n\n litellm\n\n The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]\n\n Python\n\n 65,811\n\n 14,385\n\n Built by\n\n 75 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "fastrepl",
+    "name": "anarlog",
+    "fullName": "fastrepl/anarlog",
+    "projectLink": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 14240,
+    "forks": 1053,
+    "deltaStars": 373,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yujonglee",
+        "profile": "https://github.com/yujonglee"
+      },
+      {
+        "login": "ComputelessComputer",
+        "profile": "https://github.com/ComputelessComputer"
+      },
+      {
+        "login": "duckduckhero",
+        "profile": "https://github.com/duckduckhero"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n fastrepl /\n\n anarlog\n\n Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n Rust\n\n 14,240\n\n 1,053\n\n Built by\n\n 373 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "anthropics",
+    "name": "skills",
+    "fullName": "anthropics/skills",
+    "projectLink": "https://github.com/anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "stars": 211951,
+    "forks": 24705,
+    "deltaStars": 414,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "rlancemartin",
+        "profile": "https://github.com/rlancemartin"
+      },
+      {
+        "login": "klazuka",
+        "profile": "https://github.com/klazuka"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cj-ant",
+        "profile": "https://github.com/cj-ant"
+      },
+      {
+        "login": "ericharmeling",
+        "profile": "https://github.com/ericharmeling"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anthropics /\n\n skills\n\n Public repository for Agent Skills\n\n Python\n\n 211,951\n\n 24,705\n\n Built by\n\n 414 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "fullName": "pingdotgg/t3code",
+    "projectLink": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 111151,
+    "forks": 18373,
+    "deltaStars": 1051,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "juliusmarminge",
+        "profile": "https://github.com/juliusmarminge"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maria-rcks",
+        "profile": "https://github.com/maria-rcks"
+      },
+      {
+        "login": "t3dotgg",
+        "profile": "https://github.com/t3dotgg"
+      },
+      {
+        "login": "only21mil",
+        "profile": "https://github.com/only21mil"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pingdotgg /\n\n t3code\n\n The best way to control Claude Code, Codex and more from any computer or phone\n\n TypeScript\n\n 111,151\n\n 18,373\n\n Built by\n\n 1,051 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "anthropics",
+    "name": "sandbox-runtime",
+    "fullName": "anthropics/sandbox-runtime",
+    "projectLink": "https://github.com/anthropics/sandbox-runtime",
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "language": "TypeScript",
+    "stars": 8428,
+    "forks": 760,
+    "deltaStars": 435,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ig-ant",
+        "profile": "https://github.com/ig-ant"
+      },
+      {
+        "login": "elhajjj",
+        "profile": "https://github.com/elhajjj"
+      },
+      {
+        "login": "ronleizrowice-ant",
+        "profile": "https://github.com/ronleizrowice-ant"
+      },
+      {
+        "login": "shawnm-anthropic",
+        "profile": "https://github.com/shawnm-anthropic"
+      },
+      {
+        "login": "ollie-anthropic",
+        "profile": "https://github.com/ollie-anthropic"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anthropics /\n\n sandbox-runtime\n\n A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n\n TypeScript\n\n 8,428\n\n 760\n\n Built by\n\n 435 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 16,
+    "owner": "pydantic",
+    "name": "monty",
+    "fullName": "pydantic/monty",
+    "projectLink": "https://github.com/pydantic/monty",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "language": "Rust",
+    "stars": 9900,
+    "forks": 586,
+    "deltaStars": 118,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "samuelcolvin",
+        "profile": "https://github.com/samuelcolvin"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "davidhewitt",
+        "profile": "https://github.com/davidhewitt"
+      },
+      {
+        "login": "rewitt94",
+        "profile": "https://github.com/rewitt94"
+      },
+      {
+        "login": "jaheba",
+        "profile": "https://github.com/jaheba"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n pydantic /\n\n monty\n\n A secure Python sandbox, written in Rust, for code written by AI.\n\n Rust\n\n 9,900\n\n 586\n\n Built by\n\n 118 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 17,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 17110,
+    "forks": 2472,
+    "deltaStars": 361,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "SanderYaz",
+        "profile": "https://github.com/SanderYaz"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 17,110\n\n 2,472\n\n Built by\n\n 361 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 18,
+    "owner": "x119",
+    "name": "OpenIHU",
+    "fullName": "x119/OpenIHU",
+    "projectLink": "https://github.com/x119/OpenIHU",
+    "description": "Take control of your Volvo.",
+    "language": "Python",
+    "stars": 250,
+    "forks": 53,
+    "deltaStars": 37,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "x119",
+        "profile": "https://github.com/x119"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n x119 /\n\n OpenIHU\n\n Take control of your Volvo.\n\n Python\n\n 250\n\n 53\n\n Built by\n\n 37 stars today"
+  }
+]
