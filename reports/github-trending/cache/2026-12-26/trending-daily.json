@@ -1,0 +1,521 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 18274,
+    "forks": 2582,
+    "deltaStars": 950,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "SanderYaz",
+        "profile": "https://github.com/SanderYaz"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 18,274\n\n 2,582\n\n Built by\n\n 950 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "ccch1mneyyy",
+    "name": "dsh-Go",
+    "fullName": "ccch1mneyyy/dsh-Go",
+    "projectLink": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "stars": 77936,
+    "forks": 3242,
+    "deltaStars": 2375,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ccch1mneyyy",
+        "profile": "https://github.com/ccch1mneyyy"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "zasx77771",
+        "profile": "https://github.com/zasx77771"
+      },
+      {
+        "login": "HuanLinOTO",
+        "profile": "https://github.com/HuanLinOTO"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ccch1mneyyy /\n\n dsh-Go\n\n dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n Dart\n\n 77,936\n\n 3,242\n\n Built by\n\n 2,375 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "google-gemini",
+    "name": "demolab",
+    "fullName": "google-gemini/demolab",
+    "projectLink": "https://github.com/google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars": 10257,
+    "forks": 639,
+    "deltaStars": 870,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "genevieve-h",
+        "profile": "https://github.com/genevieve-h"
+      },
+      {
+        "login": "bebechien",
+        "profile": "https://github.com/bebechien"
+      },
+      {
+        "login": "ASCCJR",
+        "profile": "https://github.com/ASCCJR"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n demolab\n\n Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\n JavaScript\n\n 10,257\n\n 639\n\n Built by\n\n 870 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "fullName": "alibaba/open-code-review",
+    "projectLink": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, X...",
+    "language": "Go",
+    "stars": 61312,
+    "forks": 4740,
+    "deltaStars": 469,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "lizhengfeng101",
+        "profile": "https://github.com/lizhengfeng101"
+      },
+      {
+        "login": "wu21-web",
+        "profile": "https://github.com/wu21-web"
+      },
+      {
+        "login": "chethanuk",
+        "profile": "https://github.com/chethanuk"
+      },
+      {
+        "login": "Qiyuanqiii",
+        "profile": "https://github.com/Qiyuanqiii"
+      },
+      {
+        "login": "stay-foolish-forever",
+        "profile": "https://github.com/stay-foolish-forever"
+      }
+    ],
+    "trendingSnippet": "Star\n\n alibaba /\n\n open-code-review\n\n Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\n Go\n\n 61,312\n\n 4,740\n\n Built by\n\n 469 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "mlflow",
+    "name": "mlflow",
+    "fullName": "mlflow/mlflow",
+    "projectLink": "https://github.com/mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and manag...",
+    "language": "Python",
+    "stars": 30346,
+    "forks": 6847,
+    "deltaStars": 69,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "harupy",
+        "profile": "https://github.com/harupy"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "B-Step62",
+        "profile": "https://github.com/B-Step62"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mlflow /\n\n mlflow\n\n The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\n\n Python\n\n 30,346\n\n 6,847\n\n Built by\n\n 69 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "projectLink": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 171907,
+    "forks": 17877,
+    "deltaStars": 1962,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "viettranx",
+        "profile": "https://github.com/viettranx"
+      },
+      {
+        "login": "mrgoonie",
+        "profile": "https://github.com/mrgoonie"
+      },
+      {
+        "login": "clark-cant",
+        "profile": "https://github.com/clark-cant"
+      },
+      {
+        "login": "fivvvvvv",
+        "profile": "https://github.com/fivvvvvv"
+      }
+    ],
+    "trendingSnippet": "Star\n\n nextlevelbuilder /\n\n ui-ux-pro-max-skill\n\n An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n Python\n\n 171,907\n\n 17,877\n\n Built by\n\n 1,962 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "projectLink": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 11685,
+    "forks": 1075,
+    "deltaStars": 1504,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "kalil0321",
+        "profile": "https://github.com/kalil0321"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "johnson020202",
+        "profile": "https://github.com/johnson020202"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "itzzdev09",
+        "profile": "https://github.com/itzzdev09"
+      }
+    ],
+    "trendingSnippet": "Star\n\n kalil0321 /\n\n reverse-api-engineer\n\n Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n Python\n\n 11,685\n\n 1,075\n\n Built by\n\n 1,504 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "Gamer92000",
+    "name": "echo-dot-assist",
+    "fullName": "Gamer92000/echo-dot-assist",
+    "projectLink": "https://github.com/Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Mult...",
+    "language": "C",
+    "stars": 3804,
+    "forks": 347,
+    "deltaStars": 281,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Gamer92000",
+        "profile": "https://github.com/Gamer92000"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "baudneo",
+        "profile": "https://github.com/baudneo"
+      },
+      {
+        "login": "Nt-f",
+        "profile": "https://github.com/Nt-f"
+      },
+      {
+        "login": "Mongey",
+        "profile": "https://github.com/Mongey"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Gamer92000 /\n\n echo-dot-assist\n\n Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.\n\n C\n\n 3,804\n\n 347\n\n Built by\n\n 281 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "ccch1mneyyy",
+    "name": "dsh-TUI",
+    "fullName": "ccch1mneyyy/dsh-TUI",
+    "projectLink": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "language": "TypeScript",
+    "stars": 9701,
+    "forks": 470,
+    "deltaStars": 83,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ccch1mneyyy",
+        "profile": "https://github.com/ccch1mneyyy"
+      },
+      {
+        "login": "CikeSeven",
+        "profile": "https://github.com/CikeSeven"
+      },
+      {
+        "login": "T-Auto",
+        "profile": "https://github.com/T-Auto"
+      },
+      {
+        "login": "Nagi-ovo",
+        "profile": "https://github.com/Nagi-ovo"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ccch1mneyyy /\n\n dsh-TUI\n\n DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装\n\n TypeScript\n\n 9,701\n\n 470\n\n Built by\n\n 83 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "pydantic",
+    "name": "monty",
+    "fullName": "pydantic/monty",
+    "projectLink": "https://github.com/pydantic/monty",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "language": "Rust",
+    "stars": 10261,
+    "forks": 605,
+    "deltaStars": 294,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "samuelcolvin",
+        "profile": "https://github.com/samuelcolvin"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "davidhewitt",
+        "profile": "https://github.com/davidhewitt"
+      },
+      {
+        "login": "rewitt94",
+        "profile": "https://github.com/rewitt94"
+      },
+      {
+        "login": "jaheba",
+        "profile": "https://github.com/jaheba"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n pydantic /\n\n monty\n\n A secure Python sandbox, written in Rust, for code written by AI.\n\n Rust\n\n 10,261\n\n 605\n\n Built by\n\n 294 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "armanlife",
+    "name": "arman-vpn-client",
+    "fullName": "armanlife/arman-vpn-client",
+    "projectLink": "https://github.com/armanlife/arman-vpn-client",
+    "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "language": "Go",
+    "stars": 2537,
+    "forks": 160,
+    "deltaStars": 340,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "armanlife",
+        "profile": "https://github.com/armanlife"
+      },
+      {
+        "login": "EVOL-ution",
+        "profile": "https://github.com/EVOL-ution"
+      },
+      {
+        "login": "hosni",
+        "profile": "https://github.com/hosni"
+      },
+      {
+        "login": "mehdichamani",
+        "profile": "https://github.com/mehdichamani"
+      },
+      {
+        "login": "EbiDevSharp",
+        "profile": "https://github.com/EbiDevSharp"
+      }
+    ],
+    "trendingSnippet": "Star\n\n armanlife /\n\n arman-vpn-client\n\n Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.\n\n Go\n\n 2,537\n\n 160\n\n Built by\n\n 340 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "thesysdev",
+    "name": "openui",
+    "fullName": "thesysdev/openui",
+    "projectLink": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 26102,
+    "forks": 1714,
+    "deltaStars": 354,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "AbhinRustagi",
+        "profile": "https://github.com/AbhinRustagi"
+      },
+      {
+        "login": "i-subham23",
+        "profile": "https://github.com/i-subham23"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ankit-thesys",
+        "profile": "https://github.com/ankit-thesys"
+      },
+      {
+        "login": "zahlekhan",
+        "profile": "https://github.com/zahlekhan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thesysdev /\n\n openui\n\n The Open Standard for Generative UI\n\n TypeScript\n\n 26,102\n\n 1,714\n\n Built by\n\n 354 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "BerriAI",
+    "name": "litellm",
+    "fullName": "BerriAI/litellm",
+    "projectLink": "https://github.com/BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, Vertex...",
+    "language": "Python",
+    "stars": 66083,
+    "forks": 14424,
+    "deltaStars": 271,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ishaan-jaff",
+        "profile": "https://github.com/ishaan-jaff"
+      },
+      {
+        "login": "mateo-berri",
+        "profile": "https://github.com/mateo-berri"
+      },
+      {
+        "login": "yuneng-berri",
+        "profile": "https://github.com/yuneng-berri"
+      },
+      {
+        "login": "Sameerlite",
+        "profile": "https://github.com/Sameerlite"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n BerriAI /\n\n litellm\n\n The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]\n\n Python\n\n 66,083\n\n 14,424\n\n Built by\n\n 271 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 7472,
+    "forks": 737,
+    "deltaStars": 142,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n Python\n\n 7,472\n\n 737\n\n Built by\n\n 142 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "fullName": "pingdotgg/t3code",
+    "projectLink": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 112385,
+    "forks": 18513,
+    "deltaStars": 1281,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "juliusmarminge",
+        "profile": "https://github.com/juliusmarminge"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maria-rcks",
+        "profile": "https://github.com/maria-rcks"
+      },
+      {
+        "login": "t3dotgg",
+        "profile": "https://github.com/t3dotgg"
+      },
+      {
+        "login": "only21mil",
+        "profile": "https://github.com/only21mil"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pingdotgg /\n\n t3code\n\n The best way to control Claude Code, Codex and more from any computer or phone\n\n TypeScript\n\n 112,385\n\n 18,513\n\n Built by\n\n 1,281 stars today"
+  }
+]

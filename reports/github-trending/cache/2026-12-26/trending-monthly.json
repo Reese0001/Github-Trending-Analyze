@@ -1,0 +1,702 @@
+[
+  {
+    "period": "monthly",
+    "rank": 1,
+    "owner": "BaaRai",
+    "name": "ARTEX",
+    "fullName": "BaaRai/ARTEX",
+    "projectLink": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 52935,
+    "forks": 19051,
+    "deltaStars": 32473,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "BaaRai",
+        "profile": "https://github.com/BaaRai"
+      },
+      {
+        "login": "Autumn-27",
+        "profile": "https://github.com/Autumn-27"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "renaesop",
+        "profile": "https://github.com/renaesop"
+      },
+      {
+        "login": "AdrianSantamariaR",
+        "profile": "https://github.com/AdrianSantamariaR"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BaaRai /\n\n ARTEX\n\n ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.\n\n Go\n\n 52,935\n\n 19,051\n\n Built by\n\n 32,473 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 2,
+    "owner": "jesdga95",
+    "name": "basalt",
+    "fullName": "jesdga95/basalt",
+    "projectLink": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 10050,
+    "forks": 1743,
+    "deltaStars": 7891,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "jesdga95",
+        "profile": "https://github.com/jesdga95"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "giveen",
+        "profile": "https://github.com/giveen"
+      },
+      {
+        "login": "xyehya",
+        "profile": "https://github.com/xyehya"
+      },
+      {
+        "login": "florian862-art",
+        "profile": "https://github.com/florian862-art"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n jesdga95 /\n\n basalt\n\n Local inference engine optimized for NVIDIA Blackwell\n\n C++\n\n 10,050\n\n 1,743\n\n Built by\n\n 7,891 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 3,
+    "owner": "p-e-w",
+    "name": "heretic",
+    "fullName": "p-e-w/heretic",
+    "projectLink": "https://github.com/p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "stars": 49936,
+    "forks": 11391,
+    "deltaStars": 6998,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "p-e-w",
+        "profile": "https://github.com/p-e-w"
+      },
+      {
+        "login": "Vinay-Umrethe",
+        "profile": "https://github.com/Vinay-Umrethe"
+      },
+      {
+        "login": "anrp",
+        "profile": "https://github.com/anrp"
+      },
+      {
+        "login": "spikymoth",
+        "profile": "https://github.com/spikymoth"
+      }
+    ],
+    "trendingSnippet": "Star\n\n p-e-w /\n\n heretic\n\n Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\n\n Python\n\n 49,936\n\n 11,391\n\n Built by\n\n 6,998 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 4,
+    "owner": "openai",
+    "name": "plugins",
+    "fullName": "openai/plugins",
+    "projectLink": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 13188,
+    "forks": 1532,
+    "deltaStars": 4910,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "cching-openai",
+        "profile": "https://github.com/cching-openai"
+      },
+      {
+        "login": "ashwinm-oai",
+        "profile": "https://github.com/ashwinm-oai"
+      },
+      {
+        "login": "Aismit",
+        "profile": "https://github.com/Aismit"
+      },
+      {
+        "login": "vb-openai",
+        "profile": "https://github.com/vb-openai"
+      },
+      {
+        "login": "gverma-openai",
+        "profile": "https://github.com/gverma-openai"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openai /\n\n plugins\n\n OpenAI Plugins\n\n JavaScript\n\n 13,188\n\n 1,532\n\n Built by\n\n 4,910 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 5,
+    "owner": "stablyai",
+    "name": "orca",
+    "fullName": "stablyai/orca",
+    "projectLink": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "stars": 213615,
+    "forks": 13901,
+    "deltaStars": 76589,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "nwparker",
+        "profile": "https://github.com/nwparker"
+      },
+      {
+        "login": "brennanb2025",
+        "profile": "https://github.com/brennanb2025"
+      },
+      {
+        "login": "AmethystLiang",
+        "profile": "https://github.com/AmethystLiang"
+      },
+      {
+        "login": "Jinwoo-H",
+        "profile": "https://github.com/Jinwoo-H"
+      },
+      {
+        "login": "OrcaWin",
+        "profile": "https://github.com/OrcaWin"
+      }
+    ],
+    "trendingSnippet": "Star\n\n stablyai /\n\n orca\n\n Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\n\n TypeScript\n\n 213,615\n\n 13,901\n\n Built by\n\n 76,589 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 6,
+    "owner": "langbot-app",
+    "name": "LangBot",
+    "fullName": "langbot-app/LangBot",
+    "projectLink": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with Chat...",
+    "language": "Python",
+    "stars": 27145,
+    "forks": 2560,
+    "deltaStars": 7999,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "RockChinQ",
+        "profile": "https://github.com/RockChinQ"
+      },
+      {
+        "login": "huanghuoguoguo",
+        "profile": "https://github.com/huanghuoguoguo"
+      },
+      {
+        "login": "multica-agent",
+        "profile": "https://github.com/multica-agent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "dadachann",
+        "profile": "https://github.com/dadachann"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n langbot-app /\n\n LangBot\n\n AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\n Python\n\n 27,145\n\n 2,560\n\n Built by\n\n 7,999 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 7,
+    "owner": "MengTo",
+    "name": "Skills",
+    "fullName": "MengTo/Skills",
+    "projectLink": "https://github.com/MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "language": "HTML",
+    "stars": 14060,
+    "forks": 1462,
+    "deltaStars": 5758,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "MengTo",
+        "profile": "https://github.com/MengTo"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "codex",
+        "profile": "https://github.com/codex"
+      }
+    ],
+    "trendingSnippet": "Star\n\n MengTo /\n\n Skills\n\n Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.\n\n HTML\n\n 14,060\n\n 1,462\n\n Built by\n\n 5,758 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 8,
+    "owner": "VoltAgent",
+    "name": "awesome-design-md",
+    "fullName": "VoltAgent/awesome-design-md",
+    "projectLink": "https://github.com/VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "stars": 146376,
+    "forks": 15627,
+    "deltaStars": 17655,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "necatiozmen",
+        "profile": "https://github.com/necatiozmen"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "omeraplak",
+        "profile": "https://github.com/omeraplak"
+      },
+      {
+        "login": "doanbactam",
+        "profile": "https://github.com/doanbactam"
+      },
+      {
+        "login": "LeeDoYup",
+        "profile": "https://github.com/LeeDoYup"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n VoltAgent /\n\n awesome-design-md\n\n A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n\n 146,376\n\n 15,627\n\n Built by\n\n 17,655 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 9,
+    "owner": "google-gemini",
+    "name": "gemini-skills",
+    "fullName": "google-gemini/gemini-skills",
+    "projectLink": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 8229,
+    "forks": 812,
+    "deltaStars": 3447,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "philschmid",
+        "profile": "https://github.com/philschmid"
+      },
+      {
+        "login": "markmcd",
+        "profile": "https://github.com/markmcd"
+      },
+      {
+        "login": "Giom-V",
+        "profile": "https://github.com/Giom-V"
+      },
+      {
+        "login": "thorwebdev",
+        "profile": "https://github.com/thorwebdev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-gemini /\n\n gemini-skills\n\n Skills for the Gemini API, SDK and model/agent interactions\n\n Python\n\n 8,229\n\n 812\n\n Built by\n\n 3,447 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 10,
+    "owner": "mksglu",
+    "name": "context-mode",
+    "fullName": "mksglu/context-mode",
+    "projectLink": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CL...",
+    "language": "JavaScript",
+    "stars": 44507,
+    "forks": 2928,
+    "deltaStars": 10252,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "mksglu",
+        "profile": "https://github.com/mksglu"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ipedro",
+        "profile": "https://github.com/ipedro"
+      },
+      {
+        "login": "ousamabenyounes",
+        "profile": "https://github.com/ousamabenyounes"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mksglu /\n\n context-mode\n\n Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\n JavaScript\n\n 44,507\n\n 2,928\n\n Built by\n\n 10,252 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 11,
+    "owner": "mvanhorn",
+    "name": "last30days-skill",
+    "fullName": "mvanhorn/last30days-skill",
+    "projectLink": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "language": "Python",
+    "stars": 87638,
+    "forks": 7795,
+    "deltaStars": 13118,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "mvanhorn",
+        "profile": "https://github.com/mvanhorn"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "tmchow",
+        "profile": "https://github.com/tmchow"
+      },
+      {
+        "login": "iliaal",
+        "profile": "https://github.com/iliaal"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mvanhorn /\n\n last30days-skill\n\n The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\n Python\n\n 87,638\n\n 7,795\n\n Built by\n\n 13,118 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 12,
+    "owner": "elementalsouls",
+    "name": "Claude-BugHunter",
+    "fullName": "elementalsouls/Claude-BugHunter",
+    "projectLink": "https://github.com/elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructu...",
+    "language": "Python",
+    "stars": 40956,
+    "forks": 3540,
+    "deltaStars": 18972,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "elementalsouls",
+        "profile": "https://github.com/elementalsouls"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "injectifytest",
+        "profile": "https://github.com/injectifytest"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n elementalsouls /\n\n Claude-BugHunter\n\n A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\n Python\n\n 40,956\n\n 3,540\n\n Built by\n\n 18,972 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 13,
+    "owner": "ccch1mneyyy",
+    "name": "dsh-Go",
+    "fullName": "ccch1mneyyy/dsh-Go",
+    "projectLink": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "stars": 77937,
+    "forks": 3242,
+    "deltaStars": 47045,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "ccch1mneyyy",
+        "profile": "https://github.com/ccch1mneyyy"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "zasx77771",
+        "profile": "https://github.com/zasx77771"
+      },
+      {
+        "login": "HuanLinOTO",
+        "profile": "https://github.com/HuanLinOTO"
+      }
+    ],
+    "trendingSnippet": "Star\n\n ccch1mneyyy /\n\n dsh-Go\n\n dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n Dart\n\n 77,937\n\n 3,242\n\n Built by\n\n 47,045 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 14,
+    "owner": "cursor",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "projectLink": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 27790,
+    "forks": 3039,
+    "deltaStars": 8439,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "poteto",
+        "profile": "https://github.com/poteto"
+      },
+      {
+        "login": "sahasravellanki1",
+        "profile": "https://github.com/sahasravellanki1"
+      },
+      {
+        "login": "djiang-jq",
+        "profile": "https://github.com/djiang-jq"
+      },
+      {
+        "login": "minupalaniappan",
+        "profile": "https://github.com/minupalaniappan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cursor /\n\n plugins\n\n Cursor plugin specification and official plugins\n\n TypeScript\n\n 27,790\n\n 3,039\n\n Built by\n\n 8,439 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 15,
+    "owner": "thesysdev",
+    "name": "openui",
+    "fullName": "thesysdev/openui",
+    "projectLink": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 26102,
+    "forks": 1714,
+    "deltaStars": 10163,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "AbhinRustagi",
+        "profile": "https://github.com/AbhinRustagi"
+      },
+      {
+        "login": "i-subham23",
+        "profile": "https://github.com/i-subham23"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "ankit-thesys",
+        "profile": "https://github.com/ankit-thesys"
+      },
+      {
+        "login": "zahlekhan",
+        "profile": "https://github.com/zahlekhan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thesysdev /\n\n openui\n\n The Open Standard for Generative UI\n\n TypeScript\n\n 26,102\n\n 1,714\n\n Built by\n\n 10,163 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 16,
+    "owner": "wondelai",
+    "name": "skills",
+    "fullName": "wondelai/skills",
+    "projectLink": "https://github.com/wondelai/skills",
+    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "language": "Shell",
+    "stars": 4016,
+    "forks": 392,
+    "deltaStars": 1155,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "mjaskolski",
+        "profile": "https://github.com/mjaskolski"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "igorcosta",
+        "profile": "https://github.com/igorcosta"
+      },
+      {
+        "login": "maximebrmd",
+        "profile": "https://github.com/maximebrmd"
+      }
+    ],
+    "trendingSnippet": "Star\n\n wondelai /\n\n skills\n\n Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.\n\n Shell\n\n 4,016\n\n 392\n\n Built by\n\n 1,155 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 17,
+    "owner": "google-labs-code",
+    "name": "stitch-skills",
+    "fullName": "google-labs-code/stitch-skills",
+    "projectLink": "https://github.com/google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "stars": 19003,
+    "forks": 1655,
+    "deltaStars": 6255,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "JLXIA",
+        "profile": "https://github.com/JLXIA"
+      },
+      {
+        "login": "davideast",
+        "profile": "https://github.com/davideast"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "Emp1500",
+        "profile": "https://github.com/Emp1500"
+      },
+      {
+        "login": "dalmaer",
+        "profile": "https://github.com/dalmaer"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google-labs-code /\n\n stitch-skills\n\n A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.\n\n TypeScript\n\n 19,003\n\n 1,655\n\n Built by\n\n 6,255 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 18,
+    "owner": "unslothai",
+    "name": "unsloth",
+    "fullName": "unslothai/unsloth",
+    "projectLink": "https://github.com/unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 85240,
+    "forks": 7998,
+    "deltaStars": 5206,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "danielhanchen",
+        "profile": "https://github.com/danielhanchen"
+      },
+      {
+        "login": "shimmyshimmer",
+        "profile": "https://github.com/shimmyshimmer"
+      },
+      {
+        "login": "NilayYadav",
+        "profile": "https://github.com/NilayYadav"
+      },
+      {
+        "login": "oobabooga",
+        "profile": "https://github.com/oobabooga"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n unslothai /\n\n unsloth\n\n Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.\n\n Python\n\n 85,240\n\n 7,998\n\n Built by\n\n 5,206 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 19,
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "fullName": "pingdotgg/t3code",
+    "projectLink": "https://github.com/pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 112385,
+    "forks": 18513,
+    "deltaStars": 34030,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "juliusmarminge",
+        "profile": "https://github.com/juliusmarminge"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maria-rcks",
+        "profile": "https://github.com/maria-rcks"
+      },
+      {
+        "login": "t3dotgg",
+        "profile": "https://github.com/t3dotgg"
+      },
+      {
+        "login": "only21mil",
+        "profile": "https://github.com/only21mil"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pingdotgg /\n\n t3code\n\n The best way to control Claude Code, Codex and more from any computer or phone\n\n TypeScript\n\n 112,385\n\n 18,513\n\n Built by\n\n 34,030 stars this month"
+  },
+  {
+    "period": "monthly",
+    "rank": 20,
+    "owner": "jundot",
+    "name": "omlx",
+    "fullName": "jundot/omlx",
+    "projectLink": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "stars": 26317,
+    "forks": 2542,
+    "deltaStars": 2440,
+    "deltaLabel": "本月新增",
+    "contributors": [
+      {
+        "login": "jundot",
+        "profile": "https://github.com/jundot"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cfbraun",
+        "profile": "https://github.com/cfbraun"
+      },
+      {
+        "login": "LXD-8",
+        "profile": "https://github.com/LXD-8"
+      },
+      {
+        "login": "yanzhaohui1999",
+        "profile": "https://github.com/yanzhaohui1999"
+      }
+    ],
+    "trendingSnippet": "Star\n\n jundot /\n\n omlx\n\n LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\n Python\n\n 26,317\n\n 2,542\n\n Built by\n\n 2,440 stars this month"
+  }
+]
