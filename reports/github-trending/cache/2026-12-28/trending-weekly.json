@@ -1,0 +1,509 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "google",
+    "name": "GNM",
+    "fullName": "google/GNM",
+    "projectLink": "https://github.com/google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "stars": 10678,
+    "forks": 983,
+    "deltaStars": 6797,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "gaspardzoss",
+        "profile": "https://github.com/gaspardzoss"
+      },
+      {
+        "login": "bednarikjan",
+        "profile": "https://github.com/bednarikjan"
+      },
+      {
+        "login": "mircom-g",
+        "profile": "https://github.com/mircom-g"
+      },
+      {
+        "login": "alexanderwaldin",
+        "profile": "https://github.com/alexanderwaldin"
+      },
+      {
+        "login": "winbergs",
+        "profile": "https://github.com/winbergs"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google /\n\n GNM\n\n An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n Python\n\n 10,678\n\n 983\n\n Built by\n\n 6,797 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "openhackai",
+    "name": "OpenHack",
+    "fullName": "openhackai/OpenHack",
+    "projectLink": "https://github.com/openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "stars": 6274,
+    "forks": 945,
+    "deltaStars": 3707,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "ananay",
+        "profile": "https://github.com/ananay"
+      },
+      {
+        "login": "kartikk-k",
+        "profile": "https://github.com/kartikk-k"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "silk-compute",
+        "profile": "https://github.com/silk-compute"
+      }
+    ],
+    "trendingSnippet": "Star\n\n openhackai /\n\n OpenHack\n\n The #1 Open Source Pentest Harness\n\n TypeScript\n\n 6,274\n\n 945\n\n Built by\n\n 3,707 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "Leonxlnx",
+    "name": "cinetic",
+    "fullName": "Leonxlnx/cinetic",
+    "projectLink": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 14526,
+    "forks": 916,
+    "deltaStars": 8024,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Leonxlnx",
+        "profile": "https://github.com/Leonxlnx"
+      },
+      {
+        "login": "ThomasKirst",
+        "profile": "https://github.com/ThomasKirst"
+      },
+      {
+        "login": "mogheess",
+        "profile": "https://github.com/mogheess"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n Leonxlnx /\n\n cinetic\n\n Cinematic launch films and motion design from code, directed by your coding agent.\n\n TypeScript\n\n 14,526\n\n 916\n\n Built by\n\n 8,024 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 21358,
+    "forks": 2856,
+    "deltaStars": 4365,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "SanderYaz",
+        "profile": "https://github.com/SanderYaz"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 21,358\n\n 2,856\n\n Built by\n\n 4,365 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "deepseek-ai",
+    "name": "3FS",
+    "fullName": "deepseek-ai/3FS",
+    "projectLink": "https://github.com/deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "stars": 12980,
+    "forks": 1360,
+    "deltaStars": 2004,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "SF-Zhou",
+        "profile": "https://github.com/SF-Zhou"
+      },
+      {
+        "login": "mrin9",
+        "profile": "https://github.com/mrin9"
+      },
+      {
+        "login": "ApacheWang",
+        "profile": "https://github.com/ApacheWang"
+      },
+      {
+        "login": "nautaa",
+        "profile": "https://github.com/nautaa"
+      },
+      {
+        "login": "yigitkucuk",
+        "profile": "https://github.com/yigitkucuk"
+      }
+    ],
+    "trendingSnippet": "Star\n\n deepseek-ai /\n\n 3FS\n\n A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\n C++\n\n 12,980\n\n 1,360\n\n Built by\n\n 2,004 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "projectLink": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 14046,
+    "forks": 1299,
+    "deltaStars": 7331,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "kalil0321",
+        "profile": "https://github.com/kalil0321"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "johnson020202",
+        "profile": "https://github.com/johnson020202"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "itzzdev09",
+        "profile": "https://github.com/itzzdev09"
+      }
+    ],
+    "trendingSnippet": "Star\n\n kalil0321 /\n\n reverse-api-engineer\n\n Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n Python\n\n 14,046\n\n 1,299\n\n Built by\n\n 7,331 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "fastrepl",
+    "name": "anarlog",
+    "fullName": "fastrepl/anarlog",
+    "projectLink": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 14962,
+    "forks": 1093,
+    "deltaStars": 3474,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "yujonglee",
+        "profile": "https://github.com/yujonglee"
+      },
+      {
+        "login": "ComputelessComputer",
+        "profile": "https://github.com/ComputelessComputer"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "duckduckhero",
+        "profile": "https://github.com/duckduckhero"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n fastrepl /\n\n anarlog\n\n Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n Rust\n\n 14,962\n\n 1,093\n\n Built by\n\n 3,474 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "sickn33",
+    "name": "agentic-awesome-skills",
+    "fullName": "sickn33/agentic-awesome-skills",
+    "projectLink": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 55492,
+    "forks": 7947,
+    "deltaStars": 2930,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "sickn33",
+        "profile": "https://github.com/sickn33"
+      },
+      {
+        "login": "sck000",
+        "profile": "https://github.com/sck000"
+      },
+      {
+        "login": "WHOISABHISHEKADHIKARI",
+        "profile": "https://github.com/WHOISABHISHEKADHIKARI"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n sickn33 /\n\n agentic-awesome-skills\n\n 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\n\n Python\n\n 55,492\n\n 7,947\n\n Built by\n\n 2,930 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "HKUDS",
+    "name": "Vibe-Trading",
+    "fullName": "HKUDS/Vibe-Trading",
+    "projectLink": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "stars": 44346,
+    "forks": 6952,
+    "deltaStars": 3217,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "warren618",
+        "profile": "https://github.com/warren618"
+      },
+      {
+        "login": "shadowinlife",
+        "profile": "https://github.com/shadowinlife"
+      },
+      {
+        "login": "he-yufeng",
+        "profile": "https://github.com/he-yufeng"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n HKUDS /\n\n Vibe-Trading\n\n \"Vibe-Trading: Your Personal Trading Agent\"\n\n Python\n\n 44,346\n\n 6,952\n\n Built by\n\n 3,217 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "mlflow",
+    "name": "mlflow",
+    "fullName": "mlflow/mlflow",
+    "projectLink": "https://github.com/mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and manag...",
+    "language": "Python",
+    "stars": 30654,
+    "forks": 6870,
+    "deltaStars": 1320,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "harupy",
+        "profile": "https://github.com/harupy"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "B-Step62",
+        "profile": "https://github.com/B-Step62"
+      }
+    ],
+    "trendingSnippet": "Star\n\n mlflow /\n\n mlflow\n\n The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\n\n Python\n\n 30,654\n\n 6,870\n\n Built by\n\n 1,320 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "hacksider",
+    "name": "Deep-Live-Cam",
+    "fullName": "hacksider/Deep-Live-Cam",
+    "projectLink": "https://github.com/hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "stars": 102698,
+    "forks": 14917,
+    "deltaStars": 2940,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "hacksider",
+        "profile": "https://github.com/hacksider"
+      },
+      {
+        "login": "KRSHH",
+        "profile": "https://github.com/KRSHH"
+      },
+      {
+        "login": "kier007",
+        "profile": "https://github.com/kier007"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "maxwbuckley",
+        "profile": "https://github.com/maxwbuckley"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n hacksider /\n\n Deep-Live-Cam\n\n real time face swap and one-click video deepfake with only a single image\n\n Python\n\n 102,698\n\n 14,917\n\n Built by\n\n 2,940 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "NVIDIA",
+    "name": "garak",
+    "fullName": "NVIDIA/garak",
+    "projectLink": "https://github.com/NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "language": "Python",
+    "stars": 13514,
+    "forks": 1973,
+    "deltaStars": 2921,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "leondz",
+        "profile": "https://github.com/leondz"
+      },
+      {
+        "login": "jmartin-tech",
+        "profile": "https://github.com/jmartin-tech"
+      },
+      {
+        "login": "patriciapampanelli",
+        "profile": "https://github.com/patriciapampanelli"
+      },
+      {
+        "login": "erickgalinkin",
+        "profile": "https://github.com/erickgalinkin"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n garak\n\n the LLM vulnerability scanner\n\n Python\n\n 13,514\n\n 1,973\n\n Built by\n\n 2,921 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "immich-app",
+    "name": "immich",
+    "fullName": "immich-app/immich",
+    "projectLink": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "language": "TypeScript",
+    "stars": 124510,
+    "forks": 8119,
+    "deltaStars": 1863,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "alextran1502",
+        "profile": "https://github.com/alextran1502"
+      },
+      {
+        "login": "jrasm91",
+        "profile": "https://github.com/jrasm91"
+      },
+      {
+        "login": "danieldietzler",
+        "profile": "https://github.com/danieldietzler"
+      },
+      {
+        "login": "mertalev",
+        "profile": "https://github.com/mertalev"
+      }
+    ],
+    "trendingSnippet": "Star\n\n immich-app /\n\n immich\n\n High performance self-hosted photo and video management solution.\n\n TypeScript\n\n 124,510\n\n 8,119\n\n Built by\n\n 1,863 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "Ray-lea",
+    "name": "Argus",
+    "fullName": "Ray-lea/Argus",
+    "projectLink": "https://github.com/Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "stars": 40194,
+    "forks": 1299,
+    "deltaStars": 11111,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Ray-lea",
+        "profile": "https://github.com/Ray-lea"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "bronyaicu",
+        "profile": "https://github.com/bronyaicu"
+      },
+      {
+        "login": "hayxe1",
+        "profile": "https://github.com/hayxe1"
+      },
+      {
+        "login": "digital-bombyx",
+        "profile": "https://github.com/digital-bombyx"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Ray-lea /\n\n Argus\n\n 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\n\n Rust\n\n 40,194\n\n 1,299\n\n Built by\n\n 11,111 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 15,
+    "owner": "Jakubantalik",
+    "name": "transitions.dev",
+    "fullName": "Jakubantalik/transitions.dev",
+    "projectLink": "https://github.com/Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+    "language": "HTML",
+    "stars": 8397,
+    "forks": 395,
+    "deltaStars": 1326,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Jakubantalik",
+        "profile": "https://github.com/Jakubantalik"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Jakubantalik /\n\n transitions.dev\n\n UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.\n\n HTML\n\n 8,397\n\n 395\n\n Built by\n\n 1,326 stars this week"
+  }
+]
