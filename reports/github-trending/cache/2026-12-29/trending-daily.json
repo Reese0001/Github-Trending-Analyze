@@ -1,0 +1,373 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 11274,
+    "forks": 949,
+    "deltaStars": 1492,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n Python\n\n 11,274\n\n 949\n\n Built by\n\n 1,492 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 22899,
+    "forks": 2986,
+    "deltaStars": 1853,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "AdithyanandanArun",
+        "profile": "https://github.com/AdithyanandanArun"
+      },
+      {
+        "login": "arjunbattula17",
+        "profile": "https://github.com/arjunbattula17"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 22,899\n\n 2,986\n\n Built by\n\n 1,853 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "thisnick",
+    "name": "agent-wechat",
+    "fullName": "thisnick/agent-wechat",
+    "projectLink": "https://github.com/thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "language": "Rust",
+    "stars": 4054,
+    "forks": 1755,
+    "deltaStars": 841,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "thisnick",
+        "profile": "https://github.com/thisnick"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "teest114514",
+        "profile": "https://github.com/teest114514"
+      },
+      {
+        "login": "muzi-xiaoren",
+        "profile": "https://github.com/muzi-xiaoren"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thisnick /\n\n agent-wechat\n\n Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n Rust\n\n 4,054\n\n 1,755\n\n Built by\n\n 841 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 28625,
+    "forks": 5027,
+    "deltaStars": 1546,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 28,625\n\n 5,027\n\n Built by\n\n 1,546 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "NVIDIA",
+    "name": "warp",
+    "fullName": "NVIDIA/warp",
+    "projectLink": "https://github.com/NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "language": "Python",
+    "stars": 8794,
+    "forks": 875,
+    "deltaStars": 680,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "shi-eric",
+        "profile": "https://github.com/shi-eric"
+      },
+      {
+        "login": "mmacklin",
+        "profile": "https://github.com/mmacklin"
+      },
+      {
+        "login": "christophercrouzet",
+        "profile": "https://github.com/christophercrouzet"
+      },
+      {
+        "login": "actions-user",
+        "profile": "https://github.com/actions-user"
+      },
+      {
+        "login": "c0d1f1ed",
+        "profile": "https://github.com/c0d1f1ed"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n warp\n\n A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\n Python\n\n 8,794\n\n 875\n\n Built by\n\n 680 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "lusor-ai",
+    "name": "lusor",
+    "fullName": "lusor-ai/lusor",
+    "projectLink": "https://github.com/lusor-ai/lusor",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "language": "TypeScript",
+    "stars": 2755,
+    "forks": 409,
+    "deltaStars": 920,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "jethlo",
+        "profile": "https://github.com/jethlo"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "alyssamascarinas023-collab",
+        "profile": "https://github.com/alyssamascarinas023-collab"
+      },
+      {
+        "login": "GtaV121VatG",
+        "profile": "https://github.com/GtaV121VatG"
+      }
+    ],
+    "trendingSnippet": "Star\n\n lusor-ai /\n\n lusor\n\n Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\n\n TypeScript\n\n 2,755\n\n 409\n\n Built by\n\n 920 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "google",
+    "name": "or-tools",
+    "fullName": "google/or-tools",
+    "projectLink": "https://github.com/google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "stars": 16649,
+    "forks": 2799,
+    "deltaStars": 605,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Mizux",
+        "profile": "https://github.com/Mizux"
+      },
+      {
+        "login": "lperron",
+        "profile": "https://github.com/lperron"
+      },
+      {
+        "login": "gchatelet",
+        "profile": "https://github.com/gchatelet"
+      },
+      {
+        "login": "sgatto",
+        "profile": "https://github.com/sgatto"
+      },
+      {
+        "login": "furnon",
+        "profile": "https://github.com/furnon"
+      }
+    ],
+    "trendingSnippet": "Star\n\n google /\n\n or-tools\n\n Google's Operations Research tools:\n\n C++\n\n 16,649\n\n 2,799\n\n Built by\n\n 605 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "yushui2022",
+    "name": "Moltskin-Browser",
+    "fullName": "yushui2022/Moltskin-Browser",
+    "projectLink": "https://github.com/yushui2022/Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "language": "Python",
+    "stars": 1816,
+    "forks": 293,
+    "deltaStars": 532,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yushui2022",
+        "profile": "https://github.com/yushui2022"
+      },
+      {
+        "login": "Yeadon8888",
+        "profile": "https://github.com/Yeadon8888"
+      },
+      {
+        "login": "ferqis",
+        "profile": "https://github.com/ferqis"
+      },
+      {
+        "login": "yichen11818",
+        "profile": "https://github.com/yichen11818"
+      },
+      {
+        "login": "sergiobuilds",
+        "profile": "https://github.com/sergiobuilds"
+      }
+    ],
+    "trendingSnippet": "Star\n\n yushui2022 /\n\n Moltskin-Browser\n\n Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\n Python\n\n 1,816\n\n 293\n\n Built by\n\n 532 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "Panniantong",
+    "name": "Agent-Reach",
+    "fullName": "Panniantong/Agent-Reach",
+    "projectLink": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "stars": 128975,
+    "forks": 11620,
+    "deltaStars": 2232,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Panniantong",
+        "profile": "https://github.com/Panniantong"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "LohseZSai",
+        "profile": "https://github.com/LohseZSai"
+      },
+      {
+        "login": "remote-controlled-man",
+        "profile": "https://github.com/remote-controlled-man"
+      },
+      {
+        "login": "nyxst4ck",
+        "profile": "https://github.com/nyxst4ck"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Panniantong /\n\n Agent-Reach\n\n Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\n Python\n\n 128,975\n\n 11,620\n\n Built by\n\n 2,232 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "opendatalab",
+    "name": "MinerU",
+    "fullName": "opendatalab/MinerU",
+    "projectLink": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 88545,
+    "forks": 7172,
+    "deltaStars": 1071,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "myhloli",
+        "profile": "https://github.com/myhloli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sidney233",
+        "profile": "https://github.com/Sidney233"
+      },
+      {
+        "login": "dt-yy",
+        "profile": "https://github.com/dt-yy"
+      }
+    ],
+    "trendingSnippet": "Star\n\n opendatalab /\n\n MinerU\n\n Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\n Python\n\n 88,545\n\n 7,172\n\n Built by\n\n 1,071 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "sergebulaev",
+    "name": "linkedin-skills",
+    "fullName": "sergebulaev/linkedin-skills",
+    "projectLink": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content...",
+    "language": "Python",
+    "stars": 9071,
+    "forks": 1203,
+    "deltaStars": 910,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "sergebulaev",
+        "profile": "https://github.com/sergebulaev"
+      },
+      {
+        "login": "Prasadkurapati",
+        "profile": "https://github.com/Prasadkurapati"
+      }
+    ],
+    "trendingSnippet": "Star\n\n sergebulaev /\n\n linkedin-skills\n\n Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\n\n Python\n\n 9,071\n\n 1,203\n\n Built by\n\n 910 stars today"
+  }
+]
