@@ -1,0 +1,385 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 13410,
+    "forks": 1093,
+    "deltaStars": 2086,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "AUMANSH",
+        "profile": "https://github.com/AUMANSH"
+      },
+      {
+        "login": "KaustubhRai-89",
+        "profile": "https://github.com/KaustubhRai-89"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n Python\n\n 13,410\n\n 1,093\n\n Built by\n\n 2,086 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 30641,
+    "forks": 5387,
+    "deltaStars": 2508,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 30,641\n\n 5,387\n\n Built by\n\n 2,508 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 23979,
+    "forks": 3095,
+    "deltaStars": 1197,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "AdithyanandanArun",
+        "profile": "https://github.com/AdithyanandanArun"
+      },
+      {
+        "login": "arjunbattula17",
+        "profile": "https://github.com/arjunbattula17"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 23,979\n\n 3,095\n\n Built by\n\n 1,197 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "thisnick",
+    "name": "agent-wechat",
+    "fullName": "thisnick/agent-wechat",
+    "projectLink": "https://github.com/thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "language": "Rust",
+    "stars": 5329,
+    "forks": 2183,
+    "deltaStars": 1877,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "thisnick",
+        "profile": "https://github.com/thisnick"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "teest114514",
+        "profile": "https://github.com/teest114514"
+      },
+      {
+        "login": "muzi-xiaoren",
+        "profile": "https://github.com/muzi-xiaoren"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thisnick /\n\n agent-wechat\n\n Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n Rust\n\n 5,329\n\n 2,183\n\n Built by\n\n 1,877 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "shinyobjectz",
+    "name": "raea",
+    "fullName": "shinyobjectz/raea",
+    "projectLink": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "stars": 8052,
+    "forks": 607,
+    "deltaStars": 295,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "shinyobjectz",
+        "profile": "https://github.com/shinyobjectz"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sarverott",
+        "profile": "https://github.com/Sarverott"
+      },
+      {
+        "login": "JimGHTB12",
+        "profile": "https://github.com/JimGHTB12"
+      },
+      {
+        "login": "SirSicard",
+        "profile": "https://github.com/SirSicard"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shinyobjectz /\n\n raea\n\n Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\n\n TypeScript\n\n 8,052\n\n 607\n\n Built by\n\n 295 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "infiniflow",
+    "name": "ragflow",
+    "fullName": "infiniflow/ragflow",
+    "projectLink": "https://github.com/infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "language": "Go",
+    "stars": 96777,
+    "forks": 11866,
+    "deltaStars": 280,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cike8899",
+        "profile": "https://github.com/cike8899"
+      },
+      {
+        "login": "KevinHuSh",
+        "profile": "https://github.com/KevinHuSh"
+      },
+      {
+        "login": "JinHai-CN",
+        "profile": "https://github.com/JinHai-CN"
+      },
+      {
+        "login": "chanx88",
+        "profile": "https://github.com/chanx88"
+      },
+      {
+        "login": "wangq8",
+        "profile": "https://github.com/wangq8"
+      }
+    ],
+    "trendingSnippet": "Star\n\n infiniflow /\n\n ragflow\n\n RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\n\n Go\n\n 96,777\n\n 11,866\n\n Built by\n\n 280 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "Panniantong",
+    "name": "Agent-Reach",
+    "fullName": "Panniantong/Agent-Reach",
+    "projectLink": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "stars": 130495,
+    "forks": 11712,
+    "deltaStars": 1676,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Panniantong",
+        "profile": "https://github.com/Panniantong"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "LohseZSai",
+        "profile": "https://github.com/LohseZSai"
+      },
+      {
+        "login": "remote-controlled-man",
+        "profile": "https://github.com/remote-controlled-man"
+      },
+      {
+        "login": "nyxst4ck",
+        "profile": "https://github.com/nyxst4ck"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Panniantong /\n\n Agent-Reach\n\n Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\n Python\n\n 130,495\n\n 11,712\n\n Built by\n\n 1,676 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 361065,
+    "forks": 30558,
+    "deltaStars": 1134,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "joelhooks",
+        "profile": "https://github.com/joelhooks"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 361,065\n\n 30,558\n\n Built by\n\n 1,134 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "pbakaus",
+    "name": "impeccable",
+    "fullName": "pbakaus/impeccable",
+    "projectLink": "https://github.com/pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "language": "Rust",
+    "stars": 133161,
+    "forks": 8158,
+    "deltaStars": 561,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "pbakaus",
+        "profile": "https://github.com/pbakaus"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "abdulwahabone",
+        "profile": "https://github.com/abdulwahabone"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pbakaus /\n\n impeccable\n\n The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\n Rust\n\n 133,161\n\n 8,158\n\n Built by\n\n 561 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "HeyPuter",
+    "name": "everything",
+    "fullName": "HeyPuter/everything",
+    "projectLink": "https://github.com/HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "language": "JavaScript",
+    "stars": 17789,
+    "forks": 1706,
+    "deltaStars": 692,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "jelveh",
+        "profile": "https://github.com/jelveh"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Salazareo",
+        "profile": "https://github.com/Salazareo"
+      },
+      {
+        "login": "tokg-venv",
+        "profile": "https://github.com/tokg-venv"
+      }
+    ],
+    "trendingSnippet": "Star\n\n HeyPuter /\n\n everything\n\n We're rebuilding and open-sourcing the world’s software from scratch.\n\n JavaScript\n\n 17,789\n\n 1,706\n\n Built by\n\n 692 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 277611,
+    "forks": 63845,
+    "deltaStars": 390,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 277,611\n\n 63,845\n\n Built by\n\n 390 stars today"
+  }
+]
