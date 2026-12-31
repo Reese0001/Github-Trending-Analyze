@@ -1,0 +1,566 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "cursor",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "projectLink": "https://github.com/cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 33009,
+    "forks": 3497,
+    "deltaStars": 2574,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "poteto",
+        "profile": "https://github.com/poteto"
+      },
+      {
+        "login": "sahasravellanki1",
+        "profile": "https://github.com/sahasravellanki1"
+      },
+      {
+        "login": "djiang-jq",
+        "profile": "https://github.com/djiang-jq"
+      },
+      {
+        "login": "minupalaniappan",
+        "profile": "https://github.com/minupalaniappan"
+      }
+    ],
+    "trendingSnippet": "Star\n\n cursor /\n\n plugins\n\n Cursor plugin specification and official plugins\n\n TypeScript\n\n 33,009\n\n 3,497\n\n Built by\n\n 2,574 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 14988,
+    "forks": 1202,
+    "deltaStars": 2326,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "hwl668",
+        "profile": "https://github.com/hwl668"
+      },
+      {
+        "login": "freespace8",
+        "profile": "https://github.com/freespace8"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n Python\n\n 14,988\n\n 1,202\n\n Built by\n\n 2,326 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 362594,
+    "forks": 30659,
+    "deltaStars": 1689,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "joelhooks",
+        "profile": "https://github.com/joelhooks"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 362,594\n\n 30,659\n\n Built by\n\n 1,689 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "OpenBMB",
+    "name": "VoxCPM",
+    "fullName": "OpenBMB/VoxCPM",
+    "projectLink": "https://github.com/OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "language": "Python",
+    "stars": 46846,
+    "forks": 5298,
+    "deltaStars": 495,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "Labmem-Zhouyx",
+        "profile": "https://github.com/Labmem-Zhouyx"
+      },
+      {
+        "login": "a710128",
+        "profile": "https://github.com/a710128"
+      },
+      {
+        "login": "bcsdcox",
+        "profile": "https://github.com/bcsdcox"
+      },
+      {
+        "login": "liuxin99",
+        "profile": "https://github.com/liuxin99"
+      },
+      {
+        "login": "VoxInstruct",
+        "profile": "https://github.com/VoxInstruct"
+      }
+    ],
+    "trendingSnippet": "Star\n\n OpenBMB /\n\n VoxCPM\n\n VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\n Python\n\n 46,846\n\n 5,298\n\n Built by\n\n 495 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "pbakaus",
+    "name": "impeccable",
+    "fullName": "pbakaus/impeccable",
+    "projectLink": "https://github.com/pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "language": "Rust",
+    "stars": 134152,
+    "forks": 8209,
+    "deltaStars": 1065,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "pbakaus",
+        "profile": "https://github.com/pbakaus"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "abdulwahabone",
+        "profile": "https://github.com/abdulwahabone"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n pbakaus /\n\n impeccable\n\n The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\n Rust\n\n 134,152\n\n 8,209\n\n Built by\n\n 1,065 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 32296,
+    "forks": 5682,
+    "deltaStars": 2052,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 32,296\n\n 5,682\n\n Built by\n\n 2,052 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "infiniflow",
+    "name": "ragflow",
+    "fullName": "infiniflow/ragflow",
+    "projectLink": "https://github.com/infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "language": "Go",
+    "stars": 97285,
+    "forks": 11921,
+    "deltaStars": 635,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "cike8899",
+        "profile": "https://github.com/cike8899"
+      },
+      {
+        "login": "KevinHuSh",
+        "profile": "https://github.com/KevinHuSh"
+      },
+      {
+        "login": "JinHai-CN",
+        "profile": "https://github.com/JinHai-CN"
+      },
+      {
+        "login": "chanx88",
+        "profile": "https://github.com/chanx88"
+      },
+      {
+        "login": "wangq8",
+        "profile": "https://github.com/wangq8"
+      }
+    ],
+    "trendingSnippet": "Star\n\n infiniflow /\n\n ragflow\n\n RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\n\n Go\n\n 97,285\n\n 11,921\n\n Built by\n\n 635 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "thisnick",
+    "name": "agent-wechat",
+    "fullName": "thisnick/agent-wechat",
+    "projectLink": "https://github.com/thisnick/agent-wechat",
+    "description": "Paused. Updates: thisnick.me/updates",
+    "language": "HTML",
+    "stars": 5789,
+    "forks": 2347,
+    "deltaStars": 1024,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "thisnick",
+        "profile": "https://github.com/thisnick"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "teest114514",
+        "profile": "https://github.com/teest114514"
+      },
+      {
+        "login": "muzi-xiaoren",
+        "profile": "https://github.com/muzi-xiaoren"
+      }
+    ],
+    "trendingSnippet": "Star\n\n thisnick /\n\n agent-wechat\n\n Paused. Updates: thisnick.me/updates\n\n HTML\n\n 5,789\n\n 2,347\n\n Built by\n\n 1,024 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "coreyhaines31",
+    "name": "marketingskills",
+    "fullName": "coreyhaines31/marketingskills",
+    "projectLink": "https://github.com/coreyhaines31/marketingskills",
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "language": "JavaScript",
+    "stars": 70047,
+    "forks": 10489,
+    "deltaStars": 313,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "coreyhaines31",
+        "profile": "https://github.com/coreyhaines31"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "ampagent",
+        "profile": "https://github.com/ampagent"
+      },
+      {
+        "login": "aaronbeashel",
+        "profile": "https://github.com/aaronbeashel"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n coreyhaines31 /\n\n marketingskills\n\n Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\n\n JavaScript\n\n 70,047\n\n 10,489\n\n Built by\n\n 313 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "opendatalab",
+    "name": "MinerU",
+    "fullName": "opendatalab/MinerU",
+    "projectLink": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 89887,
+    "forks": 7235,
+    "deltaStars": 403,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "myhloli",
+        "profile": "https://github.com/myhloli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sidney233",
+        "profile": "https://github.com/Sidney233"
+      },
+      {
+        "login": "dt-yy",
+        "profile": "https://github.com/dt-yy"
+      }
+    ],
+    "trendingSnippet": "Star\n\n opendatalab /\n\n MinerU\n\n Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\n Python\n\n 89,887\n\n 7,235\n\n Built by\n\n 403 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "firecrawl",
+    "name": "firecrawl",
+    "fullName": "firecrawl/firecrawl",
+    "projectLink": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "language": "TypeScript",
+    "stars": 226547,
+    "forks": 11811,
+    "deltaStars": 515,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mogery",
+        "profile": "https://github.com/mogery"
+      },
+      {
+        "login": "nickscamara",
+        "profile": "https://github.com/nickscamara"
+      },
+      {
+        "login": "rafaelsideguide",
+        "profile": "https://github.com/rafaelsideguide"
+      },
+      {
+        "login": "abimaelmartell",
+        "profile": "https://github.com/abimaelmartell"
+      }
+    ],
+    "trendingSnippet": "Star\n\n firecrawl /\n\n firecrawl\n\n Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\n TypeScript\n\n 226,547\n\n 11,811\n\n Built by\n\n 515 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 12,
+    "owner": "obra",
+    "name": "superpowers",
+    "fullName": "obra/superpowers",
+    "projectLink": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 346214,
+    "forks": 30670,
+    "deltaStars": 541,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "obra",
+        "profile": "https://github.com/obra"
+      },
+      {
+        "login": "arittr",
+        "profile": "https://github.com/arittr"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "clkao",
+        "profile": "https://github.com/clkao"
+      },
+      {
+        "login": "arimu1",
+        "profile": "https://github.com/arimu1"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n obra /\n\n superpowers\n\n An agentic skills framework & software development methodology that works.\n\n Shell\n\n 346,214\n\n 30,670\n\n Built by\n\n 541 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 13,
+    "owner": "physicsdolphin",
+    "name": "nv-uefi-unlocker",
+    "fullName": "physicsdolphin/nv-uefi-unlocker",
+    "projectLink": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcge...",
+    "language": "Rust",
+    "stars": 6178,
+    "forks": 470,
+    "deltaStars": 1170,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "physicsdolphin",
+        "profile": "https://github.com/physicsdolphin"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Catnip202X",
+        "profile": "https://github.com/Catnip202X"
+      },
+      {
+        "login": "steppergg",
+        "profile": "https://github.com/steppergg"
+      },
+      {
+        "login": "forgottenlab",
+        "profile": "https://github.com/forgottenlab"
+      }
+    ],
+    "trendingSnippet": "Star\n\n physicsdolphin /\n\n nv-uefi-unlocker\n\n UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\n Rust\n\n 6,178\n\n 470\n\n Built by\n\n 1,170 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 14,
+    "owner": "yushui2022",
+    "name": "Moltskin-Browser",
+    "fullName": "yushui2022/Moltskin-Browser",
+    "projectLink": "https://github.com/yushui2022/Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "language": "Python",
+    "stars": 2883,
+    "forks": 434,
+    "deltaStars": 520,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yushui2022",
+        "profile": "https://github.com/yushui2022"
+      },
+      {
+        "login": "Yeadon8888",
+        "profile": "https://github.com/Yeadon8888"
+      },
+      {
+        "login": "tbs567-rgb",
+        "profile": "https://github.com/tbs567-rgb"
+      },
+      {
+        "login": "ferqis",
+        "profile": "https://github.com/ferqis"
+      },
+      {
+        "login": "mxl123",
+        "profile": "https://github.com/mxl123"
+      }
+    ],
+    "trendingSnippet": "Star\n\n yushui2022 /\n\n Moltskin-Browser\n\n Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\n Python\n\n 2,883\n\n 434\n\n Built by\n\n 520 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 15,
+    "owner": "NousResearch",
+    "name": "hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "projectLink": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "stars": 278318,
+    "forks": 63960,
+    "deltaStars": 776,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "teknium1",
+        "profile": "https://github.com/teknium1"
+      },
+      {
+        "login": "kshitijk4poor",
+        "profile": "https://github.com/kshitijk4poor"
+      },
+      {
+        "login": "c2h5oh",
+        "profile": "https://github.com/c2h5oh"
+      },
+      {
+        "login": "OutThisLife",
+        "profile": "https://github.com/OutThisLife"
+      },
+      {
+        "login": "BearHuddleston",
+        "profile": "https://github.com/BearHuddleston"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NousResearch /\n\n hermes-agent\n\n The agent that grows with you\n\n Python\n\n 278,318\n\n 63,960\n\n Built by\n\n 776 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 16,
+    "owner": "togg53192-cmd",
+    "name": "jailbreaks",
+    "fullName": "togg53192-cmd/jailbreaks",
+    "projectLink": "https://github.com/togg53192-cmd/jailbreaks",
+    "description": "LIST OF ALL MY JAILBREAKS",
+    "language": "",
+    "stars": 33158,
+    "forks": 6838,
+    "deltaStars": 1164,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "togg53192-cmd",
+        "profile": "https://github.com/togg53192-cmd"
+      },
+      {
+        "login": "reblox01",
+        "profile": "https://github.com/reblox01"
+      },
+      {
+        "login": "raghavraut",
+        "profile": "https://github.com/raghavraut"
+      },
+      {
+        "login": "rfhwef",
+        "profile": "https://github.com/rfhwef"
+      },
+      {
+        "login": "RealThanhNguyxn",
+        "profile": "https://github.com/RealThanhNguyxn"
+      }
+    ],
+    "trendingSnippet": "Star\n\n togg53192-cmd /\n\n jailbreaks\n\n LIST OF ALL MY JAILBREAKS\n\n 33,158\n\n 6,838\n\n Built by\n\n 1,164 stars today"
+  }
+]
