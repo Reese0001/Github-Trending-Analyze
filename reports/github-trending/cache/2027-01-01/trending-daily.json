@@ -1,0 +1,381 @@
+[
+  {
+    "period": "daily",
+    "rank": 1,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 16065,
+    "forks": 1305,
+    "deltaStars": 1260,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "hwl668",
+        "profile": "https://github.com/hwl668"
+      },
+      {
+        "login": "freespace8",
+        "profile": "https://github.com/freespace8"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n Python\n\n 16,065\n\n 1,305\n\n Built by\n\n 1,260 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 2,
+    "owner": "mattpocock",
+    "name": "skills",
+    "fullName": "mattpocock/skills",
+    "projectLink": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 363714,
+    "forks": 30755,
+    "deltaStars": 1489,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mattpocock",
+        "profile": "https://github.com/mattpocock"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "joelhooks",
+        "profile": "https://github.com/joelhooks"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n mattpocock /\n\n skills\n\n Skills for Real Engineers. Straight from my .agents directory.\n\n Shell\n\n 363,714\n\n 30,755\n\n Built by\n\n 1,489 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 3,
+    "owner": "KeygraphHQ",
+    "name": "shannon",
+    "fullName": "KeygraphHQ/shannon",
+    "projectLink": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 56061,
+    "forks": 6618,
+    "deltaStars": 207,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "ajmallesh",
+        "profile": "https://github.com/ajmallesh"
+      },
+      {
+        "login": "ezl-keygraph",
+        "profile": "https://github.com/ezl-keygraph"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "keygraphVarun",
+        "profile": "https://github.com/keygraphVarun"
+      },
+      {
+        "login": "george-keygraph",
+        "profile": "https://github.com/george-keygraph"
+      }
+    ],
+    "trendingSnippet": "Star\n\n KeygraphHQ /\n\n shannon\n\n Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\n TypeScript\n\n 56,061\n\n 6,618\n\n Built by\n\n 207 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 4,
+    "owner": "opendatalab",
+    "name": "MinerU",
+    "fullName": "opendatalab/MinerU",
+    "projectLink": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 90677,
+    "forks": 7276,
+    "deltaStars": 968,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "myhloli",
+        "profile": "https://github.com/myhloli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sidney233",
+        "profile": "https://github.com/Sidney233"
+      },
+      {
+        "login": "dt-yy",
+        "profile": "https://github.com/dt-yy"
+      }
+    ],
+    "trendingSnippet": "Star\n\n opendatalab /\n\n MinerU\n\n Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\n Python\n\n 90,677\n\n 7,276\n\n Built by\n\n 968 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 5,
+    "owner": "soxoj",
+    "name": "maigret",
+    "fullName": "soxoj/maigret",
+    "projectLink": "https://github.com/soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "language": "Python",
+    "stars": 43035,
+    "forks": 3581,
+    "deltaStars": 152,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "soxoj",
+        "profile": "https://github.com/soxoj"
+      },
+      {
+        "login": "kustermariocoding",
+        "profile": "https://github.com/kustermariocoding"
+      },
+      {
+        "login": "GeneralTony007",
+        "profile": "https://github.com/GeneralTony007"
+      }
+    ],
+    "trendingSnippet": "Sponsor\n\n Star\n\n soxoj /\n\n maigret\n\n 🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\n Python\n\n 43,035\n\n 3,581\n\n Built by\n\n 152 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 6,
+    "owner": "firecrawl",
+    "name": "firecrawl",
+    "fullName": "firecrawl/firecrawl",
+    "projectLink": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "language": "TypeScript",
+    "stars": 227476,
+    "forks": 11862,
+    "deltaStars": 1189,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "mogery",
+        "profile": "https://github.com/mogery"
+      },
+      {
+        "login": "nickscamara",
+        "profile": "https://github.com/nickscamara"
+      },
+      {
+        "login": "rafaelsideguide",
+        "profile": "https://github.com/rafaelsideguide"
+      },
+      {
+        "login": "abimaelmartell",
+        "profile": "https://github.com/abimaelmartell"
+      }
+    ],
+    "trendingSnippet": "Star\n\n firecrawl /\n\n firecrawl\n\n Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\n TypeScript\n\n 227,476\n\n 11,862\n\n Built by\n\n 1,189 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 7,
+    "owner": "shinyobjectz",
+    "name": "raea",
+    "fullName": "shinyobjectz/raea",
+    "projectLink": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "stars": 9705,
+    "forks": 693,
+    "deltaStars": 318,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "shinyobjectz",
+        "profile": "https://github.com/shinyobjectz"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sarverott",
+        "profile": "https://github.com/Sarverott"
+      },
+      {
+        "login": "JimGHTB12",
+        "profile": "https://github.com/JimGHTB12"
+      },
+      {
+        "login": "SirSicard",
+        "profile": "https://github.com/SirSicard"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shinyobjectz /\n\n raea\n\n Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\n\n TypeScript\n\n 9,705\n\n 693\n\n Built by\n\n 318 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 8,
+    "owner": "hatchet-dev",
+    "name": "hatchet",
+    "fullName": "hatchet-dev/hatchet",
+    "projectLink": "https://github.com/hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "language": "Go",
+    "stars": 8807,
+    "forks": 601,
+    "deltaStars": 35,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "abelanger5",
+        "profile": "https://github.com/abelanger5"
+      },
+      {
+        "login": "mrkaye97",
+        "profile": "https://github.com/mrkaye97"
+      },
+      {
+        "login": "grutt",
+        "profile": "https://github.com/grutt"
+      },
+      {
+        "login": "mnafees",
+        "profile": "https://github.com/mnafees"
+      }
+    ],
+    "trendingSnippet": "Star\n\n hatchet-dev /\n\n hatchet\n\n 🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n\n Go\n\n 8,807\n\n 601\n\n Built by\n\n 35 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 9,
+    "owner": "bytedance",
+    "name": "deer-flow",
+    "fullName": "bytedance/deer-flow",
+    "projectLink": "https://github.com/bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could ta...",
+    "language": "Python",
+    "stars": 88365,
+    "forks": 12657,
+    "deltaStars": 376,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "WillemJiang",
+        "profile": "https://github.com/WillemJiang"
+      },
+      {
+        "login": "MagicCube",
+        "profile": "https://github.com/MagicCube"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "hetaoBackend",
+        "profile": "https://github.com/hetaoBackend"
+      },
+      {
+        "login": "henry-byted",
+        "profile": "https://github.com/henry-byted"
+      }
+    ],
+    "trendingSnippet": "Star\n\n bytedance /\n\n deer-flow\n\n An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\n\n Python\n\n 88,365\n\n 12,657\n\n Built by\n\n 376 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 10,
+    "owner": "physicsdolphin",
+    "name": "nv-uefi-unlocker",
+    "fullName": "physicsdolphin/nv-uefi-unlocker",
+    "projectLink": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcge...",
+    "language": "Rust",
+    "stars": 7959,
+    "forks": 560,
+    "deltaStars": 1774,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "physicsdolphin",
+        "profile": "https://github.com/physicsdolphin"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Catnip202X",
+        "profile": "https://github.com/Catnip202X"
+      },
+      {
+        "login": "steppergg",
+        "profile": "https://github.com/steppergg"
+      },
+      {
+        "login": "Unbistrackted",
+        "profile": "https://github.com/Unbistrackted"
+      }
+    ],
+    "trendingSnippet": "Star\n\n physicsdolphin /\n\n nv-uefi-unlocker\n\n UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\n Rust\n\n 7,959\n\n 560\n\n Built by\n\n 1,774 stars today"
+  },
+  {
+    "period": "daily",
+    "rank": 11,
+    "owner": "OpenBMB",
+    "name": "MiniCPM-o",
+    "fullName": "OpenBMB/MiniCPM-o",
+    "projectLink": "https://github.com/OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "language": "Python",
+    "stars": 28098,
+    "forks": 2214,
+    "deltaStars": 213,
+    "deltaLabel": "今日新增",
+    "contributors": [
+      {
+        "login": "yiranyyu",
+        "profile": "https://github.com/yiranyyu"
+      },
+      {
+        "login": "tc-mb",
+        "profile": "https://github.com/tc-mb"
+      },
+      {
+        "login": "iceflame89",
+        "profile": "https://github.com/iceflame89"
+      },
+      {
+        "login": "yaoyuanTHU",
+        "profile": "https://github.com/yaoyuanTHU"
+      },
+      {
+        "login": "YuzaChongyi",
+        "profile": "https://github.com/YuzaChongyi"
+      }
+    ],
+    "trendingSnippet": "Star\n\n OpenBMB /\n\n MiniCPM-o\n\n See, listen, and speak while thinking and acting.\n\n Python\n\n 28,098\n\n 2,214\n\n Built by\n\n 213 stars today"
+  }
+]
