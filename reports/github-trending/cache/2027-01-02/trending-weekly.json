@@ -1,0 +1,508 @@
+[
+  {
+    "period": "weekly",
+    "rank": 1,
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "fullName": "0x0funky/agent-sprite-forge",
+    "projectLink": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and An...",
+    "language": "Python",
+    "stars": 16771,
+    "forks": 1353,
+    "deltaStars": 9273,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "0x0funky",
+        "profile": "https://github.com/0x0funky"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "hwl668",
+        "profile": "https://github.com/hwl668"
+      },
+      {
+        "login": "freespace8",
+        "profile": "https://github.com/freespace8"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      }
+    ],
+    "trendingSnippet": "Star\n\n 0x0funky /\n\n agent-sprite-forge\n\n Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.\n\n Python\n\n 16,771\n\n 1,353\n\n Built by\n\n 9,273 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 2,
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "fullName": "Thysrael/Horizon",
+    "projectLink": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 25315,
+    "forks": 3240,
+    "deltaStars": 7767,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Thysrael",
+        "profile": "https://github.com/Thysrael"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "AdithyanandanArun",
+        "profile": "https://github.com/AdithyanandanArun"
+      },
+      {
+        "login": "rudycelekli",
+        "profile": "https://github.com/rudycelekli"
+      },
+      {
+        "login": "arjunbattula17",
+        "profile": "https://github.com/arjunbattula17"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Thysrael /\n\n Horizon\n\n 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n Python\n\n 25,315\n\n 3,240\n\n Built by\n\n 7,767 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 3,
+    "owner": "opendatalab",
+    "name": "MinerU",
+    "fullName": "opendatalab/MinerU",
+    "projectLink": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 91048,
+    "forks": 7312,
+    "deltaStars": 5320,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "myhloli",
+        "profile": "https://github.com/myhloli"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sidney233",
+        "profile": "https://github.com/Sidney233"
+      },
+      {
+        "login": "dt-yy",
+        "profile": "https://github.com/dt-yy"
+      }
+    ],
+    "trendingSnippet": "Star\n\n opendatalab /\n\n MinerU\n\n Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\n Python\n\n 91,048\n\n 7,312\n\n Built by\n\n 5,320 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 4,
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "projectLink": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 18480,
+    "forks": 1701,
+    "deltaStars": 7012,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "kalil0321",
+        "profile": "https://github.com/kalil0321"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "johnson020202",
+        "profile": "https://github.com/johnson020202"
+      },
+      {
+        "login": "maxazure",
+        "profile": "https://github.com/maxazure"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      }
+    ],
+    "trendingSnippet": "Star\n\n kalil0321 /\n\n reverse-api-engineer\n\n Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n Python\n\n 18,480\n\n 1,701\n\n Built by\n\n 7,012 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 5,
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "fullName": "BitterSecurity/Decepticon",
+    "projectLink": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 34373,
+    "forks": 6077,
+    "deltaStars": 9949,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "PurpleCHOIms",
+        "profile": "https://github.com/PurpleCHOIms"
+      },
+      {
+        "login": "NetVar1337",
+        "profile": "https://github.com/NetVar1337"
+      },
+      {
+        "login": "cursoragent",
+        "profile": "https://github.com/cursoragent"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "samirhvbr",
+        "profile": "https://github.com/samirhvbr"
+      }
+    ],
+    "trendingSnippet": "Star\n\n BitterSecurity /\n\n Decepticon\n\n Autonomous Hacking Agent for Red Team\n\n Python\n\n 34,373\n\n 6,077\n\n Built by\n\n 9,949 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 6,
+    "owner": "Panniantong",
+    "name": "Agent-Reach",
+    "fullName": "Panniantong/Agent-Reach",
+    "projectLink": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "stars": 132262,
+    "forks": 11877,
+    "deltaStars": 8655,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Panniantong",
+        "profile": "https://github.com/Panniantong"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "LohseZSai",
+        "profile": "https://github.com/LohseZSai"
+      },
+      {
+        "login": "remote-controlled-man",
+        "profile": "https://github.com/remote-controlled-man"
+      },
+      {
+        "login": "nyxst4ck",
+        "profile": "https://github.com/nyxst4ck"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Panniantong /\n\n Agent-Reach\n\n Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\n Python\n\n 132,262\n\n 11,877\n\n Built by\n\n 8,655 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 7,
+    "owner": "anhao",
+    "name": "ai-pose-gallery-zh",
+    "fullName": "anhao/ai-pose-gallery-zh",
+    "projectLink": "https://github.com/anhao/ai-pose-gallery-zh",
+    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixA...",
+    "language": "TypeScript",
+    "stars": 14036,
+    "forks": 3502,
+    "deltaStars": 2851,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "anhao",
+        "profile": "https://github.com/anhao"
+      },
+      {
+        "login": "H-Bole",
+        "profile": "https://github.com/H-Bole"
+      },
+      {
+        "login": "hamr-hub",
+        "profile": "https://github.com/hamr-hub"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "woaibiancheng111",
+        "profile": "https://github.com/woaibiancheng111"
+      }
+    ],
+    "trendingSnippet": "Star\n\n anhao /\n\n ai-pose-gallery-zh\n\n Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)\n\n TypeScript\n\n 14,036\n\n 3,502\n\n Built by\n\n 2,851 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 8,
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "projectLink": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 178052,
+    "forks": 18379,
+    "deltaStars": 6816,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "viettranx",
+        "profile": "https://github.com/viettranx"
+      },
+      {
+        "login": "mrgoonie",
+        "profile": "https://github.com/mrgoonie"
+      },
+      {
+        "login": "clark-cant",
+        "profile": "https://github.com/clark-cant"
+      },
+      {
+        "login": "ryrk1020",
+        "profile": "https://github.com/ryrk1020"
+      }
+    ],
+    "trendingSnippet": "Star\n\n nextlevelbuilder /\n\n ui-ux-pro-max-skill\n\n An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n Python\n\n 178,052\n\n 18,379\n\n Built by\n\n 6,816 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 9,
+    "owner": "shinyobjectz",
+    "name": "raea",
+    "fullName": "shinyobjectz/raea",
+    "projectLink": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "stars": 10361,
+    "forks": 734,
+    "deltaStars": 3557,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "shinyobjectz",
+        "profile": "https://github.com/shinyobjectz"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "Sarverott",
+        "profile": "https://github.com/Sarverott"
+      },
+      {
+        "login": "JimGHTB12",
+        "profile": "https://github.com/JimGHTB12"
+      },
+      {
+        "login": "SirSicard",
+        "profile": "https://github.com/SirSicard"
+      }
+    ],
+    "trendingSnippet": "Star\n\n shinyobjectz /\n\n raea\n\n Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\n\n TypeScript\n\n 10,361\n\n 734\n\n Built by\n\n 3,557 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 10,
+    "owner": "sergebulaev",
+    "name": "linkedin-skills",
+    "fullName": "sergebulaev/linkedin-skills",
+    "projectLink": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content...",
+    "language": "Python",
+    "stars": 9978,
+    "forks": 1247,
+    "deltaStars": 3072,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "sergebulaev",
+        "profile": "https://github.com/sergebulaev"
+      },
+      {
+        "login": "Prasadkurapati",
+        "profile": "https://github.com/Prasadkurapati"
+      }
+    ],
+    "trendingSnippet": "Star\n\n sergebulaev /\n\n linkedin-skills\n\n Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\n\n Python\n\n 9,978\n\n 1,247\n\n Built by\n\n 3,072 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 11,
+    "owner": "OpenBMB",
+    "name": "VoxCPM",
+    "fullName": "OpenBMB/VoxCPM",
+    "projectLink": "https://github.com/OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "language": "Python",
+    "stars": 47294,
+    "forks": 5338,
+    "deltaStars": 2621,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Labmem-Zhouyx",
+        "profile": "https://github.com/Labmem-Zhouyx"
+      },
+      {
+        "login": "a710128",
+        "profile": "https://github.com/a710128"
+      },
+      {
+        "login": "bcsdcox",
+        "profile": "https://github.com/bcsdcox"
+      },
+      {
+        "login": "liuxin99",
+        "profile": "https://github.com/liuxin99"
+      },
+      {
+        "login": "VoxInstruct",
+        "profile": "https://github.com/VoxInstruct"
+      }
+    ],
+    "trendingSnippet": "Star\n\n OpenBMB /\n\n VoxCPM\n\n VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\n Python\n\n 47,294\n\n 5,338\n\n Built by\n\n 2,621 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 12,
+    "owner": "bytedance",
+    "name": "deer-flow",
+    "fullName": "bytedance/deer-flow",
+    "projectLink": "https://github.com/bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could ta...",
+    "language": "Python",
+    "stars": 88648,
+    "forks": 12702,
+    "deltaStars": 1784,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "WillemJiang",
+        "profile": "https://github.com/WillemJiang"
+      },
+      {
+        "login": "MagicCube",
+        "profile": "https://github.com/MagicCube"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "hetaoBackend",
+        "profile": "https://github.com/hetaoBackend"
+      },
+      {
+        "login": "henry-byted",
+        "profile": "https://github.com/henry-byted"
+      }
+    ],
+    "trendingSnippet": "Star\n\n bytedance /\n\n deer-flow\n\n An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\n\n Python\n\n 88,648\n\n 12,702\n\n Built by\n\n 1,784 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 13,
+    "owner": "Gamer92000",
+    "name": "echo-dot-assist",
+    "fullName": "Gamer92000/echo-dot-assist",
+    "projectLink": "https://github.com/Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Mult...",
+    "language": "C",
+    "stars": 4963,
+    "forks": 440,
+    "deltaStars": 1356,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "Gamer92000",
+        "profile": "https://github.com/Gamer92000"
+      },
+      {
+        "login": "claude",
+        "profile": "https://github.com/claude"
+      },
+      {
+        "login": "rafaeljabbour",
+        "profile": "https://github.com/rafaeljabbour"
+      },
+      {
+        "login": "Nt-f",
+        "profile": "https://github.com/Nt-f"
+      },
+      {
+        "login": "baudneo",
+        "profile": "https://github.com/baudneo"
+      }
+    ],
+    "trendingSnippet": "Star\n\n Gamer92000 /\n\n echo-dot-assist\n\n Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.\n\n C\n\n 4,963\n\n 440\n\n Built by\n\n 1,356 stars this week"
+  },
+  {
+    "period": "weekly",
+    "rank": 14,
+    "owner": "NVIDIA",
+    "name": "warp",
+    "fullName": "NVIDIA/warp",
+    "projectLink": "https://github.com/NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "language": "Python",
+    "stars": 9101,
+    "forks": 902,
+    "deltaStars": 1550,
+    "deltaLabel": "本周新增",
+    "contributors": [
+      {
+        "login": "shi-eric",
+        "profile": "https://github.com/shi-eric"
+      },
+      {
+        "login": "mmacklin",
+        "profile": "https://github.com/mmacklin"
+      },
+      {
+        "login": "christophercrouzet",
+        "profile": "https://github.com/christophercrouzet"
+      },
+      {
+        "login": "actions-user",
+        "profile": "https://github.com/actions-user"
+      },
+      {
+        "login": "c0d1f1ed",
+        "profile": "https://github.com/c0d1f1ed"
+      }
+    ],
+    "trendingSnippet": "Star\n\n NVIDIA /\n\n warp\n\n A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\n Python\n\n 9,101\n\n 902\n\n Built by\n\n 1,550 stars this week"
+  }
+]
